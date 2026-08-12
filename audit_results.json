@@ -1,0 +1,802 @@
+{
+  "hashLinks": [
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 86
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 102
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 119
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 135
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 151
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 168
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 184
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 200
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 217
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 233
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 249
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 332
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 333
+    },
+    {
+      "file": "pages/news.html",
+      "href": "#",
+      "line": 334
+    }
+  ],
+  "brokenLinks": [
+    {
+      "file": "pages/aluminium-systems.html",
+      "href": "../css/design-system.css",
+      "cleanHref": "css/design-system.css",
+      "reason": "unresolved_relative_link",
+      "line": 11
+    },
+    {
+      "file": "pages/aluminium-systems.html",
+      "href": "../css/components.css",
+      "cleanHref": "css/components.css",
+      "reason": "unresolved_relative_link",
+      "line": 12
+    },
+    {
+      "file": "pages/aluminium-systems.html",
+      "href": "../css/pages.css",
+      "cleanHref": "css/pages.css",
+      "reason": "unresolved_relative_link",
+      "line": 13
+    },
+    {
+      "file": "pages/case-study-detail.html",
+      "href": "../css/design-system.css",
+      "cleanHref": "css/design-system.css",
+      "reason": "unresolved_relative_link",
+      "line": 11
+    },
+    {
+      "file": "pages/case-study-detail.html",
+      "href": "../css/components.css",
+      "cleanHref": "css/components.css",
+      "reason": "unresolved_relative_link",
+      "line": 12
+    },
+    {
+      "file": "pages/case-study-detail.html",
+      "href": "../css/pages.css",
+      "cleanHref": "css/pages.css",
+      "reason": "unresolved_relative_link",
+      "line": 13
+    },
+    {
+      "file": "pages/cladding-panels.html",
+      "href": "../css/design-system.css",
+      "cleanHref": "css/design-system.css",
+      "reason": "unresolved_relative_link",
+      "line": 11
+    },
+    {
+      "file": "pages/cladding-panels.html",
+      "href": "../css/components.css",
+      "cleanHref": "css/components.css",
+      "reason": "unresolved_relative_link",
+      "line": 12
+    },
+    {
+      "file": "pages/cladding-panels.html",
+      "href": "../css/pages.css",
+      "cleanHref": "css/pages.css",
+      "reason": "unresolved_relative_link",
+      "line": 13
+    },
+    {
+      "file": "pages/glass-types.html",
+      "href": "../css/design-system.css",
+      "cleanHref": "css/design-system.css",
+      "reason": "unresolved_relative_link",
+      "line": 11
+    },
+    {
+      "file": "pages/glass-types.html",
+      "href": "../css/components.css",
+      "cleanHref": "css/components.css",
+      "reason": "unresolved_relative_link",
+      "line": 12
+    },
+    {
+      "file": "pages/glass-types.html",
+      "href": "../css/pages.css",
+      "cleanHref": "css/pages.css",
+      "reason": "unresolved_relative_link",
+      "line": 13
+    },
+    {
+      "file": "pages/hardware-accessories.html",
+      "href": "../css/design-system.css",
+      "cleanHref": "css/design-system.css",
+      "reason": "unresolved_relative_link",
+      "line": 11
+    },
+    {
+      "file": "pages/hardware-accessories.html",
+      "href": "../css/components.css",
+      "cleanHref": "css/components.css",
+      "reason": "unresolved_relative_link",
+      "line": 12
+    },
+    {
+      "file": "pages/hardware-accessories.html",
+      "href": "../css/pages.css",
+      "cleanHref": "css/pages.css",
+      "reason": "unresolved_relative_link",
+      "line": 13
+    },
+    {
+      "file": "pages/job-detail.html",
+      "href": "../css/design-system.css",
+      "cleanHref": "css/design-system.css",
+      "reason": "unresolved_relative_link",
+      "line": 11
+    },
+    {
+      "file": "pages/job-detail.html",
+      "href": "../css/components.css",
+      "cleanHref": "css/components.css",
+      "reason": "unresolved_relative_link",
+      "line": 12
+    },
+    {
+      "file": "pages/job-detail.html",
+      "href": "../css/pages.css",
+      "cleanHref": "css/pages.css",
+      "reason": "unresolved_relative_link",
+      "line": 13
+    },
+    {
+      "file": "pages/job-detail.html",
+      "href": "../apply.html?position={{var:job-title}}&department={{var:job-department}}",
+      "cleanHref": "apply.html?position={{var:job-title}}&department={{var:job-department}}",
+      "reason": "unresolved_relative_link",
+      "line": 99
+    },
+    {
+      "file": "pages/news-detail.html",
+      "href": "../css/design-system.css",
+      "cleanHref": "css/design-system.css",
+      "reason": "unresolved_relative_link",
+      "line": 11
+    },
+    {
+      "file": "pages/news-detail.html",
+      "href": "../css/components.css",
+      "cleanHref": "css/components.css",
+      "reason": "unresolved_relative_link",
+      "line": 12
+    },
+    {
+      "file": "pages/news-detail.html",
+      "href": "../css/pages.css",
+      "cleanHref": "css/pages.css",
+      "reason": "unresolved_relative_link",
+      "line": 13
+    },
+    {
+      "file": "pages/project-detail.html",
+      "href": "../css/design-system.css",
+      "cleanHref": "css/design-system.css",
+      "reason": "unresolved_relative_link",
+      "line": 11
+    },
+    {
+      "file": "pages/project-detail.html",
+      "href": "../css/components.css",
+      "cleanHref": "css/components.css",
+      "reason": "unresolved_relative_link",
+      "line": 12
+    },
+    {
+      "file": "pages/project-detail.html",
+      "href": "../css/pages.css",
+      "cleanHref": "css/pages.css",
+      "reason": "unresolved_relative_link",
+      "line": 13
+    },
+    {
+      "file": "components/cta.html",
+      "href": "contact.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 9
+    },
+    {
+      "file": "components/footer.html",
+      "href": "index.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 6
+    },
+    {
+      "file": "components/footer.html",
+      "href": "about.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 35
+    },
+    {
+      "file": "components/footer.html",
+      "href": "services.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 36
+    },
+    {
+      "file": "components/footer.html",
+      "href": "projects.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 37
+    },
+    {
+      "file": "components/footer.html",
+      "href": "products.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 38
+    },
+    {
+      "file": "components/footer.html",
+      "href": "process.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 39
+    },
+    {
+      "file": "components/footer.html",
+      "href": "careers.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 40
+    },
+    {
+      "file": "components/footer.html",
+      "href": "office-locations.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 41
+    },
+    {
+      "file": "components/footer.html",
+      "href": "news.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 48
+    },
+    {
+      "file": "components/footer.html",
+      "href": "faqs.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 49
+    },
+    {
+      "file": "components/footer.html",
+      "href": "downloads.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 50
+    },
+    {
+      "file": "components/footer.html",
+      "href": "sitemap.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 51
+    },
+    {
+      "file": "components/footer.html",
+      "href": "search.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 52
+    },
+    {
+      "file": "components/footer.html",
+      "href": "contact.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 59
+    },
+    {
+      "file": "components/footer.html",
+      "href": "get-in-touch.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 60
+    },
+    {
+      "file": "components/footer.html",
+      "href": "privacy.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 80
+    },
+    {
+      "file": "components/footer.html",
+      "href": "terms.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 81
+    },
+    {
+      "file": "components/footer.html",
+      "href": "cookies.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 82
+    },
+    {
+      "file": "components/header.html",
+      "href": "index.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 4
+    },
+    {
+      "file": "components/header.html",
+      "href": "index.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 13
+    },
+    {
+      "file": "components/header.html",
+      "href": "about.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 14
+    },
+    {
+      "file": "components/header.html",
+      "href": "services.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 15
+    },
+    {
+      "file": "components/header.html",
+      "href": "projects.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 16
+    },
+    {
+      "file": "components/header.html",
+      "href": "products.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 17
+    },
+    {
+      "file": "components/header.html",
+      "href": "gallery.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 18
+    },
+    {
+      "file": "components/header.html",
+      "href": "case-studies.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 19
+    },
+    {
+      "file": "components/header.html",
+      "href": "process.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 20
+    },
+    {
+      "file": "components/header.html",
+      "href": "news.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 21
+    },
+    {
+      "file": "components/header.html",
+      "href": "careers.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 22
+    },
+    {
+      "file": "components/header.html",
+      "href": "contact.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 26
+    },
+    {
+      "file": "components/header.html",
+      "href": "search.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 27
+    },
+    {
+      "file": "components/header.html",
+      "href": "index.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 41
+    },
+    {
+      "file": "components/header.html",
+      "href": "about.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 42
+    },
+    {
+      "file": "components/header.html",
+      "href": "services.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 43
+    },
+    {
+      "file": "components/header.html",
+      "href": "projects.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 44
+    },
+    {
+      "file": "components/header.html",
+      "href": "products.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 45
+    },
+    {
+      "file": "components/header.html",
+      "href": "gallery.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 46
+    },
+    {
+      "file": "components/header.html",
+      "href": "case-studies.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 47
+    },
+    {
+      "file": "components/header.html",
+      "href": "process.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 48
+    },
+    {
+      "file": "components/header.html",
+      "href": "news.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 49
+    },
+    {
+      "file": "components/header.html",
+      "href": "careers.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 50
+    },
+    {
+      "file": "components/header.html",
+      "href": "contact.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 51
+    },
+    {
+      "file": "components/header.html",
+      "href": "contact.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 58
+    },
+    {
+      "file": "components/page-hero.html",
+      "href": "index.html",
+      "reason": "relative_link_in_component_without_base",
+      "line": 5
+    }
+  ],
+  "missingImages": [
+    {
+      "file": "pages/case-study-detail.html",
+      "src": "{{var:cs-hero-image}}",
+      "line": 23
+    },
+    {
+      "file": "pages/gallery.html",
+      "src": "",
+      "line": 444
+    },
+    {
+      "file": "pages/news-detail.html",
+      "src": "{{var:news-image}}",
+      "line": 49
+    },
+    {
+      "file": "pages/product-detail.html",
+      "src": "{{var:prod-hero-image}}",
+      "line": 23
+    },
+    {
+      "file": "pages/project-detail.html",
+      "src": "{{var:project-hero-image}}",
+      "line": 106
+    },
+    {
+      "file": "pages/project-detail.html",
+      "src": "",
+      "line": 335
+    }
+  ],
+  "buttonIssues": [
+    {
+      "file": "pages/case-studies.html",
+      "tag": "<button class=\"cs-filter__btn cs-filter__btn--active\" data-filter=\"all\">",
+      "line": 93
+    },
+    {
+      "file": "pages/case-studies.html",
+      "tag": "<button class=\"cs-filter__btn\" data-filter=\"facade\">",
+      "line": 94
+    },
+    {
+      "file": "pages/case-studies.html",
+      "tag": "<button class=\"cs-filter__btn\" data-filter=\"complex\">",
+      "line": 95
+    },
+    {
+      "file": "pages/case-studies.html",
+      "tag": "<button class=\"cs-filter__btn\" data-filter=\"sustainability\">",
+      "line": 96
+    },
+    {
+      "file": "pages/case-studies.html",
+      "tag": "<button class=\"cs-filter__btn\" data-filter=\"scale\">",
+      "line": 97
+    },
+    {
+      "file": "pages/case-studies.html",
+      "tag": "<button class=\"cs-filter__btn\" data-filter=\"heritage\">",
+      "line": 98
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-general-1\" aria-controls=\"faq-general-1-panel\" aria-expanded=\"true\">",
+      "line": 36
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-general-2\" aria-controls=\"faq-general-2-panel\" aria-expanded=\"false\">",
+      "line": 48
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-general-3\" aria-controls=\"faq-general-3-panel\" aria-expanded=\"false\">",
+      "line": 60
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-general-4\" aria-controls=\"faq-general-4-panel\" aria-expanded=\"false\">",
+      "line": 72
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-general-5\" aria-controls=\"faq-general-5-panel\" aria-expanded=\"false\">",
+      "line": 84
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-services-1\" aria-controls=\"faq-services-1-panel\" aria-expanded=\"false\">",
+      "line": 99
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-services-2\" aria-controls=\"faq-services-2-panel\" aria-expanded=\"false\">",
+      "line": 111
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-services-3\" aria-controls=\"faq-services-3-panel\" aria-expanded=\"false\">",
+      "line": 123
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-projects-1\" aria-controls=\"faq-projects-1-panel\" aria-expanded=\"false\">",
+      "line": 138
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-projects-2\" aria-controls=\"faq-projects-2-panel\" aria-expanded=\"false\">",
+      "line": 150
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-products-1\" aria-controls=\"faq-products-1-panel\" aria-expanded=\"false\">",
+      "line": 165
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-contact-1\" aria-controls=\"faq-contact-1-panel\" aria-expanded=\"false\">",
+      "line": 180
+    },
+    {
+      "file": "pages/faqs.html",
+      "tag": "<button class=\"accordion__trigger\" id=\"faq-careers-1\" aria-controls=\"faq-careers-1-panel\" aria-expanded=\"false\">",
+      "line": 195
+    },
+    {
+      "file": "pages/gallery.html",
+      "tag": "<button class=\"gallery-filter-btn gallery-filter-btn--active\" data-filter=\"all\">",
+      "line": 140
+    },
+    {
+      "file": "pages/gallery.html",
+      "tag": "<button class=\"gallery-filter-btn\" data-filter=\"projects\">",
+      "line": 141
+    },
+    {
+      "file": "pages/gallery.html",
+      "tag": "<button class=\"gallery-filter-btn\" data-filter=\"events\">",
+      "line": 142
+    },
+    {
+      "file": "pages/gallery.html",
+      "tag": "<button class=\"gallery-filter-btn\" data-filter=\"team\">",
+      "line": 143
+    },
+    {
+      "file": "pages/gallery.html",
+      "tag": "<button class=\"gallery-filter-btn\" data-filter=\"completion\">",
+      "line": 144
+    },
+    {
+      "file": "pages/gallery.html",
+      "tag": "<button class=\"gallery-filter-btn\" data-filter=\"behind\">",
+      "line": 145
+    },
+    {
+      "file": "pages/gallery.html",
+      "tag": "<button class=\"lightbox__close\" aria-label=\"Close\">",
+      "line": 440
+    },
+    {
+      "file": "pages/gallery.html",
+      "tag": "<button class=\"lightbox__nav lightbox__prev\" aria-label=\"Previous\">",
+      "line": 441
+    },
+    {
+      "file": "pages/gallery.html",
+      "tag": "<button class=\"lightbox__nav lightbox__next\" aria-label=\"Next\">",
+      "line": 445
+    },
+    {
+      "file": "pages/news.html",
+      "tag": "<button class=\"news-filter-btn news-filter-btn--active\" data-filter=\"all\">",
+      "line": 38
+    },
+    {
+      "file": "pages/news.html",
+      "tag": "<button class=\"news-filter-btn\" data-filter=\"latest\">",
+      "line": 39
+    },
+    {
+      "file": "pages/news.html",
+      "tag": "<button class=\"news-filter-btn\" data-filter=\"company\">",
+      "line": 40
+    },
+    {
+      "file": "pages/news.html",
+      "tag": "<button class=\"news-filter-btn\" data-filter=\"events\">",
+      "line": 41
+    },
+    {
+      "file": "pages/news.html",
+      "tag": "<button class=\"news-filter-btn\" data-filter=\"media\">",
+      "line": 42
+    },
+    {
+      "file": "pages/news.html",
+      "tag": "<button class=\"news-filter-btn\" data-filter=\"press\">",
+      "line": 43
+    },
+    {
+      "file": "pages/project-detail.html",
+      "tag": "<button class=\"lightbox__close\" aria-label=\"Close\">",
+      "line": 331
+    },
+    {
+      "file": "pages/project-detail.html",
+      "tag": "<button class=\"lightbox__nav lightbox__prev\" aria-label=\"Previous\">",
+      "line": 332
+    },
+    {
+      "file": "pages/project-detail.html",
+      "tag": "<button class=\"lightbox__nav lightbox__next\" aria-label=\"Next\">",
+      "line": 336
+    },
+    {
+      "file": "pages/projects.html",
+      "tag": "<button class=\"projects-filter__btn projects-filter__btn--active\" data-filter=\"all\">",
+      "line": 143
+    },
+    {
+      "file": "pages/projects.html",
+      "tag": "<button class=\"projects-filter__btn\" data-filter=\"commercial\">",
+      "line": 144
+    },
+    {
+      "file": "pages/projects.html",
+      "tag": "<button class=\"projects-filter__btn\" data-filter=\"residential\">",
+      "line": 145
+    },
+    {
+      "file": "pages/projects.html",
+      "tag": "<button class=\"projects-filter__btn\" data-filter=\"government\">",
+      "line": 146
+    },
+    {
+      "file": "pages/projects.html",
+      "tag": "<button class=\"projects-filter__btn\" data-filter=\"industrial\">",
+      "line": 147
+    },
+    {
+      "file": "pages/projects.html",
+      "tag": "<button class=\"projects-filter__btn\" data-filter=\"religious\">",
+      "line": 148
+    },
+    {
+      "file": "pages/projects.html",
+      "tag": "<button class=\"projects-filter__btn\" data-filter=\"healthcare\">",
+      "line": 149
+    },
+    {
+      "file": "pages/projects.html",
+      "tag": "<button class=\"projects-filter__btn\" data-filter=\"education\">",
+      "line": 150
+    }
+  ],
+  "formIssues": [
+    {
+      "file": "pages/apply.html",
+      "tag": "<form class=\"apply-form\" data-validate novalidate enctype=\"multipart/form-data\">",
+      "line": 38
+    },
+    {
+      "file": "pages/contact.html",
+      "tag": "<form data-validate id=\"contactForm\">",
+      "line": 39
+    },
+    {
+      "file": "pages/get-in-touch.html",
+      "tag": "<form data-validate id=\"inquiryForm\" enctype=\"multipart/form-data\">",
+      "line": 42
+    },
+    {
+      "file": "pages/search.html",
+      "tag": "<form class=\"search-form\" action=\"search.html\" method=\"GET\">",
+      "line": 33
+    }
+  ]
+}

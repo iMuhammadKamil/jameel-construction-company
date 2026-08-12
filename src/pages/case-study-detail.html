@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{var:cs-title}} - JCC Case Studies</title>
+  <meta name="description" content="{{var:cs-desc}}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  {{include:header.html}}
+
+  <!-- ============================================================
+       CASE STUDY HERO
+       ============================================================ -->
+  <section class="csd-hero">
+    <div class="csd-hero__bg" aria-hidden="true">
+      <img src="{{var:cs-hero-image}}" alt="" aria-hidden="true" loading="eager">
+      <div class="csd-hero__overlay"></div>
+    </div>
+    <div class="container csd-hero__content">
+      <nav class="breadcrumb breadcrumb--light" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="breadcrumb__separator" aria-hidden="true">/</span>
+        <a href="../case-studies.html">Case Studies</a>
+        <span class="breadcrumb__separator" aria-hidden="true">/</span>
+        <span class="breadcrumb__current">{{var:cs-title}}</span>
+      </nav>
+      <div class="csd-hero__tags">
+        {{var:cs-tags}}
+      </div>
+      <h1 class="csd-hero__title">{{var:cs-title}}</h1>
+      <div class="csd-hero__meta">
+        <div class="csd-hero__meta-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>{{var:cs-location}}</span>
+        </div>
+        <div class="csd-hero__meta-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span>{{var:cs-year}}</span>
+        </div>
+        <div class="csd-hero__meta-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          <span>{{var:cs-category}}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CASE STUDY CONTENT
+       ============================================================ -->
+  <section class="section section--lg">
+    <div class="container">
+      <div class="csd-layout">
+        <!-- Main Content -->
+        <div class="csd-main">
+          <!-- Overview -->
+          <div class="csd-section reveal">
+            <h2 class="csd-section__title">Project Overview</h2>
+            <p class="csd-lead">{{var:cs-overview}}</p>
+          </div>
+
+          <!-- The Challenge -->
+          <div class="csd-section csd-section--challenge reveal">
+            <div class="csd-section__icon csd-section__icon--challenge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </div>
+            <h2 class="csd-section__title">The Challenge</h2>
+            <p>{{var:cs-challenge}}</p>
+          </div>
+
+          <!-- The Solution -->
+          <div class="csd-section csd-section--solution reveal">
+            <div class="csd-section__icon csd-section__icon--solution">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h2 class="csd-section__title">Our Solution</h2>
+            <p>{{var:cs-solution}}</p>
+          </div>
+
+          <!-- Key Innovations -->
+          <div class="csd-section reveal">
+            <h2 class="csd-section__title">Key Innovations</h2>
+            <ul class="csd-list">
+              {{var:cs-innovations}}
+            </ul>
+          </div>
+
+          <!-- Results -->
+          <div class="csd-section csd-section--results reveal">
+            <h2 class="csd-section__title">Results & Impact</h2>
+            <p>{{var:cs-results-desc}}</p>
+            <div class="csd-results-grid">
+              {{var:cs-results}}
+            </div>
+          </div>
+
+          <!-- Testimonial -->
+          <div class="csd-testimonial reveal">
+            <div class="csd-testimonial__icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            </div>
+            <blockquote class="csd-testimonial__quote">
+              {{var:cs-testimonial}}
+            </blockquote>
+            <div class="csd-testimonial__author">
+              <strong>{{var:cs-testimonial-author}}</strong>
+              <span>{{var:cs-testimonial-role}}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="csd-sidebar">
+          <div class="csd-info-card reveal">
+            <h3 class="csd-info-card__title">Case Study Details</h3>
+            <div class="csd-info-card__row">
+              <span class="csd-info-card__label">Client</span>
+              <span class="csd-info-card__value">{{var:cs-client}}</span>
+            </div>
+            <div class="csd-info-card__row">
+              <span class="csd-info-card__label">Location</span>
+              <span class="csd-info-card__value">{{var:cs-location}}</span>
+            </div>
+            <div class="csd-info-card__row">
+              <span class="csd-info-card__label">Category</span>
+              <span class="csd-info-card__value">{{var:cs-category}}</span>
+            </div>
+            <div class="csd-info-card__row">
+              <span class="csd-info-card__label">Scope</span>
+              <span class="csd-info-card__value">{{var:cs-scope}}</span>
+            </div>
+            <div class="csd-info-card__row">
+              <span class="csd-info-card__label">Area</span>
+              <span class="csd-info-card__value">{{var:cs-area}}</span>
+            </div>
+            <div class="csd-info-card__row">
+              <span class="csd-info-card__label">Duration</span>
+              <span class="csd-info-card__value">{{var:cs-duration}}</span>
+            </div>
+            <div class="csd-info-card__row">
+              <span class="csd-info-card__label">Year</span>
+              <span class="csd-info-card__value">{{var:cs-year}}</span>
+            </div>
+          </div>
+
+          <div class="csd-cta-card reveal">
+            <h3>Have a Similar Challenge?</h3>
+            <p>Contact us to discuss how JCC can solve your construction challenges.</p>
+            <a href="../contact.html" class="btn btn--primary" style="width: 100%;">Get in Touch</a>
+            <a href="../case-studies.html" class="btn btn--outline" style="width: 100%; margin-top: var(--space-3);">All Case Studies</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RELATED CASE STUDIES
+       ============================================================ -->
+  <section class="section section--alt section--lg">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-header__label">More Studies</span>
+        <h2 class="section-header__title">Related Case Studies</h2>
+      </div>
+      <div class="csd-related">
+        {{var:cs-related}}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA
+       ============================================================ -->
+  <section class="cta-section cta-section--detail">
+    <div class="container">
+      <div class="cta-section__inner">
+        <div>
+          <h2 class="cta-section__title">Facing a Complex Challenge?</h2>
+          <p class="cta-section__text">Let's discuss how JCC can solve your construction challenges with innovative solutions.</p>
+        </div>
+        <div class="flex gap-4">
+          <a href="../contact.html" class="btn btn--primary btn--lg">Contact Us</a>
+          <a href="../case-studies.html" class="btn btn--secondary btn--lg">All Case Studies</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{include:footer.html}}
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

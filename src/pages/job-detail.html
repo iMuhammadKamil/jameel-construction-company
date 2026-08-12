@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{var:job-title}} - JCC Careers</title>
+  <meta name="description" content="Apply for {{var:job-title}} position at JCC. {{var:job-department}} role in {{var:job-location}}.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  {{include:header.html}}
+
+  <section class="page-hero">
+    <div class="container page-hero__content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="breadcrumb__separator" aria-hidden="true">/</span>
+        <a href="../careers.html">Careers</a>
+        <span class="breadcrumb__separator" aria-hidden="true">/</span>
+        <span class="breadcrumb__current">{{var:job-title}}</span>
+      </nav>
+      <h1 class="page-hero__title">{{var:job-title}}</h1>
+      <div class="job-detail-meta">
+        <span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          {{var:job-location}}
+        </span>
+        <span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          {{var:job-department}}
+        </span>
+        <span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          {{var:job-type}}
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="job-detail-layout">
+        <div class="job-detail__content">
+          <h2>Job Overview</h2>
+          <p>We are seeking an experienced {{var:job-title}} to join our {{var:job-department}} team in {{var:job-location}}. The ideal candidate will have {{var:job-experience}} of relevant experience and a proven track record of delivering results in a fast-paced construction environment.</p>
+
+          <h3>Skills</h3>
+          <ul class="job-detail__list">
+            <li>Project planning and execution across all project phases</li>
+            <li>Stakeholder management with clients, consultants, and subcontractors</li>
+            <li>Budget control and commercial awareness</li>
+            <li>Risk assessment and mitigation planning</li>
+            <li>Team leadership, mentoring, and people management</li>
+            <li>Proficiency in construction software and project management tools</li>
+          </ul>
+
+          <h3>Key Responsibilities</h3>
+          <ul class="job-detail__list">
+            <li>Lead and manage project teams to deliver construction projects on time and within budget</li>
+            <li>Develop and implement project plans, schedules, and resource allocation strategies</li>
+            <li>Ensure compliance with safety standards, quality requirements, and environmental regulations</li>
+            <li>Coordinate with clients, consultants, and subcontractors to ensure project objectives are met</li>
+            <li>Prepare and review project reports, documentation, and progress updates</li>
+            <li>Manage project risks and implement mitigation strategies</li>
+            <li>Foster a collaborative and high-performance team environment</li>
+          </ul>
+
+          <h3>Requirements</h3>
+          <ul class="job-detail__list">
+            <li>Bachelor's degree in Civil Engineering, Construction Management, or related field</li>
+            <li>{{var:job-experience}} of experience in construction project management</li>
+            <li>Strong knowledge of construction methods, materials, and regulations</li>
+            <li>Excellent leadership, communication, and interpersonal skills</li>
+            <li>Proficiency in project management software (MS Project, Primavera P6)</li>
+            <li>PMP or equivalent certification is preferred</li>
+            <li>Experience working in the Middle East region is an advantage</li>
+          </ul>
+
+          <h3>What We Offer</h3>
+          <ul class="job-detail__list">
+            <li>Competitive salary and benefits package</li>
+            <li>Annual flight tickets to home country</li>
+            <li>Medical insurance for employee and dependents</li>
+            <li>Professional development and training opportunities</li>
+            <li>Chance to work on landmark projects across the Middle East</li>
+            <li>Dynamic and supportive work environment</li>
+          </ul>
+        </div>
+
+        <div class="job-detail__sidebar">
+          <div class="job-detail__apply-card">
+            <h3>Apply for this Position</h3>
+            <p>Ready to take the next step in your career? Submit your application online and join our team in {{var:job-location}}.</p>
+            <a href="../apply.html?position={{var:job-title}}&department={{var:job-department}}" class="btn btn--primary btn--lg">Apply Now</a>
+            <p class="job-detail__apply-email">Or email us directly at <a href="mailto:careers@jcc.ae">careers@jcc.ae</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{include:cta.html}}
+
+  {{include:footer.html}}
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Page Not Found | Jameel Construction Company</title>
+  <meta name="description" content="The page you're looking for doesn't exist. Return to JCC's homepage or explore our services.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  {{include:header.html}}
+
+  <section class="error-page">
+    <div class="container error-page__content">
+      <svg class="error-page__art" viewBox="0 0 900 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <!-- ground line -->
+        <path d="M60 430 H840" stroke="currentColor" stroke-width="1.5" />
+        <!-- tower building elevation -->
+        <rect x="500" y="170" width="180" height="260" stroke="currentColor" stroke-width="1.5" />
+        <path d="M535 170 V430 M570 170 V430 M605 170 V430 M640 170 V430 M675 170 V430" stroke="currentColor" stroke-width="1" />
+        <path d="M500 215 H680 M500 260 H680 M500 305 H680 M500 350 H680 M500 395 H680" stroke="currentColor" stroke-width="1" />
+        <!-- tower crane -->
+        <path d="M230 30 V430" stroke="currentColor" stroke-width="2" />
+        <path d="M230 30 H600" stroke="currentColor" stroke-width="2" />
+        <path d="M120 30 H230" stroke="currentColor" stroke-width="1.5" />
+        <path d="M120 30 V70 H160 V30" stroke="currentColor" stroke-width="1.5" />
+        <path d="M230 30 L415 210" stroke="currentColor" stroke-width="1" />
+        <path d="M575 30 V215" stroke="currentColor" stroke-width="1" />
+        <path d="M575 215 v24 c0 16 -22 16 -22 0" stroke="currentColor" stroke-width="1.5" />
+        <path d="M564 276 v22" stroke="currentColor" stroke-width="1.5" />
+        <!-- arc indicator -->
+        <path d="M272 96 A48 48 0 0 0 230 138" stroke="currentColor" stroke-width="1" />
+        <path d="M258 84 l-4 -10 M272 96 l-11 -2" stroke="currentColor" stroke-width="1" />
+        <!-- dimension lines -->
+        <path d="M465 170 V430" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" />
+        <path d="M452 170 H478 M452 430 H478" stroke="currentColor" stroke-width="1" />
+        <path d="M60 456 H840 M60 456 V444 M840 456 V444" stroke="currentColor" stroke-width="1" />
+        <!-- site grid -->
+        <path d="M60 470 H840" stroke="currentColor" stroke-width="0.5" stroke-dasharray="2 6" />
+        <path d="M90 500 V430" stroke="currentColor" stroke-width="0.5" stroke-dasharray="2 6" />
+      </svg>
+
+      <div class="error-page__number">404</div>
+      <h1 class="error-page__title">Page Not Found</h1>
+      <p class="error-page__text">The page you're looking for doesn't exist or has been moved. Let us help you find what you need.</p>
+      <div class="error-page__actions">
+        <a href="index.html" class="btn btn--primary btn--lg">Back to Home</a>
+        <a href="projects.html" class="btn btn--outline btn--lg">View Projects</a>
+        <a href="contact.html" class="btn btn--outline btn--lg">Contact Us</a>
+      </div>
+      <div class="error-page__links">
+        <h3>Popular Pages</h3>
+        <div class="flex gap-6 flex-wrap" style="justify-content: center;">
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="news.html">News</a>
+          <a href="careers.html">Careers</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{include:footer.html}}
+
+  <script src="js/main.js"></script>
+</body>
+</html>

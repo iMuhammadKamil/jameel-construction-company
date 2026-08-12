@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{var:prod-title}} - JCC Products</title>
+  <meta name="description" content="{{var:prod-desc}}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  {{include:header.html}}
+
+  <!-- ============================================================
+       PRODUCT HERO
+       ============================================================ -->
+  <section class="prod-detail-hero">
+    <div class="prod-detail-hero__bg" aria-hidden="true">
+      <img src="{{var:prod-hero-image}}" alt="" aria-hidden="true" loading="eager">
+      <div class="prod-detail-hero__overlay"></div>
+    </div>
+    <div class="container prod-detail-hero__content">
+      <nav class="breadcrumb breadcrumb--light" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="breadcrumb__separator" aria-hidden="true">/</span>
+        <a href="../products.html">Products</a>
+        <span class="breadcrumb__separator" aria-hidden="true">/</span>
+        <span class="breadcrumb__current">{{var:prod-title}}</span>
+      </nav>
+      <span class="prod-detail-hero__label">{{var:prod-category}}</span>
+      <h1 class="prod-detail-hero__title">{{var:prod-title}}</h1>
+      <p class="prod-detail-hero__subtitle">{{var:prod-desc}}</p>
+      <div class="prod-detail-hero__actions">
+        <a href="../contact.html" class="btn btn--primary btn--lg">Request Information</a>
+        <a href="../downloads.html" class="btn btn--secondary btn--lg">View Catalogue</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       OVERVIEW
+       ============================================================ -->
+  <section class="section section--lg">
+    <div class="container">
+      <div class="prod-detail-overview">
+        <div class="prod-detail-overview__content">
+          <span class="section-header__label">Overview</span>
+          <h2 class="section-header__title" style="margin-top: var(--space-4);">{{var:prod-overview-title}}</h2>
+          <p class="prod-detail-overview__lead">{{var:prod-overview}}</p>
+        </div>
+        <div class="prod-detail-overview__stats">
+          {{var:prod-stats}}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PRODUCT RANGE
+       ============================================================ -->
+  <section class="section section--alt section--lg">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-header__label">Range</span>
+        <h2 class="section-header__title">Product Range</h2>
+        <p class="section-header__desc">
+          Browse our complete product range within this category.
+        </p>
+      </div>
+
+      <div class="prod-range-grid">
+        {{var:prod-range}}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BENEFITS
+       ============================================================ -->
+  <section class="section section--lg">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-header__label">Benefits</span>
+        <h2 class="section-header__title">Why Choose Our Products</h2>
+        <p class="section-header__desc">
+          The advantages of choosing JCC as your product supplier.
+        </p>
+      </div>
+
+      <div class="prod-benefits-grid">
+        {{var:prod-benefits}}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       APPLICATIONS
+       ============================================================ -->
+  <section class="section section--alt section--lg">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-header__label">Applications</span>
+        <h2 class="section-header__title">Typical Applications</h2>
+        <p class="section-header__desc">
+          Where and how our products are used in construction projects.
+        </p>
+      </div>
+
+      <div class="prod-applications-grid">
+        {{var:prod-applications}}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       QUALITY
+       ============================================================ -->
+  <section class="section section--lg">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-header__label">Quality</span>
+        <h2 class="section-header__title">Quality & Certifications</h2>
+        <p class="section-header__desc">
+          Our commitment to quality through rigorous testing and certification.
+        </p>
+      </div>
+
+      <div class="prod-quality-grid">
+        {{var:prod-quality}}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA
+       ============================================================ -->
+  <section class="cta-section cta-section--detail">
+    <div class="container">
+      <div class="cta-section__inner">
+        <div>
+          <h2 class="cta-section__title">Interested in {{var:prod-title}}?</h2>
+          <p class="cta-section__text">Contact our technical team for product information, samples, and pricing.</p>
+        </div>
+        <div class="flex gap-4">
+          <a href="../contact.html" class="btn btn--primary btn--lg">Request Information</a>
+          <a href="../products.html" class="btn btn--secondary btn--lg">All Products</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Products -->
+  <section class="section section--alt section--lg">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-header__label">Related</span>
+        <h2 class="section-header__title">Other Product Categories</h2>
+      </div>
+      <div class="prod-related-grid">
+        {{var:prod-related}}
+      </div>
+    </div>
+  </section>
+
+  {{include:footer.html}}
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

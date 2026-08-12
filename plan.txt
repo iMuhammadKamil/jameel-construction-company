@@ -1,0 +1,267 @@
+Create the Careers page for JCC.
+
+Hero:
+- "Build Your Career With JCC"
+
+Include:
+
+1. Why Work With Us
+2. Company Culture
+3. Employee Benefits
+4. Training & Growth
+5. Current Open Positions
+6. How to Apply
+
+For job positions display:
+- Job title
+- Department
+- Location
+- Employment type
+- Short description
+- View Position button
+
+Add CTA:
+"Join Our Team"
+
+Make the page professional and attractive for potential employees.
+
+Create a reusable Job Details page.
+
+Include:
+
+- Job title
+- Department
+- Location
+- Employment type
+- Job overview
+- Responsibilities
+- Requirements
+- Skills
+- Benefits
+- Application CTA
+
+Add an "Apply Now" button leading to the application form.
+
+Do not invent specific requirements if they have not been provided.
+
+Create a professional job application form.
+
+Fields:
+
+- Full Name
+- Email
+- Phone
+- Position
+- Cover Message
+- CV/Resume Upload
+- Additional information
+
+Requirements:
+- Proper labels
+- Required fields
+- Accessible validation
+- Error messages
+- Success state
+- Mobile responsive
+- Professional design
+
+Do not expose uploaded files publicly.
+
+Create the Contact Us page for Jameel Construction Company.
+
+Include:
+
+1. Hero
+2. Contact Information
+3. Phone
+4. Email
+5. Office Address
+6. Business Hours if available
+7. Contact Form
+8. Google Maps integration placeholder/embedded map
+9. Office Locations
+10. Social Media Links
+
+Contact form:
+- Name
+- Email
+- Phone
+- Subject
+- Service
+- Message
+- Submit
+
+Add form validation and success/error states.
+
+Make the page highly trustworthy and professional.
+
+Create an Office Locations page.
+
+Include:
+- Office cards
+- Office name
+- Address
+- Phone
+- Email
+- Business hours if available
+- Google Maps button
+
+Add an interactive/map integration placeholder where appropriate.
+
+Make the layout responsive.
+
+Create a dedicated Get In Touch page.
+
+Create a premium contact/inquiry form.
+
+Fields:
+- Full Name
+- Company
+- Email
+- Phone
+- Service interested in
+- Project type
+- Message
+- File attachment if appropriate
+
+Add:
+- Form validation
+- Required fields
+- Success message
+- Error states
+
+Include JCC contact information beside the form.
+
+Make the page clean, professional and conversion-focused.
+
+Create a Search Results page for the JCC website.
+
+Include:
+- Search input
+- Search button
+- Search results
+- Result title
+- Content type
+- Short excerpt
+- Relevant page link
+
+Support results from:
+- Projects
+- Services
+- Products
+- News
+- Careers
+
+Include:
+- Empty state
+- No results state
+- Loading state if needed
+
+Make it fully responsive.
+
+Create a professional FAQ page.
+
+Use accordion components.
+
+Organize FAQs into:
+- General
+- Services
+- Projects
+- Products
+- Contact
+- Careers
+
+Each FAQ should expand/collapse smoothly.
+
+Ensure keyboard accessibility.
+
+Do not invent company-specific answers without source information.
+Use appropriate placeholder content where required.
+
+Create a visual HTML Sitemap page for JCC.
+
+Organize links into:
+
+Home
+About Us
+Services
+Projects
+Products
+Our Process
+News & Media
+Careers
+Contact Us
+
+Utility Pages:
+Search
+FAQ
+Downloads
+Privacy Policy
+Terms & Conditions
+Cookie Policy
+
+Every item must be a working link.
+
+Use a clean hierarchical layout.
+
+Create a professional Privacy Policy page for JCC.
+
+Use a clean legal-document layout.
+
+Include sections such as:
+- Introduction
+- Information Collection
+- How Information Is Used
+- Cookies
+- Data Security
+- Third-party services
+- Contact information
+- Policy updates
+
+Do not invent legally binding company-specific claims.
+Clearly structure the page so actual legal content can be inserted/reviewed later.
+
+Create the Terms & Conditions page for JCC.
+
+Use a professional legal document layout.
+
+Include placeholders/sections for:
+- Website use
+- Intellectual property
+- User responsibilities
+- Services information
+- External links
+- Limitation of liability
+- Changes to terms
+- Contact information
+
+Do not invent legally binding company-specific details.
+
+Create a Cookie Policy page for JCC.
+
+Include:
+- What cookies are
+- Types of cookies
+- Necessary cookies
+- Analytics cookies
+- Third-party cookies
+- Cookie management
+- Policy updates
+- Contact information
+
+Use a simple professional legal-document design.
+
+Create a premium custom 404 Not Found page for Jameel Construction Company.
+
+Include:
+
+- Large "404" visual
+- "Page Not Found" heading
+- Short helpful message
+- Back to Home button
+- View Projects button
+- Contact Us button
+
+Add a subtle construction/architecture visual.
+
+Keep it professional rather than playful.404: Not Found

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Results - Jameel Construction Company</title>
+  <meta name="description" content="Search JCC's website for construction services, projects, news, and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  {{include:header.html}}
+
+  <section class="page-hero">
+    <div class="container page-hero__content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb__separator" aria-hidden="true">/</span>
+        <span class="breadcrumb__current">Search</span>
+      </nav>
+      <h1 class="page-hero__title">Search</h1>
+      <p class="page-hero__subtitle">Find what you're looking for across our website.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="search-box">
+        <form class="search-form" action="search.html" method="GET">
+          <input type="search" name="q" class="search-input" placeholder="Search services, projects, news..." aria-label="Search" value="">
+          <button type="submit" class="btn btn--primary">Search</button>
+        </form>
+      </div>
+
+      <div class="search-results mt-8">
+        <div class="search-results__empty">
+          <p class="search-results__empty-copy">Enter a search term to find relevant content across our website — projects, services, products, news, and more.</p>
+          <div class="search-results__chips">
+            <span class="search-results__chips-label">Popular searches:</span>
+            <a class="search-results__chip" href="search.html?q=Glass">Glass</a>
+            <a class="search-results__chip" href="search.html?q=Aluminium">Aluminium</a>
+            <a class="search-results__chip" href="search.html?q=Hospital">Hospital</a>
+            <a class="search-results__chip" href="search.html?q=Careers">Careers</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{include:footer.html}}
+
+  <script src="js/main.js"></script>
+</body>
+</html>

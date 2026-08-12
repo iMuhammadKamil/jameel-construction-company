@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media Gallery - Jameel Construction Company</title>
+  <meta name="description" content="Browse JCC's media gallery showcasing construction photography, company events, team activities, and project completions across the Middle East.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <style>
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.95);
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .lightbox.active { display: flex; opacity: 1; }
+    .lightbox__content {
+      position: relative;
+      max-width: 90vw;
+      max-height: 90vh;
+    }
+    .lightbox__content img {
+      max-width: 100%;
+      max-height: 80vh;
+      object-fit: contain;
+      border-radius: var(--radius-lg);
+    }
+    .lightbox__close {
+      position: absolute;
+      top: -48px;
+      right: 0;
+      background: none;
+      border: none;
+      color: var(--color-white);
+      font-size: var(--text-3xl);
+      cursor: pointer;
+      padding: var(--space-2);
+      opacity: 0.7;
+      transition: opacity 0.2s;
+    }
+    .lightbox__close:hover { opacity: 1; }
+    .lightbox__nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, 0.1);
+      border: none;
+      color: var(--color-white);
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+    }
+    .lightbox__nav:hover { background: rgba(255, 255, 255, 0.2); }
+    .lightbox__prev { left: -70px; }
+    .lightbox__next { right: -70px; }
+    .lightbox__info {
+      position: absolute;
+      bottom: -60px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      color: var(--color-gray-300);
+    }
+    .lightbox__title {
+      font-size: var(--text-lg);
+      font-weight: var(--weight-semibold);
+      color: var(--color-white);
+      margin-bottom: var(--space-1);
+    }
+    .lightbox__meta {
+      font-size: var(--text-sm);
+      color: var(--color-gray-400);
+    }
+    .lightbox__counter {
+      position: absolute;
+      top: -48px;
+      left: 0;
+      color: var(--color-gray-400);
+      font-size: var(--text-sm);
+    }
+    .lightbox__link {
+      display: inline-block;
+      margin-top: var(--space-3);
+      padding: var(--space-2) var(--space-4);
+      background: var(--color-accent);
+      color: var(--color-white);
+      text-decoration: none;
+      border-radius: var(--radius-full);
+      font-size: var(--text-sm);
+      font-weight: var(--weight-medium);
+      transition: background 0.2s;
+    }
+    .lightbox__link:hover { background: var(--color-accent-hover); }
+    @media (max-width: 768px) {
+      .lightbox__prev { left: 10px; }
+      .lightbox__next { right: 10px; }
+      .lightbox__nav { width: 44px; height: 44px; }
+      .lightbox__info { bottom: -80px; }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body>
+  <!-- Header Component -->
+<header class="header" role="banner">
+  <div class="header__inner">
+    <a href="index.html" class="header__logo" aria-label="JCC Home">
+      <div class="header__logo-icon" aria-hidden="true">JCC</div>
+      <div class="header__logo-text">
+        <span>Jameel Construction</span>
+        <span>Company</span>
+      </div>
+    </a>
+
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="nav__link {{nav-home}}">Home</a>
+      <a href="about.html" class="nav__link {{nav-about}}">About Us</a>
+      <a href="services.html" class="nav__link {{nav-services}}">Services</a>
+      <a href="projects.html" class="nav__link {{nav-projects}}">Projects</a>
+      <a href="products.html" class="nav__link {{nav-products}}">Products</a>
+      <a href="gallery.html" class="nav__link {{nav-gallery}}">Gallery</a>
+      <a href="case-studies.html" class="nav__link {{nav-case-studies}}">Case Studies</a>
+      <a href="process.html" class="nav__link {{nav-process}}">Our Process</a>
+      <a href="news.html" class="nav__link {{nav-news}}">News & Media</a>
+      <a href="careers.html" class="nav__link {{nav-careers}}">Careers</a>
+    </nav>
+
+    <div class="header__actions">
+      <a href="contact.html" class="header__cta {{nav-contact-cta}}">Contact Us</a>
+      <a href="search.html" class="header__search" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Navigation -->
+<nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
+  <a href="index.html" class="mobile-nav__link {{mobile-nav-home}}">Home</a>
+  <a href="about.html" class="mobile-nav__link {{mobile-nav-about}}">About Us</a>
+  <a href="services.html" class="mobile-nav__link {{mobile-nav-services}}">Services</a>
+  <a href="projects.html" class="mobile-nav__link {{mobile-nav-projects}}">Projects</a>
+  <a href="products.html" class="mobile-nav__link {{mobile-nav-products}}">Products</a>
+  <a href="gallery.html" class="mobile-nav__link {{mobile-nav-gallery}}">Gallery</a>
+  <a href="case-studies.html" class="mobile-nav__link {{mobile-nav-case-studies}}">Case Studies</a>
+  <a href="process.html" class="mobile-nav__link {{mobile-nav-process}}">Our Process</a>
+  <a href="news.html" class="mobile-nav__link {{mobile-nav-news}}">News & Media</a>
+  <a href="careers.html" class="mobile-nav__link {{mobile-nav-careers}}">Careers</a>
+  <a href="contact.html" class="mobile-nav__link {{mobile-nav-contact}}">Contact Us</a>
+
+  <div class="mobile-nav__footer">
+    <p class="mobile-nav__contact">Get in touch</p>
+    <a href="tel:+97141234567">+971 4 123 4567</a>
+    <a href="mailto:info@jcc.ae">info@jcc.ae</a>
+    <div style="margin-top: var(--space-6);">
+      <a href="contact.html" class="btn btn--primary btn--lg" style="width: 100%;">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero Section -->
+  <section class="page-hero">
+    <div class="container page-hero__content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb__separator" aria-hidden="true">/</span>
+        <span class="breadcrumb__current">Media Gallery</span>
+      </nav>
+      <h1 class="page-hero__title">Media Gallery</h1>
+      <p class="page-hero__subtitle">Explore our construction photography, company events, team activities, and project completions across the Middle East.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section section--lg">
+    <div class="container">
+
+      <!-- Category Filters -->
+      <div class="gallery-filters">
+        <div class="gallery-filters__list">
+          <button class="gallery-filter-btn gallery-filter-btn--active" data-filter="all">All Media</button>
+          <button class="gallery-filter-btn" data-filter="projects">Project Photography</button>
+          <button class="gallery-filter-btn" data-filter="events">Company Events</button>
+          <button class="gallery-filter-btn" data-filter="team">Team Activities</button>
+          <button class="gallery-filter-btn" data-filter="completion">Project Completions</button>
+          <button class="gallery-filter-btn" data-filter="behind">Behind the Scenes</button>
+        </div>
+      </div>
+
+      <!-- Image Count -->
+      <div class="gallery-count">
+        <span id="gallery-count">24</span> images
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="gallery-masonry" id="gallery-masonry">
+
+        <!-- Project Photography -->
+        <div class="gallery-item gallery-item--tall reveal" data-category="projects" data-title="Royal Tower Residences" data-location="Dubai, UAE">
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&h=900&fit=crop" alt="Royal Tower Residences - luxury residential tower exterior" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Project Photography</span>
+            <h3 class="gallery-item__title">Royal Tower Residences</h3>
+            <p class="gallery-item__location">Dubai, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="projects" data-title="Marina Walk Commercial Hub" data-location="Abu Dhabi, UAE">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=450&fit=crop" alt="Marina Walk Commercial Hub - waterfront commercial complex" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Project Photography</span>
+            <h3 class="gallery-item__title">Marina Walk Commercial Hub</h3>
+            <p class="gallery-item__location">Abu Dhabi, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--wide reveal" data-category="projects" data-title="Jeddah Airport Expansion" data-location="Jeddah, Saudi Arabia">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109db05?w=900&h=450&fit=crop" alt="Jeddah Airport Expansion - international terminal facade" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Project Photography</span>
+            <h3 class="gallery-item__title">Jeddah Airport Expansion</h3>
+            <p class="gallery-item__location">Jeddah, Saudi Arabia</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="projects" data-title="Gulf Business Center" data-location="Bahrain">
+          <img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?w=600&h=450&fit=crop" alt="Gulf Business Center - Grade A office tower" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Project Photography</span>
+            <h3 class="gallery-item__title">Gulf Business Center</h3>
+            <p class="gallery-item__location">Bahrain</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--tall reveal" data-category="projects" data-title="Palm Vista Estates" data-location="Doha, Qatar">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&h=900&fit=crop" alt="Palm Vista Estates - luxury villa community" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Project Photography</span>
+            <h3 class="gallery-item__title">Palm Vista Estates</h3>
+            <p class="gallery-item__location">Doha, Qatar</p>
+          </div>
+        </div>
+
+        <!-- Company Events -->
+        <div class="gallery-item reveal" data-category="events" data-title="Big 5 Construct 2026" data-location="Dubai, UAE">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=450&fit=crop" alt="Big 5 Construct exhibition - JCC booth" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Company Event</span>
+            <h3 class="gallery-item__title">Big 5 Construct 2026</h3>
+            <p class="gallery-item__location">Dubai, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--wide reveal" data-category="events" data-title="Annual Company Gala" data-location="Dubai, UAE">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=900&h=450&fit=crop" alt="Annual company gala dinner" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Company Event</span>
+            <h3 class="gallery-item__title">Annual Company Gala</h3>
+            <p class="gallery-item__location">Dubai, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="events" data-title="Construction Innovation Seminar" data-location="Abu Dhabi, UAE">
+          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600&h=450&fit=crop" alt="Construction innovation seminar" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Company Event</span>
+            <h3 class="gallery-item__title">Innovation Seminar</h3>
+            <p class="gallery-item__location">Abu Dhabi, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--tall reveal" data-category="events" data-title="Safety Awards Ceremony" data-location="Dubai, UAE">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=900&fit=crop" alt="Safety awards ceremony" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Company Event</span>
+            <h3 class="gallery-item__title">Safety Awards Ceremony</h3>
+            <p class="gallery-item__location">Dubai, UAE</p>
+          </div>
+        </div>
+
+        <!-- Team Activities -->
+        <div class="gallery-item reveal" data-category="team" data-title="Team Building Day" data-location="Dubai, UAE">
+          <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=600&h=450&fit=crop" alt="Team building day activities" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Team Activity</span>
+            <h3 class="gallery-item__title">Team Building Day</h3>
+            <p class="gallery-item__location">Dubai, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--wide reveal" data-category="team" data-title="Annual Employee Gathering" data-location="Abu Dhabi, UAE">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=900&h=450&fit=crop" alt="Annual employee gathering" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Team Activity</span>
+            <h3 class="gallery-item__title">Annual Employee Gathering</h3>
+            <p class="gallery-item__location">Abu Dhabi, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="team" data-title="Training Workshop" data-location="Dubai, UAE">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&h=450&fit=crop" alt="Technical training workshop" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Team Activity</span>
+            <h3 class="gallery-item__title">Training Workshop</h3>
+            <p class="gallery-item__location">Dubai, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--tall reveal" data-category="team" data-title="CSR Beach Cleanup" data-location="Dubai, UAE">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&h=900&fit=crop" alt="Corporate social responsibility beach cleanup" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Team Activity</span>
+            <h3 class="gallery-item__title">CSR Beach Cleanup</h3>
+            <p class="gallery-item__location">Dubai, UAE</p>
+          </div>
+        </div>
+
+        <!-- Project Completions -->
+        <div class="gallery-item reveal" data-category="completion" data-title="Royal Tower Completion" data-location="Dubai, UAE">
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&h=450&fit=crop" alt="Royal Tower Residences project completion" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Project Completion</span>
+            <h3 class="gallery-item__title">Royal Tower Completion</h3>
+            <p class="gallery-item__location">Dubai, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--wide reveal" data-category="completion" data-title="Gulf Business Center Handover" data-location="Bahrain">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&h=450&fit=crop" alt="Gulf Business Center project handover" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Project Completion</span>
+            <h3 class="gallery-item__title">Gulf Business Center Handover</h3>
+            <p class="gallery-item__location">Bahrain</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="completion" data-title="Palm Vista Grand Opening" data-location="Doha, Qatar">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=450&fit=crop" alt="Palm Vista Estates grand opening" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Project Completion</span>
+            <h3 class="gallery-item__title">Palm Vista Grand Opening</h3>
+            <p class="gallery-item__location">Doha, Qatar</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--tall reveal" data-category="completion" data-title="Al Noor Hospital Inauguration" data-location="Sharjah, UAE">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=900&fit=crop" alt="Al Noor Hospital inauguration ceremony" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Project Completion</span>
+            <h3 class="gallery-item__title">Al Noor Hospital Inauguration</h3>
+            <p class="gallery-item__location">Sharjah, UAE</p>
+          </div>
+        </div>
+
+        <!-- Behind the Scenes -->
+        <div class="gallery-item reveal" data-category="behind" data-title="Fabrication Facility" data-location="Dubai, UAE">
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&h=450&fit=crop" alt="JCC fabrication facility" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Behind the Scenes</span>
+            <h3 class="gallery-item__title">Fabrication Facility</h3>
+            <p class="gallery-item__location">Dubai, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--wide reveal" data-category="behind" data-title="Installation Progress" data-location="Abu Dhabi, UAE">
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=900&h=450&fit=crop" alt="Facade installation progress" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Behind the Scenes</span>
+            <h3 class="gallery-item__title">Installation Progress</h3>
+            <p class="gallery-item__location">Abu Dhabi, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="behind" data-title="Quality Control Check" data-location="Dubai, UAE">
+          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&h=450&fit=crop" alt="Quality control inspection" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Behind the Scenes</span>
+            <h3 class="gallery-item__title">Quality Control Check</h3>
+            <p class="gallery-item__location">Dubai, UAE</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--tall reveal" data-category="behind" data-title="Team at Work" data-location="Riyadh, Saudi Arabia">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&h=900&fit=crop" alt="JCC team at work on site" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__badge">Behind the Scenes</span>
+            <h3 class="gallery-item__title">Team at Work</h3>
+            <p class="gallery-item__location">Riyadh, Saudi Arabia</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- No Results -->
+      <div class="gallery-no-results" id="gallery-no-results" style="display: none;">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <h3>No images found</h3>
+        <p>No images match the selected category.</p>
+        <button class="btn btn--primary" onclick="resetGalleryFilters()">View All Media</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-section__inner">
+        <div>
+          <h2 class="cta-section__title">Inspired by Our Work?</h2>
+          <p class="cta-section__text">Let's discuss how JCC can bring your construction vision to life.</p>
+        </div>
+        <div class="flex gap-4">
+          <a href="contact.html" class="btn btn--primary btn--lg">Contact Us</a>
+          <a href="projects.html" class="btn btn--outline btn--lg">View All Projects</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Component -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__main">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo" aria-label="JCC Home">
+          <div class="footer__logo-icon" aria-hidden="true">JCC</div>
+          <div class="footer__logo-text">
+            <span>Jameel Construction</span>
+            <span>Company</span>
+          </div>
+        </a>
+        <p class="footer__desc">
+          Building excellence since 1987. JCC is a leading international construction company delivering iconic projects across the Middle East and beyond.
+        </p>
+        <div class="footer__social">
+          <a href="https://linkedin.com/company/jcc" class="footer__social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://twitter.com/jcc_builds" class="footer__social-link" aria-label="Twitter" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://facebook.com/jccbuilds" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://instagram.com/jccbuilds" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Quick Links</h3>
+        <div class="footer__links">
+          <a href="about.html" class="footer__link">About Us</a>
+          <a href="services.html" class="footer__link">Our Services</a>
+          <a href="projects.html" class="footer__link">Project Portfolio</a>
+          <a href="products.html" class="footer__link">Products</a>
+          <a href="process.html" class="footer__link">Our Process</a>
+          <a href="careers.html" class="footer__link">Careers</a>
+          <a href="office-locations.html" class="footer__link">Office Locations</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Resources</h3>
+        <div class="footer__links">
+          <a href="news.html" class="footer__link">News & Media</a>
+          <a href="faqs.html" class="footer__link">FAQs</a>
+          <a href="downloads.html" class="footer__link">Downloads</a>
+          <a href="sitemap.html" class="footer__link">Sitemap</a>
+          <a href="search.html" class="footer__link">Search</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Contact</h3>
+        <div class="footer__links">
+          <a href="contact.html" class="footer__link">Contact Us</a>
+          <a href="get-in-touch.html" class="footer__link">Get In Touch</a>
+          <a href="tel:+97141234567" class="footer__link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +971 4 123 4567
+          </a>
+          <a href="mailto:info@jcc.ae" class="footer__link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@jcc.ae
+          </a>
+          <span class="footer__link" style="cursor: default;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Dubai, United Arab Emirates
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2026 Jameel Construction Company. All rights reserved.</p>
+      <div class="footer__bottom-links">
+        <a href="privacy.html" class="footer__bottom-link">Privacy Policy</a>
+        <a href="terms.html" class="footer__bottom-link">Terms & Conditions</a>
+        <a href="cookies.html" class="footer__bottom-link">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top Button -->
+<button class="back-to-top" aria-label="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Gallery filter functionality
+    const filterBtns = document.querySelectorAll('.gallery-filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    const noResults = document.getElementById('gallery-no-results');
+    const countEl = document.getElementById('gallery-count');
+
+    function updateCount() {
+      const visible = document.querySelectorAll('.gallery-item:not([style*="display: none"])').length;
+      countEl.textContent = visible;
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('gallery-filter-btn--active'));
+        btn.classList.add('gallery-filter-btn--active');
+
+        const filter = btn.dataset.filter;
+        let visibleCount = 0;
+
+        galleryItems.forEach(item => {
+          if (filter === 'all' || item.dataset.category === filter) {
+            item.style.display = '';
+            visibleCount++;
+          } else {
+            item.style.display = 'none';
+          }
+        });
+
+        noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+        updateCount();
+      });
+    });
+
+    function resetGalleryFilters() {
+      filterBtns.forEach(b => b.classList.remove('gallery-filter-btn--active'));
+      document.querySelector('[data-filter="all"]').classList.add('gallery-filter-btn--active');
+      galleryItems.forEach(item => item.style.display = '');
+      noResults.style.display = 'none';
+      updateCount();
+    }
+
+    // Lightbox functionality
+    class GalleryLightbox {
+      constructor() {
+        this.lightbox = null;
+        this.items = [];
+        this.currentIndex = 0;
+        this.init();
+      }
+
+      init() {
+        this.lightbox = document.createElement('div');
+        this.lightbox.className = 'lightbox';
+        this.lightbox.innerHTML = `
+          <div class="lightbox__content">
+            <span class="lightbox__counter"></span>
+            <button class="lightbox__close" aria-label="Close">&times;</button>
+            <button class="lightbox__nav lightbox__prev" aria-label="Previous">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <img src="" alt="">
+            <button class="lightbox__nav lightbox__next" aria-label="Next">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="lightbox__info">
+              <div class="lightbox__title"></div>
+              <div class="lightbox__meta"></div>
+            </div>
+          </div>
+        `;
+        document.body.appendChild(this.lightbox);
+
+        document.querySelectorAll('.gallery-item').forEach((item, index) => {
+          const img = item.querySelector('img');
+          if (img) {
+            this.items.push({
+              src: img.src,
+              alt: img.alt,
+              title: item.dataset.title || '',
+              location: item.dataset.location || ''
+            });
+            item.addEventListener('click', (e) => {
+              e.preventDefault();
+              this.open(index);
+            });
+          }
+        });
+
+        this.lightbox.querySelector('.lightbox__close').addEventListener('click', () => this.close());
+        this.lightbox.querySelector('.lightbox__prev').addEventListener('click', () => this.prev());
+        this.lightbox.querySelector('.lightbox__next').addEventListener('click', () => this.next());
+        this.lightbox.addEventListener('click', (e) => {
+          if (e.target === this.lightbox) this.close();
+        });
+
+        document.addEventListener('keydown', (e) => {
+          if (!this.lightbox.classList.contains('active')) return;
+          if (e.key === 'Escape') this.close();
+          if (e.key === 'ArrowLeft') this.prev();
+          if (e.key === 'ArrowRight') this.next();
+        });
+      }
+
+      open(index) {
+        this.currentIndex = index;
+        this.updateImage();
+        this.lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+
+      close() {
+        this.lightbox.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+
+      prev() {
+        this.currentIndex = (this.currentIndex - 1 + this.items.length) % this.items.length;
+        this.updateImage();
+      }
+
+      next() {
+        this.currentIndex = (this.currentIndex + 1) % this.items.length;
+        this.updateImage();
+      }
+
+      updateImage() {
+        const item = this.items[this.currentIndex];
+        const img = this.lightbox.querySelector('img');
+        const counter = this.lightbox.querySelector('.lightbox__counter');
+        const title = this.lightbox.querySelector('.lightbox__title');
+        const meta = this.lightbox.querySelector('.lightbox__meta');
+
+        img.src = item.src;
+        img.alt = item.alt;
+        counter.textContent = `${this.currentIndex + 1} / ${this.items.length}`;
+        title.textContent = item.title;
+        meta.textContent = item.location;
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      new GalleryLightbox();
+      updateCount();
+    });
+  </script>
+</body>
+</html>
