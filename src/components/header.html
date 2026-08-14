@@ -1,33 +1,48 @@
-<!-- Header Component -->
+﻿<!-- Header Component -->
 <header class="header" role="banner">
   <div class="header__inner">
-    <a href="index.html" class="header__logo" aria-label="JCC Home">
-      <div class="header__logo-icon" aria-hidden="true">JCC</div>
-      <div class="header__logo-text">
-        <span>Jameel Construction</span>
-        <span>Company</span>
-      </div>
+    <a href="{{var:base}}index.html" class="header__logo" aria-label="Jameel Construction Company — Home">
+      <img src="{{var:base}}assets/logo.png" alt="Jameel Construction Company" class="header__logo-img" width="284" height="379">
     </a>
 
     <nav class="nav" role="navigation" aria-label="Main navigation">
-      <a href="index.html" class="nav__link {{nav-home}}">Home</a>
-      <a href="about.html" class="nav__link {{nav-about}}">About Us</a>
-      <a href="services.html" class="nav__link {{nav-services}}">Services</a>
-      <a href="projects.html" class="nav__link {{nav-projects}}">Projects</a>
-      <a href="products.html" class="nav__link {{nav-products}}">Products</a>
-      <a href="gallery.html" class="nav__link {{nav-gallery}}">Gallery</a>
-      <a href="case-studies.html" class="nav__link {{nav-case-studies}}">Case Studies</a>
-      <a href="process.html" class="nav__link {{nav-process}}">Our Process</a>
-      <a href="news.html" class="nav__link {{nav-news}}">News & Media</a>
-      <a href="careers.html" class="nav__link {{nav-careers}}">Careers</a>
+      <a href="{{var:base}}index.html" class="nav__link">Home</a>
+
+      <div class="nav__item">
+        <button type="button" class="nav__trigger" aria-expanded="false" aria-controls="dropdown-about" aria-haspopup="true">
+          About Us
+          <svg class="nav__chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav__dropdown" id="dropdown-about">
+          <a href="{{var:base}}about.html#overview" class="nav__dropdown-link">Company Overview</a>
+          <a href="{{var:base}}services.html" class="nav__dropdown-link">Services</a>
+          <a href="{{var:base}}products.html" class="nav__dropdown-link">Products</a>
+          <a href="{{var:base}}about.html#expertise" class="nav__dropdown-link">Our Expertise</a>
+          <a href="{{var:base}}about.html#capabilities" class="nav__dropdown-link">Our Capabilities</a>
+          <a href="{{var:base}}process.html" class="nav__dropdown-link">Our Process</a>
+        </div>
+      </div>
+
+      <div class="nav__item">
+        <button type="button" class="nav__trigger" aria-expanded="false" aria-controls="dropdown-projects" aria-haspopup="true">
+          Projects
+          <svg class="nav__chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav__dropdown" id="dropdown-projects">
+          <a href="{{var:base}}projects.html" class="nav__dropdown-link">Projects</a>
+          <a href="{{var:base}}gallery.html" class="nav__dropdown-link">Gallery</a>
+          <a href="{{var:base}}case-studies.html" class="nav__dropdown-link">Case Studies</a>
+          <a href="{{var:base}}projects.html#all-projects" class="nav__dropdown-link">Project Details</a>
+        </div>
+      </div>
+
+      <a href="{{var:base}}careers.html" class="nav__link">Careers</a>
+      <a href="{{var:base}}contact.html" class="nav__link">Contact</a>
     </nav>
 
     <div class="header__actions">
-      <a href="contact.html" class="header__cta {{nav-contact-cta}}">Contact Us</a>
-      <a href="search.html" class="header__search" aria-label="Search">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-      </a>
-      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <a href="{{var:base}}contact.html" class="header__cta">Get a Quote</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
         <span class="menu-toggle__bar"></span>
         <span class="menu-toggle__bar"></span>
         <span class="menu-toggle__bar"></span>
@@ -37,25 +52,55 @@
 </header>
 
 <!-- Mobile Navigation -->
-<nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
-  <a href="index.html" class="mobile-nav__link {{mobile-nav-home}}">Home</a>
-  <a href="about.html" class="mobile-nav__link {{mobile-nav-about}}">About Us</a>
-  <a href="services.html" class="mobile-nav__link {{mobile-nav-services}}">Services</a>
-  <a href="projects.html" class="mobile-nav__link {{mobile-nav-projects}}">Projects</a>
-  <a href="products.html" class="mobile-nav__link {{mobile-nav-products}}">Products</a>
-  <a href="gallery.html" class="mobile-nav__link {{mobile-nav-gallery}}">Gallery</a>
-  <a href="case-studies.html" class="mobile-nav__link {{mobile-nav-case-studies}}">Case Studies</a>
-  <a href="process.html" class="mobile-nav__link {{mobile-nav-process}}">Our Process</a>
-  <a href="news.html" class="mobile-nav__link {{mobile-nav-news}}">News & Media</a>
-  <a href="careers.html" class="mobile-nav__link {{mobile-nav-careers}}">Careers</a>
-  <a href="contact.html" class="mobile-nav__link {{mobile-nav-contact}}">Contact Us</a>
+<div class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+  <div class="mobile-nav__panel">
+    <div class="mobile-nav__head">
+      <span class="mobile-nav__title">Menu</span>
+      <button class="mobile-nav__close" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav__links" aria-label="Mobile navigation">
+      <a href="{{var:base}}index.html" class="mobile-nav__link">Home</a>
 
-  <div class="mobile-nav__footer">
-    <p class="mobile-nav__contact">Get in touch</p>
-    <a href="tel:+97141234567">+971 4 123 4567</a>
-    <a href="mailto:info@jcc.ae">info@jcc.ae</a>
-    <div style="margin-top: var(--space-6);">
-      <a href="contact.html" class="btn btn--primary btn--lg" style="width: 100%;">Contact Us</a>
+      <div class="mobile-nav__group">
+        <button type="button" class="mobile-nav__trigger" aria-expanded="false" aria-controls="mobile-sub-about">
+          About Us
+          <svg class="mobile-nav__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="mobile-nav__sub" id="mobile-sub-about">
+          <a href="{{var:base}}about.html#overview" class="mobile-nav__sub-link">Company Overview</a>
+          <a href="{{var:base}}services.html" class="mobile-nav__sub-link">Services</a>
+          <a href="{{var:base}}products.html" class="mobile-nav__sub-link">Products</a>
+          <a href="{{var:base}}about.html#expertise" class="mobile-nav__sub-link">Our Expertise</a>
+          <a href="{{var:base}}about.html#capabilities" class="mobile-nav__sub-link">Our Capabilities</a>
+          <a href="{{var:base}}process.html" class="mobile-nav__sub-link">Our Process</a>
+        </div>
+      </div>
+
+      <div class="mobile-nav__group">
+        <button type="button" class="mobile-nav__trigger" aria-expanded="false" aria-controls="mobile-sub-projects">
+          Projects
+          <svg class="mobile-nav__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="mobile-nav__sub" id="mobile-sub-projects">
+          <a href="{{var:base}}projects.html" class="mobile-nav__sub-link">Projects</a>
+          <a href="{{var:base}}gallery.html" class="mobile-nav__sub-link">Gallery</a>
+          <a href="{{var:base}}case-studies.html" class="mobile-nav__sub-link">Case Studies</a>
+          <a href="{{var:base}}projects.html#all-projects" class="mobile-nav__sub-link">Project Details</a>
+        </div>
+      </div>
+
+      <a href="{{var:base}}careers.html" class="mobile-nav__link">Careers</a>
+      <a href="{{var:base}}contact.html" class="mobile-nav__link">Contact</a>
+    </nav>
+    <div class="mobile-nav__footer">
+      <p class="mobile-nav__contact">Get in touch</p>
+      <a href="tel:+966542060413">+966 54 2060 413</a>
+      <a href="mailto:jamilsonsjiccc@gmail.com">jamilsonsjiccc@gmail.com</a>
+      <div style="margin-top: var(--space-6);">
+        <a href="{{var:base}}contact.html" class="btn btn--primary btn--lg" style="width: 100%;">Get a Quote</a>
+      </div>
     </div>
   </div>
-</nav>
+</div>

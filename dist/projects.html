@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Projects - Jameel Construction Company</title>
-  <meta name="description" content="Explore JCC's portfolio of landmark construction projects including residential towers, commercial complexes, and infrastructure developments across the Middle East.">
+  <meta name="description" content="Explore JCC's projects in manufacturing, supply and installation for the aluminium, glass and wood sectors — window systems, doors, glass facades and ACP cladding across Saudi Arabia.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
@@ -14,36 +14,51 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 </head>
 <body>
-  <!-- Header Component -->
+  ﻿<!-- Header Component -->
 <header class="header" role="banner">
   <div class="header__inner">
-    <a href="index.html" class="header__logo" aria-label="JCC Home">
-      <div class="header__logo-icon" aria-hidden="true">JCC</div>
-      <div class="header__logo-text">
-        <span>Jameel Construction</span>
-        <span>Company</span>
-      </div>
+    <a href="index.html" class="header__logo" aria-label="Jameel Construction Company — Home">
+      <img src="assets/logo.png" alt="Jameel Construction Company" class="header__logo-img" width="284" height="379">
     </a>
 
     <nav class="nav" role="navigation" aria-label="Main navigation">
-      <a href="index.html" class="nav__link {{nav-home}}">Home</a>
-      <a href="about.html" class="nav__link {{nav-about}}">About Us</a>
-      <a href="services.html" class="nav__link {{nav-services}}">Services</a>
-      <a href="projects.html" class="nav__link {{nav-projects}}">Projects</a>
-      <a href="products.html" class="nav__link {{nav-products}}">Products</a>
-      <a href="gallery.html" class="nav__link {{nav-gallery}}">Gallery</a>
-      <a href="case-studies.html" class="nav__link {{nav-case-studies}}">Case Studies</a>
-      <a href="process.html" class="nav__link {{nav-process}}">Our Process</a>
-      <a href="news.html" class="nav__link {{nav-news}}">News & Media</a>
-      <a href="careers.html" class="nav__link {{nav-careers}}">Careers</a>
+      <a href="index.html" class="nav__link">Home</a>
+
+      <div class="nav__item">
+        <button type="button" class="nav__trigger" aria-expanded="false" aria-controls="dropdown-about" aria-haspopup="true">
+          About Us
+          <svg class="nav__chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav__dropdown" id="dropdown-about">
+          <a href="about.html#overview" class="nav__dropdown-link">Company Overview</a>
+          <a href="services.html" class="nav__dropdown-link">Services</a>
+          <a href="products.html" class="nav__dropdown-link">Products</a>
+          <a href="about.html#expertise" class="nav__dropdown-link">Our Expertise</a>
+          <a href="about.html#capabilities" class="nav__dropdown-link">Our Capabilities</a>
+          <a href="process.html" class="nav__dropdown-link">Our Process</a>
+        </div>
+      </div>
+
+      <div class="nav__item">
+        <button type="button" class="nav__trigger" aria-expanded="false" aria-controls="dropdown-projects" aria-haspopup="true">
+          Projects
+          <svg class="nav__chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav__dropdown" id="dropdown-projects">
+          <a href="projects.html" class="nav__dropdown-link">Projects</a>
+          <a href="gallery.html" class="nav__dropdown-link">Gallery</a>
+          <a href="case-studies.html" class="nav__dropdown-link">Case Studies</a>
+          <a href="projects.html#all-projects" class="nav__dropdown-link">Project Details</a>
+        </div>
+      </div>
+
+      <a href="careers.html" class="nav__link">Careers</a>
+      <a href="contact.html" class="nav__link">Contact</a>
     </nav>
 
     <div class="header__actions">
-      <a href="contact.html" class="header__cta {{nav-contact-cta}}">Contact Us</a>
-      <a href="search.html" class="header__search" aria-label="Search">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-      </a>
-      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <a href="contact.html" class="header__cta">Get a Quote</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
         <span class="menu-toggle__bar"></span>
         <span class="menu-toggle__bar"></span>
         <span class="menu-toggle__bar"></span>
@@ -53,42 +68,72 @@
 </header>
 
 <!-- Mobile Navigation -->
-<nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
-  <a href="index.html" class="mobile-nav__link {{mobile-nav-home}}">Home</a>
-  <a href="about.html" class="mobile-nav__link {{mobile-nav-about}}">About Us</a>
-  <a href="services.html" class="mobile-nav__link {{mobile-nav-services}}">Services</a>
-  <a href="projects.html" class="mobile-nav__link {{mobile-nav-projects}}">Projects</a>
-  <a href="products.html" class="mobile-nav__link {{mobile-nav-products}}">Products</a>
-  <a href="gallery.html" class="mobile-nav__link {{mobile-nav-gallery}}">Gallery</a>
-  <a href="case-studies.html" class="mobile-nav__link {{mobile-nav-case-studies}}">Case Studies</a>
-  <a href="process.html" class="mobile-nav__link {{mobile-nav-process}}">Our Process</a>
-  <a href="news.html" class="mobile-nav__link {{mobile-nav-news}}">News & Media</a>
-  <a href="careers.html" class="mobile-nav__link {{mobile-nav-careers}}">Careers</a>
-  <a href="contact.html" class="mobile-nav__link {{mobile-nav-contact}}">Contact Us</a>
+<div class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+  <div class="mobile-nav__panel">
+    <div class="mobile-nav__head">
+      <span class="mobile-nav__title">Menu</span>
+      <button class="mobile-nav__close" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav__links" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-nav__link">Home</a>
 
-  <div class="mobile-nav__footer">
-    <p class="mobile-nav__contact">Get in touch</p>
-    <a href="tel:+97141234567">+971 4 123 4567</a>
-    <a href="mailto:info@jcc.ae">info@jcc.ae</a>
-    <div style="margin-top: var(--space-6);">
-      <a href="contact.html" class="btn btn--primary btn--lg" style="width: 100%;">Contact Us</a>
+      <div class="mobile-nav__group">
+        <button type="button" class="mobile-nav__trigger" aria-expanded="false" aria-controls="mobile-sub-about">
+          About Us
+          <svg class="mobile-nav__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="mobile-nav__sub" id="mobile-sub-about">
+          <a href="about.html#overview" class="mobile-nav__sub-link">Company Overview</a>
+          <a href="services.html" class="mobile-nav__sub-link">Services</a>
+          <a href="products.html" class="mobile-nav__sub-link">Products</a>
+          <a href="about.html#expertise" class="mobile-nav__sub-link">Our Expertise</a>
+          <a href="about.html#capabilities" class="mobile-nav__sub-link">Our Capabilities</a>
+          <a href="process.html" class="mobile-nav__sub-link">Our Process</a>
+        </div>
+      </div>
+
+      <div class="mobile-nav__group">
+        <button type="button" class="mobile-nav__trigger" aria-expanded="false" aria-controls="mobile-sub-projects">
+          Projects
+          <svg class="mobile-nav__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="mobile-nav__sub" id="mobile-sub-projects">
+          <a href="projects.html" class="mobile-nav__sub-link">Projects</a>
+          <a href="gallery.html" class="mobile-nav__sub-link">Gallery</a>
+          <a href="case-studies.html" class="mobile-nav__sub-link">Case Studies</a>
+          <a href="projects.html#all-projects" class="mobile-nav__sub-link">Project Details</a>
+        </div>
+      </div>
+
+      <a href="careers.html" class="mobile-nav__link">Careers</a>
+      <a href="contact.html" class="mobile-nav__link">Contact</a>
+    </nav>
+    <div class="mobile-nav__footer">
+      <p class="mobile-nav__contact">Get in touch</p>
+      <a href="tel:+966542060413">+966 54 2060 413</a>
+      <a href="mailto:jamilsonsjiccc@gmail.com">jamilsonsjiccc@gmail.com</a>
+      <div style="margin-top: var(--space-6);">
+        <a href="contact.html" class="btn btn--primary btn--lg" style="width: 100%;">Get a Quote</a>
+      </div>
     </div>
   </div>
-</nav>
+</div>
 
   <!-- ============================================================
        HERO
        ============================================================ -->
   <section class="projects-hero">
     <div class="projects-hero__bg" aria-hidden="true">
-      <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&h=800&fit=crop" alt="" aria-hidden="true" loading="eager">
+      <img src="assets/pdf/web/p16_02.jpg" alt="" aria-hidden="true" loading="eager">
       <div class="projects-hero__overlay"></div>
     </div>
     <div class="container projects-hero__content">
       <span class="projects-hero__label">Portfolio</span>
       <h1 class="projects-hero__title">Our Projects</h1>
       <p class="projects-hero__subtitle">
-        A showcase of our finest work across the Middle East. From towering skyscrapers to intricate architectural facades, every project reflects our commitment to quality, innovation, and client satisfaction.
+        A selection of JCC's works in manufacturing, supply and installation for the aluminium, glass and wood sectors — window systems, doors, glass facades, ACP cladding and decorative cladding alternatives, executed by expert engineers and skilled, trained technicians.
       </p>
     </div>
   </section>
@@ -100,86 +145,20 @@
     <div class="container">
       <div class="projects-stats">
         <div class="projects-stats__item reveal">
-          <div class="projects-stats__number">500+</div>
-          <div class="projects-stats__label">Projects Completed</div>
+          <div class="projects-stats__number">In-House</div>
+          <div class="projects-stats__label">Manufacturing, Supply &amp; Installation</div>
         </div>
         <div class="projects-stats__item reveal">
-          <div class="projects-stats__number">12</div>
-          <div class="projects-stats__label">Countries</div>
+          <div class="projects-stats__number">Approved Specs</div>
+          <div class="projects-stats__label">Approved Sizes &amp; Specifications</div>
         </div>
         <div class="projects-stats__item reveal">
-          <div class="projects-stats__number">2M+</div>
-          <div class="projects-stats__label">SQM Delivered</div>
+          <div class="projects-stats__number">All Sizes</div>
+          <div class="projects-stats__label">Various Sizes According to Order</div>
         </div>
         <div class="projects-stats__item reveal">
-          <div class="projects-stats__number">25+</div>
-          <div class="projects-stats__label">Years Experience</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       FEATURED PROJECTS
-       ============================================================ -->
-  <section class="section section--alt section--lg">
-    <div class="container">
-      <div class="section-header section-header--center">
-        <span class="section-header__label">Featured</span>
-        <h2 class="section-header__title">Featured Projects</h2>
-        <p class="section-header__desc">
-          Highlighting our most significant and award-winning projects that demonstrate our capabilities.
-        </p>
-      </div>
-
-      <div class="projects-featured">
-        <a href="projects/royal-tower-residences.html" class="projects-featured__main reveal">
-          <div class="projects-featured__image">
-            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=900&h=600&fit=crop" alt="Royal Tower Residences - luxury residential tower in Dubai" loading="lazy">
-          </div>
-          <div class="projects-featured__content">
-            <span class="projects-featured__badge">Residential</span>
-            <h3 class="projects-featured__title">Royal Tower Residences</h3>
-            <p class="projects-featured__text">A landmark 32-storey residential tower featuring luxury apartments with panoramic city views, premium amenities, and sustainable design principles.</p>
-            <div class="projects-featured__meta">
-              <span>Dubai, UAE</span>
-              <span>2024</span>
-              <span>45,000 sqm</span>
-            </div>
-            <span class="projects-featured__link">View Project →</span>
-          </div>
-        </a>
-
-        <div class="projects-featured__side">
-          <a href="projects/marina-walk-commercial.html" class="projects-featured__card reveal">
-            <div class="projects-featured__card-image">
-              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" alt="Marina Walk Commercial Hub - waterfront commercial complex" loading="lazy">
-            </div>
-            <div class="projects-featured__card-content">
-              <span class="projects-featured__badge">Commercial</span>
-              <h3 class="projects-featured__card-title">Marina Walk Commercial Hub</h3>
-              <p class="projects-featured__card-text">A premium waterfront commercial complex with retail spaces, offices, and dining facilities overlooking the marina.</p>
-              <div class="projects-featured__card-meta">
-                <span>Abu Dhabi, UAE</span>
-                <span>2023</span>
-              </div>
-            </div>
-          </a>
-
-          <a href="projects/jeddah-airport-expansion.html" class="projects-featured__card reveal">
-            <div class="projects-featured__card-image">
-              <img src="https://images.unsplash.com/photo-1436491865332-7a61a109db05?w=600&h=400&fit=crop" alt="Jeddah Airport Expansion - international terminal expansion" loading="lazy">
-            </div>
-            <div class="projects-featured__card-content">
-              <span class="projects-featured__badge">Infrastructure</span>
-              <h3 class="projects-featured__card-title">Jeddah Airport Expansion</h3>
-              <p class="projects-featured__card-text">Major expansion of the international terminal including new gates, lounges, and passenger facilities.</p>
-              <div class="projects-featured__card-meta">
-                <span>Jeddah, Saudi Arabia</span>
-                <span>2025</span>
-              </div>
-            </div>
-          </a>
+          <div class="projects-stats__number">Gov &amp; Private</div>
+          <div class="projects-stats__label">Government &amp; Private Sector Projects</div>
         </div>
       </div>
     </div>
@@ -188,281 +167,82 @@
   <!-- ============================================================
        ALL PROJECTS
        ============================================================ -->
-  <section class="section section--lg" id="all-projects">
+  <section class="section section--alt section--lg" id="all-projects">
     <div class="container">
       <div class="section-header section-header--center">
         <span class="section-header__label">Portfolio</span>
-        <h2 class="section-header__title">All Projects</h2>
+        <h2 class="section-header__title">Our Projects</h2>
         <p class="section-header__desc">
-          Browse our complete portfolio by category. Every project represents our dedication to excellence.
+          Browse our delivered works in Riyadh and Al Khobar, Saudi Arabia.
         </p>
       </div>
 
-      <!-- Filter Buttons -->
-      <div class="projects-filter reveal">
+      <!-- Status Filters -->
+      <div class="projects-filter" role="group" aria-label="Filter projects by status">
         <div class="projects-filter__list">
-          <button class="projects-filter__btn projects-filter__btn--active" data-filter="all">All Projects</button>
-          <button class="projects-filter__btn" data-filter="commercial">Commercial</button>
-          <button class="projects-filter__btn" data-filter="residential">Residential</button>
-          <button class="projects-filter__btn" data-filter="government">Government</button>
-          <button class="projects-filter__btn" data-filter="industrial">Industrial</button>
-          <button class="projects-filter__btn" data-filter="religious">Religious</button>
-          <button class="projects-filter__btn" data-filter="healthcare">Healthcare</button>
-          <button class="projects-filter__btn" data-filter="education">Education</button>
+          <button type="button" class="projects-filter__btn projects-filter__btn--active" data-filter="all" id="filter-all" aria-pressed="true">All</button>
+          <button type="button" class="projects-filter__btn" data-filter="completed" id="filter-completed" aria-pressed="false">Completed</button>
+          <button type="button" class="projects-filter__btn" data-filter="ongoing" id="filter-ongoing" aria-pressed="false">Ongoing</button>
+          <button type="button" class="projects-filter__btn" data-filter="upcoming" id="filter-upcoming" aria-pressed="false">Upcoming</button>
+          <button type="button" class="projects-filter__btn" data-filter="future" id="filter-future" aria-pressed="false">Future</button>
         </div>
       </div>
 
       <!-- Projects Grid -->
       <div class="projects-grid" id="projects-grid">
 
-        <!-- Royal Tower Residences -->
-        <a href="projects/royal-tower-residences.html" class="projects-card reveal" data-category="residential">
+        <!-- Al Thawan District -->
+        <a href="projects/al-thawan-district-al-khobar.html" class="projects-card reveal" data-status="completed">
           <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&h=400&fit=crop" alt="Royal Tower Residences - luxury residential tower" loading="lazy">
-            <span class="projects-card__badge">Residential</span>
+            <img src="assets/pdf/web/p13_02.jpg" alt="Al Thawan District, Al Khobar — aluminium and glass works by JCC" loading="lazy">
+            <span class="projects-card__badge projects-card__badge--status">Completed</span>
           </div>
           <div class="projects-card__body">
-            <h3 class="projects-card__title">Royal Tower Residences</h3>
-            <p class="projects-card__location">Dubai, UAE</p>
-            <p class="projects-card__text">A landmark 32-storey residential tower featuring luxury apartments with panoramic city views and premium amenities.</p>
+            <h3 class="projects-card__title">Al Thawan District</h3>
+            <p class="projects-card__location">Al Khobar, Saudi Arabia</p>
+            <p class="projects-card__text">Aluminium and glass works executed in various sizes to order in the Al Thawan District of Al Khobar.</p>
             <span class="projects-card__link">View Project →</span>
           </div>
         </a>
 
-        <!-- Marina Walk Commercial Hub -->
-        <a href="projects/marina-walk-commercial.html" class="projects-card reveal" data-category="commercial">
+        <!-- Murooj District -->
+        <a href="projects/murooj-district-riyadh.html" class="projects-card reveal" data-status="completed">
           <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" alt="Marina Walk Commercial Hub - waterfront commercial complex" loading="lazy">
-            <span class="projects-card__badge">Commercial</span>
+            <img src="assets/pdf/web/p14_02.jpg" alt="Murooj District, Riyadh — aluminium and glass works by JCC" loading="lazy">
+            <span class="projects-card__badge projects-card__badge--status">Completed</span>
           </div>
           <div class="projects-card__body">
-            <h3 class="projects-card__title">Marina Walk Commercial Hub</h3>
-            <p class="projects-card__location">Abu Dhabi, UAE</p>
-            <p class="projects-card__text">A premium waterfront commercial complex with retail spaces, offices, and dining facilities overlooking the marina.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- Jeddah Airport Expansion -->
-        <a href="projects/jeddah-airport-expansion.html" class="projects-card reveal" data-category="government">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109db05?w=600&h=400&fit=crop" alt="Jeddah Airport Expansion - international terminal" loading="lazy">
-            <span class="projects-card__badge">Government</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">Jeddah Airport Expansion</h3>
-            <p class="projects-card__location">Jeddah, Saudi Arabia</p>
-            <p class="projects-card__text">Major expansion of the international terminal including new gates, lounges, and passenger facilities.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- Palm Vista Estates -->
-        <a href="projects/palm-vista-estates.html" class="projects-card reveal" data-category="residential">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&h=400&fit=crop" alt="Palm Vista Estates - luxury villa community" loading="lazy">
-            <span class="projects-card__badge">Residential</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">Palm Vista Estates</h3>
-            <p class="projects-card__location">Doha, Qatar</p>
-            <p class="projects-card__text">An exclusive community of 120 luxury villas with private beaches and world-class amenities.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- Gulf Business Center -->
-        <a href="projects/gulf-business-center.html" class="projects-card reveal" data-category="commercial">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?w=600&h=400&fit=crop" alt="Gulf Business Center - Grade A office tower" loading="lazy">
-            <span class="projects-card__badge">Commercial</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">Gulf Business Center</h3>
-            <p class="projects-card__location">Bahrain</p>
-            <p class="projects-card__text">A Grade A office tower with LEED Gold certification and smart building technology.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- Kuwait Industrial Complex -->
-        <a href="projects/kuwait-industrial-complex.html" class="projects-card reveal" data-category="industrial">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?w=600&h=400&fit=crop" alt="Kuwait Industrial Complex - manufacturing facility" loading="lazy">
-            <span class="projects-card__badge">Industrial</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">Kuwait Industrial Complex</h3>
-            <p class="projects-card__location">Kuwait City, Kuwait</p>
-            <p class="projects-card__text">A state-of-the-art manufacturing facility with automated production lines and warehouse space.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- Dubai Metro Extension -->
-        <a href="projects/dubai-metro-extension.html" class="projects-card reveal" data-category="government">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=600&h=400&fit=crop" alt="Dubai Metro Extension - metro line extension" loading="lazy">
-            <span class="projects-card__badge">Government</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">Dubai Metro Extension</h3>
-            <p class="projects-card__location">Dubai, UAE</p>
-            <p class="projects-card__text">12km metro line extension connecting key commercial and residential districts.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- Oman Beach Resort -->
-        <a href="projects/oman-beach-resort.html" class="projects-card reveal" data-category="residential">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop" alt="Oman Beach Resort - luxury beachfront resort" loading="lazy">
-            <span class="projects-card__badge">Residential</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">Oman Beach Resort</h3>
-            <p class="projects-card__location">Muscat, Oman</p>
-            <p class="projects-card__text">A luxury beachfront resort with 200 rooms, spa, and conference facilities.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- Riyadh Tech Park -->
-        <a href="projects/riyadh-tech-park.html" class="projects-card reveal" data-category="commercial">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=400&fit=crop" alt="Riyadh Tech Park - technology campus" loading="lazy">
-            <span class="projects-card__badge">Commercial</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">Riyadh Tech Park</h3>
+            <h3 class="projects-card__title">Murooj District</h3>
             <p class="projects-card__location">Riyadh, Saudi Arabia</p>
-            <p class="projects-card__text">A cutting-edge technology campus with smart building features and sustainability focus.</p>
+            <p class="projects-card__text">Windows, doors and facade systems manufactured, supplied and installed to approved specifications.</p>
             <span class="projects-card__link">View Project →</span>
           </div>
         </a>
 
-        <!-- Sheikh Zayed Grand Mosque Extension -->
-        <a href="projects/sheikh-zayed-mosque-extension.html" class="projects-card reveal" data-category="religious">
+        <!-- Al Malqa District -->
+        <a href="projects/al-malqa-district-riyadh.html" class="projects-card reveal" data-status="completed">
           <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?w=600&h=400&fit=crop" alt="Sheikh Zayed Grand Mosque Extension - religious landmark" loading="lazy">
-            <span class="projects-card__badge">Religious</span>
+            <img src="assets/pdf/web/p15_02.jpg" alt="Al Malqa District, Riyadh — aluminium and glass works by JCC" loading="lazy">
+            <span class="projects-card__badge projects-card__badge--status">Completed</span>
           </div>
           <div class="projects-card__body">
-            <h3 class="projects-card__title">Sheikh Zayed Mosque Extension</h3>
-            <p class="projects-card__location">Abu Dhabi, UAE</p>
-            <p class="projects-card__text">Expansion and renovation of the iconic mosque's visitor facilities and courtyard areas.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- Al Noor Hospital -->
-        <a href="projects/al-noor-hospital.html" class="projects-card reveal" data-category="healthcare">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop" alt="Al Noor Hospital - modern healthcare facility" loading="lazy">
-            <span class="projects-card__badge">Healthcare</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">Al Noor Hospital</h3>
-            <p class="projects-card__location">Sharjah, UAE</p>
-            <p class="projects-card__text">A 200-bed modern hospital with advanced medical facilities and patient-centred design.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- King Saud University -->
-        <a href="projects/king-saud-university.html" class="projects-card reveal" data-category="education">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=600&h=400&fit=crop" alt="King Saud University - campus expansion project" loading="lazy">
-            <span class="projects-card__badge">Education</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">King Saud University</h3>
+            <h3 class="projects-card__title">Al Malqa District</h3>
             <p class="projects-card__location">Riyadh, Saudi Arabia</p>
-            <p class="projects-card__text">Campus expansion including new faculty buildings, research labs, and student facilities.</p>
+            <p class="projects-card__text">Aluminium and glass systems manufactured, supplied and installed with precision and quality.</p>
             <span class="projects-card__link">View Project →</span>
           </div>
         </a>
 
-        <!-- Doha Festival City -->
-        <a href="projects/doha-festival-city.html" class="projects-card reveal" data-category="commercial">
+        <!-- Al Arqa District -->
+        <a href="projects/al-arqa-district-riyadh.html" class="projects-card reveal" data-status="completed">
           <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1519566335946-e6f65f4a25de?w=600&h=400&fit=crop" alt="Doha Festival City - mixed-use development" loading="lazy">
-            <span class="projects-card__badge">Commercial</span>
+            <img src="assets/pdf/web/p20_02.jpg" alt="Al Arqa District, Riyadh — aluminium and glass works by JCC" loading="lazy">
+            <span class="projects-card__badge projects-card__badge--status">Completed</span>
           </div>
           <div class="projects-card__body">
-            <h3 class="projects-card__title">Doha Festival City</h3>
-            <p class="projects-card__location">Doha, Qatar</p>
-            <p class="projects-card__text">A massive mixed-use development featuring retail, entertainment, and residential components.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- NEOM Bay Hospital -->
-        <a href="projects/neom-bay-hospital.html" class="projects-card reveal" data-category="healthcare">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?w=600&h=400&fit=crop" alt="NEOM Bay Hospital - futuristic healthcare facility" loading="lazy">
-            <span class="projects-card__badge">Healthcare</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">NEOM Bay Hospital</h3>
-            <p class="projects-card__location">NEOM, Saudi Arabia</p>
-            <p class="projects-card__text">A futuristic healthcare facility within the NEOM development featuring smart hospital technology.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- American University of Dubai -->
-        <a href="projects/american-university-dubai.html" class="projects-card reveal" data-category="education">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=600&h=400&fit=crop" alt="American University of Dubai - campus modernization" loading="lazy">
-            <span class="projects-card__badge">Education</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">American University of Dubai</h3>
-            <p class="projects-card__location">Dubai, UAE</p>
-            <p class="projects-card__text">Campus modernization including new academic buildings, library, and student centre.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- Abu Dhabi Government Complex -->
-        <a href="projects/abu-dhabi-government-complex.html" class="projects-card reveal" data-category="government">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" alt="Abu Dhabi Government Complex - administrative headquarters" loading="lazy">
-            <span class="projects-card__badge">Government</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">Abu Dhabi Government Complex</h3>
-            <p class="projects-card__location">Abu Dhabi, UAE</p>
-            <p class="projects-card__text">A prestigious administrative headquarters featuring sustainable design and smart building systems.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- Saudi Aramco Facility -->
-        <a href="projects/saudi-aramco-facility.html" class="projects-card reveal" data-category="industrial">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&h=400&fit=crop" alt="Saudi Aramco Facility - industrial processing plant" loading="lazy">
-            <span class="projects-card__badge">Industrial</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">Saudi Aramco Facility</h3>
-            <p class="projects-card__location">Dhahran, Saudi Arabia</p>
-            <p class="projects-card__text">Industrial processing facility with specialized cladding and facade systems for extreme conditions.</p>
-            <span class="projects-card__link">View Project →</span>
-          </div>
-        </a>
-
-        <!-- King Abdulaziz Center -->
-        <a href="projects/king-abdulaziz-center.html" class="projects-card reveal" data-category="cultural">
-          <div class="projects-card__image">
-            <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=600&h=400&fit=crop" alt="King Abdulaziz Center for World Culture" loading="lazy">
-            <span class="projects-card__badge">Cultural</span>
-          </div>
-          <div class="projects-card__body">
-            <h3 class="projects-card__title">King Abdulaziz Center</h3>
-            <p class="projects-card__location">Dhahran, Saudi Arabia</p>
-            <p class="projects-card__text">Cultural centre featuring complex geometric facade systems and innovative architectural design.</p>
+            <h3 class="projects-card__title">Al Arqa District</h3>
+            <p class="projects-card__location">Riyadh, Saudi Arabia</p>
+            <p class="projects-card__text">Windows, doors, glass facades and cladding systems delivered in the Al Arqa District of Riyadh.</p>
             <span class="projects-card__link">View Project →</span>
           </div>
         </a>
@@ -473,8 +253,8 @@
       <div class="projects-no-results" id="no-results" style="display: none;">
         <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         <h3>No projects found</h3>
-        <p>No projects match the selected category. Try selecting a different filter.</p>
-        <button class="btn btn--primary" onclick="resetFilters()">View All Projects</button>
+        <p>No projects match this status yet. Please contact us for more information about our projects.</p>
+        <button type="button" class="btn btn--primary">View All Projects</button>
       </div>
     </div>
   </section>
@@ -497,7 +277,7 @@
     </div>
   </section>
 
-  <!-- Footer Component -->
+  ﻿<!-- Footer Component -->
 <footer class="footer" role="contentinfo">
   <div class="container">
     <div class="footer__main">
@@ -508,66 +288,76 @@
             <span>Jameel Construction</span>
             <span>Company</span>
           </div>
+          <span style="align-self: center; font-family: 'Segoe UI', 'Cairo', system-ui, sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.02em;">شركة تعمير الجميل</span>
         </a>
         <p class="footer__desc">
-          Building excellence since 1987. JCC is a leading international construction company delivering iconic projects across the Middle East and beyond.
+          Jameel Construction Company (JCC) specialises in the manufacturing, supply and installation of aluminium, glass and wood works in various sizes according to order, using approved standards and specifications, with offices in Riyadh and Al Khobar, Saudi Arabia.
         </p>
-        <div class="footer__social">
-          <a href="https://linkedin.com/company/jcc" class="footer__social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </a>
-          <a href="https://twitter.com/jcc_builds" class="footer__social-link" aria-label="Twitter" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          </a>
-          <a href="https://facebook.com/jccbuilds" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-          </a>
-          <a href="https://instagram.com/jccbuilds" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-          </a>
+        <a href="https://www.jcc-ksa.com" class="footer__link footer__link--web" target="_blank" rel="noopener">www.jcc-ksa.com</a>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Company</h3>
+        <div class="footer__links">
+          <a href="about.html" class="footer__link">About Us</a>
+          <a href="about.html#overview" class="footer__link">Company Overview</a>
+          <a href="about.html#expertise" class="footer__link">Our Expertise</a>
+          <a href="about.html#capabilities" class="footer__link">Our Capabilities</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Services</h3>
+        <div class="footer__links">
+          <a href="aluminium-works.html" class="footer__link">Aluminium Works</a>
+          <a href="glass-works.html" class="footer__link">Glass Works</a>
+          <a href="products/aluminium-systems.html" class="footer__link">Windows &amp; Doors</a>
+          <a href="glass-works.html#structural-glazing" class="footer__link">Structural Glazing</a>
+          <a href="aluminium-works.html#curtain-walls" class="footer__link">Curtain Walls</a>
+          <a href="cladding-solutions.html" class="footer__link">ACP / Cladding</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Projects</h3>
+        <div class="footer__links">
+          <a href="projects.html" class="footer__link">Projects</a>
+          <a href="projects.html#filter-completed" class="footer__link">Completed Projects</a>
+          <a href="projects.html#filter-ongoing" class="footer__link">Ongoing Projects</a>
+          <a href="projects.html#filter-upcoming" class="footer__link">Upcoming Projects</a>
+          <a href="gallery.html" class="footer__link">Gallery</a>
+          <a href="case-studies.html" class="footer__link">Case Studies</a>
         </div>
       </div>
 
       <div class="footer__col">
         <h3 class="footer__heading">Quick Links</h3>
         <div class="footer__links">
-          <a href="about.html" class="footer__link">About Us</a>
-          <a href="services.html" class="footer__link">Our Services</a>
-          <a href="projects.html" class="footer__link">Project Portfolio</a>
-          <a href="products.html" class="footer__link">Products</a>
-          <a href="process.html" class="footer__link">Our Process</a>
           <a href="careers.html" class="footer__link">Careers</a>
-          <a href="office-locations.html" class="footer__link">Office Locations</a>
-        </div>
-      </div>
-
-      <div class="footer__col">
-        <h3 class="footer__heading">Resources</h3>
-        <div class="footer__links">
-          <a href="news.html" class="footer__link">News & Media</a>
-          <a href="faqs.html" class="footer__link">FAQs</a>
-          <a href="downloads.html" class="footer__link">Downloads</a>
+          <a href="contact.html" class="footer__link">Contact</a>
           <a href="sitemap.html" class="footer__link">Sitemap</a>
-          <a href="search.html" class="footer__link">Search</a>
+          <a href="privacy-policy.html" class="footer__link">Privacy Policy</a>
         </div>
       </div>
 
       <div class="footer__col">
         <h3 class="footer__heading">Contact</h3>
         <div class="footer__links">
-          <a href="contact.html" class="footer__link">Contact Us</a>
-          <a href="get-in-touch.html" class="footer__link">Get In Touch</a>
-          <a href="tel:+97141234567" class="footer__link">
+          <a href="tel:+966542060413" class="footer__link">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            +971 4 123 4567
+            +966 54 2060 413
           </a>
-          <a href="mailto:info@jcc.ae" class="footer__link">
+          <a href="mailto:jamilsonsjiccc@gmail.com" class="footer__link">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            info@jcc.ae
+            jamilsonsjiccc@gmail.com
+          </a>
+          <a href="https://www.jcc-ksa.com" class="footer__link" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            www.jcc-ksa.com
           </a>
           <span class="footer__link" style="cursor: default;">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Dubai, United Arab Emirates
+            Riyadh &amp; Al Khobar, Saudi Arabia
           </span>
         </div>
       </div>
@@ -576,8 +366,8 @@
     <div class="footer__bottom">
       <p>&copy; 2026 Jameel Construction Company. All rights reserved.</p>
       <div class="footer__bottom-links">
-        <a href="privacy.html" class="footer__bottom-link">Privacy Policy</a>
-        <a href="terms.html" class="footer__bottom-link">Terms & Conditions</a>
+        <a href="privacy-policy.html" class="footer__bottom-link">Privacy Policy</a>
+        <a href="terms.html" class="footer__bottom-link">Terms &amp; Conditions</a>
         <a href="cookies.html" class="footer__bottom-link">Cookie Policy</a>
       </div>
     </div>
@@ -590,41 +380,5 @@
 </button>
 
   <script src="js/main.js"></script>
-  <script>
-    // Project filter functionality
-    const filterBtns = document.querySelectorAll('.projects-filter__btn');
-    const projectCards = document.querySelectorAll('.projects-card');
-    const noResults = document.getElementById('no-results');
-
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        // Update active state
-        filterBtns.forEach(b => b.classList.remove('projects-filter__btn--active'));
-        btn.classList.add('projects-filter__btn--active');
-
-        const filter = btn.dataset.filter;
-        let visibleCount = 0;
-
-        projectCards.forEach(card => {
-          if (filter === 'all' || card.dataset.category === filter) {
-            card.style.display = '';
-            visibleCount++;
-          } else {
-            card.style.display = 'none';
-          }
-        });
-
-        // Show/hide no results message
-        noResults.style.display = visibleCount === 0 ? 'block' : 'none';
-      });
-    });
-
-    function resetFilters() {
-      filterBtns.forEach(b => b.classList.remove('projects-filter__btn--active'));
-      document.querySelector('[data-filter="all"]').classList.add('projects-filter__btn--active');
-      projectCards.forEach(card => card.style.display = '');
-      noResults.style.display = 'none';
-    }
-  </script>
 </body>
 </html>

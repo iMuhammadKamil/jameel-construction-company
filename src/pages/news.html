@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>News & Media - Jameel Construction Company</title>
-  <meta name="description" content="Stay informed with the latest news, press releases, company updates, and media coverage from JCC. Industry insights, events, and project announcements.">
+  <title>News &amp; Media - Jameel Construction Company</title>
+  <meta name="description" content="News and media updates from Jameel Construction Company (JCC).">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
@@ -21,381 +21,35 @@
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="index.html">Home</a>
         <span class="breadcrumb__separator" aria-hidden="true">/</span>
-        <span class="breadcrumb__current">News & Media</span>
+        <span class="breadcrumb__current">News &amp; Media</span>
       </nav>
-      <h1 class="page-hero__title">News & Media</h1>
-      <p class="page-hero__subtitle">Stay informed with the latest news, company updates, and media coverage from JCC.</p>
+      <h1 class="page-hero__title">News &amp; Media</h1>
+      <p class="page-hero__subtitle">Company updates, announcements and media coverage from JCC.</p>
     </div>
   </section>
 
   <!-- News Content -->
   <section class="section section--lg">
     <div class="container">
-
-      <!-- Category Filters -->
-      <div class="news-filters">
-        <div class="news-filters__list">
-          <button class="news-filter-btn news-filter-btn--active" data-filter="all">All News</button>
-          <button class="news-filter-btn" data-filter="latest">Latest News</button>
-          <button class="news-filter-btn" data-filter="company">Company Updates</button>
-          <button class="news-filter-btn" data-filter="events">Events</button>
-          <button class="news-filter-btn" data-filter="media">Media Gallery</button>
-          <button class="news-filter-btn" data-filter="press">Press Releases</button>
+      <div class="section-header section-header--center" style="max-width: 720px;">
+        <div aria-hidden="true" style="margin-bottom: var(--space-6); color: var(--color-accent);">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
         </div>
-      </div>
-
-      <!-- Featured Article (Latest News) -->
-      <div class="news-featured-section" data-category="latest">
-        <a href="news/sustainable-construction-practices.html" class="news-featured-card reveal">
-          <div class="news-featured-card__image">
-            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&h=500&fit=crop" alt="Sustainable construction practices - green building initiative" loading="lazy">
-            <span class="news-featured-card__badge">Latest News</span>
-          </div>
-          <div class="news-featured-card__content">
-            <div class="news-featured-card__meta">
-              <span class="news-featured-card__date">August 5, 2026</span>
-              <span class="news-featured-card__category">Industry Insights</span>
-            </div>
-            <h2 class="news-featured-card__title">Sustainable Construction Practices for the Future</h2>
-            <p class="news-featured-card__text">Exploring how JCC is leading the charge in sustainable construction with innovative materials, green building techniques, and energy-efficient methods that reduce environmental impact while delivering exceptional results.</p>
-            <span class="news-featured-card__link">Read Article →</span>
-          </div>
-        </a>
-      </div>
-
-      <!-- News Grid -->
-      <div class="news-grid" id="news-grid">
-
-        <!-- Company Updates -->
-        <a href="news/jcc-awarded-best-contractor.html" class="news-card reveal" data-category="company">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=600&h=400&fit=crop" alt="JCC Awarded Best Contractor 2026" loading="lazy">
-            <span class="news-card__badge">Company Update</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">July 20, 2026</span>
-              <span class="news-card__category">Company News</span>
-            </div>
-            <h3 class="news-card__title">JCC Awarded Best Contractor 2026</h3>
-            <p class="news-card__text">Recognized for outstanding project delivery, safety standards, and client satisfaction at the GCC Construction Awards.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-        <a href="#" class="news-card reveal" data-category="company">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&h=400&fit=crop" alt="JCC expands operations to new markets" loading="lazy">
-            <span class="news-card__badge">Company Update</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">June 15, 2026</span>
-              <span class="news-card__category">Company News</span>
-            </div>
-            <h3 class="news-card__title">JCC Expands Operations to New Markets</h3>
-            <p class="news-card__text">Announcing our expansion into new regional markets with a focus on sustainable urban development projects.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-        <a href="#" class="news-card reveal" data-category="company">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&h=400&fit=crop" alt="JCC leadership team announcement" loading="lazy">
-            <span class="news-card__badge">Company Update</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">May 22, 2026</span>
-              <span class="news-card__category">Company News</span>
-            </div>
-            <h3 class="news-card__title">New Leadership Appointments Announced</h3>
-            <p class="news-card__text">Strengthening our leadership team with experienced professionals to drive growth and innovation.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-        <!-- Events -->
-        <a href="#" class="news-card reveal" data-category="events">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop" alt="JCC at Big 5 Construct exhibition" loading="lazy">
-            <span class="news-card__badge">Event</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">April 22, 2026</span>
-              <span class="news-card__category">Events</span>
-            </div>
-            <h3 class="news-card__title">JCC at Big 5 Construct 2026</h3>
-            <p class="news-card__text">Join us at the region's largest construction event to discover our latest projects and innovations in facade systems.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-        <a href="#" class="news-card reveal" data-category="events">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600&h=400&fit=crop" alt="JCC hosts construction innovation seminar" loading="lazy">
-            <span class="news-card__badge">Event</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">March 18, 2026</span>
-              <span class="news-card__category">Events</span>
-            </div>
-            <h3 class="news-card__title">Construction Innovation Seminar</h3>
-            <p class="news-card__text">JCC hosted a seminar on emerging construction technologies and sustainable building practices for industry professionals.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-        <a href="#" class="news-card reveal" data-category="events">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&h=400&fit=crop" alt="JCC annual employee gathering" loading="lazy">
-            <span class="news-card__badge">Event</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">February 10, 2026</span>
-              <span class="news-card__category">Events</span>
-            </div>
-            <h3 class="news-card__title">Annual Employee Appreciation Event</h3>
-            <p class="news-card__text">Celebrating our team's achievements and fostering a culture of excellence at the annual company gathering.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-        <!-- Press Releases -->
-        <a href="#" class="news-card reveal" data-category="press">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&h=400&fit=crop" alt="JCC signs partnership agreement" loading="lazy">
-            <span class="news-card__badge">Press Release</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">May 10, 2026</span>
-              <span class="news-card__category">Press Release</span>
-            </div>
-            <h3 class="news-card__title">JCC Signs Strategic Partnership</h3>
-            <p class="news-card__text">New partnership with leading technology provider to enhance project delivery and innovation capabilities.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-        <a href="#" class="news-card reveal" data-category="press">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&h=400&fit=crop" alt="JCC wins major government contract" loading="lazy">
-            <span class="news-card__badge">Press Release</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">April 5, 2026</span>
-              <span class="news-card__category">Press Release</span>
-            </div>
-            <h3 class="news-card__title">JCC Awarded Major Government Project</h3>
-            <p class="news-card__text">Selected to deliver a landmark government facility, reinforcing our position as a trusted contractor for large-scale projects.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-        <a href="#" class="news-card reveal" data-category="press">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&h=400&fit=crop" alt="JCC sustainability report release" loading="lazy">
-            <span class="news-card__badge">Press Release</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">March 5, 2026</span>
-              <span class="news-card__category">Press Release</span>
-            </div>
-            <h3 class="news-card__title">JCC Releases 2025 Sustainability Report</h3>
-            <p class="news-card__text">Annual sustainability report highlights environmental achievements and green building initiatives across projects.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-        <!-- Industry Insights -->
-        <a href="#" class="news-card reveal" data-category="latest">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&h=400&fit=crop" alt="Construction technology trends 2026" loading="lazy">
-            <span class="news-card__badge">Industry Insight</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">May 28, 2026</span>
-              <span class="news-card__category">Industry Insights</span>
-            </div>
-            <h3 class="news-card__title">Construction Technology Trends for 2026</h3>
-            <p class="news-card__text">How emerging technologies like AI, robotics, and digital twins are transforming the construction industry.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-        <a href="#" class="news-card reveal" data-category="latest">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=400&fit=crop" alt="Smart buildings and IoT in construction" loading="lazy">
-            <span class="news-card__badge">Industry Insight</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">April 5, 2026</span>
-              <span class="news-card__category">Industry Insights</span>
-            </div>
-            <h3 class="news-card__title">Smart Buildings: The Future of Construction</h3>
-            <p class="news-card__text">How IoT and smart building technology are reshaping the way we design and construct modern buildings.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-        <a href="#" class="news-card reveal" data-category="latest">
-          <div class="news-card__image">
-            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" alt="Future of sustainable construction" loading="lazy">
-            <span class="news-card__badge">Industry Insight</span>
-          </div>
-          <div class="news-card__content">
-            <div class="news-card__meta">
-              <span class="news-card__date">March 15, 2026</span>
-              <span class="news-card__category">Industry Insights</span>
-            </div>
-            <h3 class="news-card__title">The Future of Sustainable Construction</h3>
-            <p class="news-card__text">Exploring emerging trends in sustainable building materials and practices that are shaping the future of construction.</p>
-            <span class="news-card__link">Read More →</span>
-          </div>
-        </a>
-
-      </div>
-
-      <!-- Media Gallery Section -->
-      <div class="news-media-section" data-category="media">
-        <div class="section-header">
-          <span class="section-header__label">Media</span>
-          <h2 class="section-header__title">Media Gallery</h2>
-          <p class="section-header__desc">Photos and videos from our projects, events, and company activities.</p>
-        </div>
-
-        <div class="media-gallery-grid">
-          <div class="media-gallery-item media-gallery-item--wide reveal">
-            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&h=500&fit=crop" alt="Royal Tower Residences project gallery" loading="lazy">
-            <div class="media-gallery-item__overlay">
-              <span class="media-gallery-item__type">Photo</span>
-              <span class="media-gallery-item__title">Royal Tower Residences</span>
-            </div>
-          </div>
-
-          <div class="media-gallery-item reveal">
-            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" alt="Gulf Business Center construction progress" loading="lazy">
-            <div class="media-gallery-item__overlay">
-              <span class="media-gallery-item__type">Photo</span>
-              <span class="media-gallery-item__title">Gulf Business Center</span>
-            </div>
-          </div>
-
-          <div class="media-gallery-item reveal">
-            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&h=400&fit=crop" alt="Construction team at work" loading="lazy">
-            <div class="media-gallery-item__overlay">
-              <span class="media-gallery-item__type">Photo</span>
-              <span class="media-gallery-item__title">Installation Progress</span>
-            </div>
-          </div>
-
-          <div class="media-gallery-item reveal">
-            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&h=400&fit=crop" alt="Facade installation timelapse" loading="lazy">
-            <div class="media-gallery-item__overlay">
-              <span class="media-gallery-item__type">Video</span>
-              <span class="media-gallery-item__title">Facade Timelapse</span>
-            </div>
-          </div>
-
-          <div class="media-gallery-item reveal">
-            <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=600&h=400&fit=crop" alt="JCC team building event" loading="lazy">
-            <div class="media-gallery-item__overlay">
-              <span class="media-gallery-item__type">Photo</span>
-              <span class="media-gallery-item__title">Team Building Event</span>
-            </div>
-          </div>
-
-          <div class="media-gallery-item media-gallery-item--wide reveal">
-            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=500&fit=crop" alt="Big 5 Construct exhibition booth" loading="lazy">
-            <div class="media-gallery-item__overlay">
-              <span class="media-gallery-item__type">Photo</span>
-              <span class="media-gallery-item__title">Big 5 Construct 2026</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Pagination -->
-      <nav class="pagination" aria-label="News pagination">
-        <span class="pagination__link pagination__link--disabled" aria-disabled="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
-        </span>
-        <span class="pagination__link pagination__link--active">1</span>
-        <a href="#" class="pagination__link">2</a>
-        <a href="#" class="pagination__link">3</a>
-        <a href="#" class="pagination__link">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
-        </a>
-      </nav>
-
-    </div>
-  </section>
-
-  <!-- CTA Section -->
-  <section class="cta-section">
-    <div class="container">
-      <div class="cta-section__inner">
-        <div>
-          <h2 class="cta-section__title">Stay Connected with JCC</h2>
-          <p class="cta-section__text">Subscribe to our newsletter for the latest news, project updates, and industry insights delivered to your inbox.</p>
-        </div>
-        <div class="flex gap-4">
-          <a href="contact.html" class="btn btn--primary btn--lg">Subscribe</a>
+        <h2 class="section-header__title">Updates Coming Soon</h2>
+        <p class="section-header__desc">
+          We are currently preparing this section. For the latest on our completed works, visit our projects page — or get in touch directly with any enquiry.
+        </p>
+        <div class="mt-10" style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap;">
+          <a href="projects.html" class="btn btn--primary btn--lg">View Our Projects</a>
           <a href="contact.html" class="btn btn--outline btn--lg">Contact Us</a>
         </div>
       </div>
     </div>
   </section>
 
+  {{include:cta.html}}
   {{include:footer.html}}
 
   <script src="js/main.js"></script>
-  <script>
-    // News filtering functionality
-    document.querySelectorAll('.news-filter-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        // Update active button
-        document.querySelectorAll('.news-filter-btn').forEach(b => b.classList.remove('news-filter-btn--active'));
-        btn.classList.add('news-filter-btn--active');
-        
-        const filter = btn.dataset.filter;
-        
-        // Filter featured section
-        document.querySelectorAll('.news-featured-section').forEach(section => {
-          if (filter === 'all' || section.dataset.category === filter) {
-            section.style.display = '';
-          } else {
-            section.style.display = 'none';
-          }
-        });
-        
-        // Filter news cards
-        document.querySelectorAll('.news-card').forEach(card => {
-          if (filter === 'all' || card.dataset.category === filter) {
-            card.style.display = '';
-          } else {
-            card.style.display = 'none';
-          }
-        });
-        
-        // Filter media gallery
-        document.querySelectorAll('.news-media-section').forEach(section => {
-          if (filter === 'all' || filter === 'media') {
-            section.style.display = '';
-          } else {
-            section.style.display = 'none';
-          }
-        });
-      });
-    });
-  </script>
 </body>
 </html>

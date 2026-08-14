@@ -8,42 +8,57 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/design-system.css">
-  <link rel="stylesheet" href="../css/components.css">
-  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 </head>
 <body>
-  <!-- Header Component -->
+  ﻿<!-- Header Component -->
 <header class="header" role="banner">
   <div class="header__inner">
-    <a href="index.html" class="header__logo" aria-label="JCC Home">
-      <div class="header__logo-icon" aria-hidden="true">JCC</div>
-      <div class="header__logo-text">
-        <span>Jameel Construction</span>
-        <span>Company</span>
-      </div>
+    <a href="index.html" class="header__logo" aria-label="Jameel Construction Company — Home">
+      <img src="assets/logo.png" alt="Jameel Construction Company" class="header__logo-img" width="284" height="379">
     </a>
 
     <nav class="nav" role="navigation" aria-label="Main navigation">
-      <a href="index.html" class="nav__link {{nav-home}}">Home</a>
-      <a href="about.html" class="nav__link {{nav-about}}">About Us</a>
-      <a href="services.html" class="nav__link {{nav-services}}">Services</a>
-      <a href="projects.html" class="nav__link {{nav-projects}}">Projects</a>
-      <a href="products.html" class="nav__link {{nav-products}}">Products</a>
-      <a href="gallery.html" class="nav__link {{nav-gallery}}">Gallery</a>
-      <a href="case-studies.html" class="nav__link {{nav-case-studies}}">Case Studies</a>
-      <a href="process.html" class="nav__link {{nav-process}}">Our Process</a>
-      <a href="news.html" class="nav__link {{nav-news}}">News & Media</a>
-      <a href="careers.html" class="nav__link {{nav-careers}}">Careers</a>
+      <a href="index.html" class="nav__link">Home</a>
+
+      <div class="nav__item">
+        <button type="button" class="nav__trigger" aria-expanded="false" aria-controls="dropdown-about" aria-haspopup="true">
+          About Us
+          <svg class="nav__chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav__dropdown" id="dropdown-about">
+          <a href="about.html#overview" class="nav__dropdown-link">Company Overview</a>
+          <a href="services.html" class="nav__dropdown-link">Services</a>
+          <a href="products.html" class="nav__dropdown-link">Products</a>
+          <a href="about.html#expertise" class="nav__dropdown-link">Our Expertise</a>
+          <a href="about.html#capabilities" class="nav__dropdown-link">Our Capabilities</a>
+          <a href="process.html" class="nav__dropdown-link">Our Process</a>
+        </div>
+      </div>
+
+      <div class="nav__item">
+        <button type="button" class="nav__trigger" aria-expanded="false" aria-controls="dropdown-projects" aria-haspopup="true">
+          Projects
+          <svg class="nav__chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav__dropdown" id="dropdown-projects">
+          <a href="projects.html" class="nav__dropdown-link">Projects</a>
+          <a href="gallery.html" class="nav__dropdown-link">Gallery</a>
+          <a href="case-studies.html" class="nav__dropdown-link">Case Studies</a>
+          <a href="projects.html#all-projects" class="nav__dropdown-link">Project Details</a>
+        </div>
+      </div>
+
+      <a href="careers.html" class="nav__link">Careers</a>
+      <a href="contact.html" class="nav__link">Contact</a>
     </nav>
 
     <div class="header__actions">
-      <a href="contact.html" class="header__cta {{nav-contact-cta}}">Contact Us</a>
-      <a href="search.html" class="header__search" aria-label="Search">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-      </a>
-      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <a href="contact.html" class="header__cta">Get a Quote</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
         <span class="menu-toggle__bar"></span>
         <span class="menu-toggle__bar"></span>
         <span class="menu-toggle__bar"></span>
@@ -53,42 +68,72 @@
 </header>
 
 <!-- Mobile Navigation -->
-<nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
-  <a href="index.html" class="mobile-nav__link {{mobile-nav-home}}">Home</a>
-  <a href="about.html" class="mobile-nav__link {{mobile-nav-about}}">About Us</a>
-  <a href="services.html" class="mobile-nav__link {{mobile-nav-services}}">Services</a>
-  <a href="projects.html" class="mobile-nav__link {{mobile-nav-projects}}">Projects</a>
-  <a href="products.html" class="mobile-nav__link {{mobile-nav-products}}">Products</a>
-  <a href="gallery.html" class="mobile-nav__link {{mobile-nav-gallery}}">Gallery</a>
-  <a href="case-studies.html" class="mobile-nav__link {{mobile-nav-case-studies}}">Case Studies</a>
-  <a href="process.html" class="mobile-nav__link {{mobile-nav-process}}">Our Process</a>
-  <a href="news.html" class="mobile-nav__link {{mobile-nav-news}}">News & Media</a>
-  <a href="careers.html" class="mobile-nav__link {{mobile-nav-careers}}">Careers</a>
-  <a href="contact.html" class="mobile-nav__link {{mobile-nav-contact}}">Contact Us</a>
+<div class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+  <div class="mobile-nav__panel">
+    <div class="mobile-nav__head">
+      <span class="mobile-nav__title">Menu</span>
+      <button class="mobile-nav__close" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav__links" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-nav__link">Home</a>
 
-  <div class="mobile-nav__footer">
-    <p class="mobile-nav__contact">Get in touch</p>
-    <a href="tel:+97141234567">+971 4 123 4567</a>
-    <a href="mailto:info@jcc.ae">info@jcc.ae</a>
-    <div style="margin-top: var(--space-6);">
-      <a href="contact.html" class="btn btn--primary btn--lg" style="width: 100%;">Contact Us</a>
+      <div class="mobile-nav__group">
+        <button type="button" class="mobile-nav__trigger" aria-expanded="false" aria-controls="mobile-sub-about">
+          About Us
+          <svg class="mobile-nav__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="mobile-nav__sub" id="mobile-sub-about">
+          <a href="about.html#overview" class="mobile-nav__sub-link">Company Overview</a>
+          <a href="services.html" class="mobile-nav__sub-link">Services</a>
+          <a href="products.html" class="mobile-nav__sub-link">Products</a>
+          <a href="about.html#expertise" class="mobile-nav__sub-link">Our Expertise</a>
+          <a href="about.html#capabilities" class="mobile-nav__sub-link">Our Capabilities</a>
+          <a href="process.html" class="mobile-nav__sub-link">Our Process</a>
+        </div>
+      </div>
+
+      <div class="mobile-nav__group">
+        <button type="button" class="mobile-nav__trigger" aria-expanded="false" aria-controls="mobile-sub-projects">
+          Projects
+          <svg class="mobile-nav__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="mobile-nav__sub" id="mobile-sub-projects">
+          <a href="projects.html" class="mobile-nav__sub-link">Projects</a>
+          <a href="gallery.html" class="mobile-nav__sub-link">Gallery</a>
+          <a href="case-studies.html" class="mobile-nav__sub-link">Case Studies</a>
+          <a href="projects.html#all-projects" class="mobile-nav__sub-link">Project Details</a>
+        </div>
+      </div>
+
+      <a href="careers.html" class="mobile-nav__link">Careers</a>
+      <a href="contact.html" class="mobile-nav__link">Contact</a>
+    </nav>
+    <div class="mobile-nav__footer">
+      <p class="mobile-nav__contact">Get in touch</p>
+      <a href="tel:+966542060413">+966 54 2060 413</a>
+      <a href="mailto:jamilsonsjiccc@gmail.com">jamilsonsjiccc@gmail.com</a>
+      <div style="margin-top: var(--space-6);">
+        <a href="contact.html" class="btn btn--primary btn--lg" style="width: 100%;">Get a Quote</a>
+      </div>
     </div>
   </div>
-</nav>
+</div>
 
   <!-- ============================================================
        HERO
        ============================================================ -->
   <section class="svc-detail-hero">
     <div class="svc-detail-hero__bg" aria-hidden="true">
-      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1920&h=800&fit=crop" alt="" aria-hidden="true" loading="eager">
+      <img src="assets/pdf/web/p10_02.jpg" alt="" aria-hidden="true" loading="eager">
       <div class="svc-detail-hero__overlay"></div>
     </div>
     <div class="container svc-detail-hero__content">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="../index.html">Home</a>
+        <a href="index.html">Home</a>
         <span class="breadcrumb__separator" aria-hidden="true">/</span>
-        <a href="../services.html">Services</a>
+        <a href="services.html">Services</a>
         <span class="breadcrumb__separator" aria-hidden="true">/</span>
         <span class="breadcrumb__current">Aluminium Works</span>
       </nav>
@@ -98,8 +143,8 @@
         Precision aluminium fabrication and installation for facades, curtain walls, doors, windows, and structural systems. Engineered for performance, built for lasting quality.
       </p>
       <div class="svc-detail-hero__actions">
-        <a href="../contact.html" class="btn btn--primary btn--lg">Request a Consultation</a>
-        <a href="../contact.html" class="btn btn--secondary btn--lg">Contact Us</a>
+        <a href="contact.html" class="btn btn--primary btn--lg">Request a Consultation</a>
+        <a href="contact.html" class="btn btn--secondary btn--lg">Contact Us</a>
       </div>
     </div>
   </section>
@@ -116,27 +161,27 @@
             End-to-End Aluminium Solutions
           </h2>
           <p class="svc-detail-overview__lead">
-            JCC delivers comprehensive aluminium works for the most demanding construction projects across the Middle East. From design consultancy and engineering to precision fabrication and expert installation, we provide a complete solution under one roof.
+            JCC delivers comprehensive aluminium works for construction projects across Saudi Arabia. From design and engineering to precision manufacturing and expert installation, we provide a complete solution under one roof.
           </p>
           <p>
-            Our state-of-the-art fabrication facility houses advanced CNC machinery, automated powder coating lines, and thermal break assembly stations. This enables us to produce components with exceptional precision, consistent quality, and rapid turnaround times.
+            We design aluminium sections for different purposes and execute them in various sizes according to order. Manufacturing is carried out using the latest equipment and machinery, ensuring components of consistent quality and precision.
           </p>
           <p>
-            We work with leading aluminium profile suppliers including Schüco, Reynaers, and Hydro to deliver systems that meet the highest standards of thermal performance, structural integrity, and aesthetic refinement.
+            Systems are supplied and installed according to approved standards and specifications, with supervision and quality control on every project — government or private.
           </p>
         </div>
         <div class="svc-detail-overview__stats">
           <div class="svc-stat-card">
-            <div class="svc-stat-card__number">25+</div>
-            <div class="svc-stat-card__label">Years Experience</div>
+            <div class="svc-stat-card__number">In-House</div>
+            <div class="svc-stat-card__label">Execution</div>
           </div>
           <div class="svc-stat-card">
-            <div class="svc-stat-card__number">500+</div>
-            <div class="svc-stat-card__label">Projects Delivered</div>
+            <div class="svc-stat-card__number">Gov &amp; Private</div>
+            <div class="svc-stat-card__label">Sectors Served</div>
           </div>
           <div class="svc-stat-card">
-            <div class="svc-stat-card__number">50K+</div>
-            <div class="svc-stat-card__label">SQM Installed</div>
+            <div class="svc-stat-card__number">Various</div>
+            <div class="svc-stat-card__label">Sizes Per Order</div>
           </div>
         </div>
       </div>
@@ -150,23 +195,23 @@
     <div class="container">
       <div class="svc-detail-block">
         <div class="svc-detail-block__image">
-          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=700&h=500&fit=crop" alt="Premium aluminium doors and windows installed in a modern residential building" loading="lazy">
+          <img src="assets/pdf/web/p17_02.jpg" alt="Premium aluminium doors and windows installed in a modern residential building" loading="lazy">
         </div>
         <div class="svc-detail-block__content">
           <span class="svc-detail-block__tag">01</span>
           <h2 class="svc-detail-block__title">Doors & Windows</h2>
           <p class="svc-detail-block__text">
-            High-performance aluminium door and window systems designed for residential, commercial, and institutional buildings. Our ranges combine sleek aesthetics with superior thermal insulation, acoustic performance, and weather resistance.
+            High-performance aluminium door and window systems designed for residential, commercial, and institutional buildings. Our ranges combine clean aesthetics with reliable operation and performance to approved specifications.
           </p>
           <div class="svc-detail-block__cols">
             <div>
               <h4>Benefits</h4>
               <ul class="svc-detail-block__list">
-                <li>Excellent thermal efficiency with polyamide thermal breaks</li>
-                <li>Superior acoustic insulation up to 45dB</li>
+                <li>Various systems and approved specifications</li>
+                <li>Custom sizes executed per order</li>
                 <li>Multi-point locking for enhanced security</li>
-                <li>Smooth operation with premium hardware</li>
-                <li>Weather-rated to Gulf specifications</li>
+                <li>Smooth operation with quality hardware</li>
+                <li>Weather performance to approved standards</li>
               </ul>
             </div>
             <div>
@@ -180,7 +225,7 @@
               </ul>
             </div>
           </div>
-          <a href="../contact.html" class="btn btn--primary mt-6">Request a Consultation</a>
+          <a href="contact.html" class="btn btn--primary mt-6">Request a Consultation</a>
         </div>
       </div>
     </div>
@@ -189,27 +234,27 @@
   <!-- ============================================================
        CURTAIN WALLS
        ============================================================ -->
-  <section class="section section--lg">
+  <section class="section section--lg" id="curtain-walls">
     <div class="container">
       <div class="svc-detail-block svc-detail-block--right">
         <div class="svc-detail-block__image">
-          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&h=500&fit=crop" alt="Modern aluminium curtain wall system on a commercial high-rise building" loading="lazy">
+          <img src="assets/pdf/web/p18_02.jpg" alt="Modern aluminium curtain wall system on a commercial high-rise building" loading="lazy">
         </div>
         <div class="svc-detail-block__content">
           <span class="svc-detail-block__tag">02</span>
           <h2 class="svc-detail-block__title">Curtain Walls</h2>
           <p class="svc-detail-block__text">
-            Complete curtain wall systems for high-rise and large-scale buildings. We design, fabricate, and install unitised and stick-built curtain walls that create stunning visual impact while meeting the most demanding performance requirements.
+            Complete curtain wall glazing systems for large and small projects. The glazing cavity is air-sealed on the inside using gaskets and wet seals between the glass and aluminium surfaces, and compartmentalised at the mullions — supporting pressure equalization that helps keep your project in control, whether you use thermal panels, fire resistant panels, or aluminium and glass options.
           </p>
           <div class="svc-detail-block__cols">
             <div>
               <h4>Benefits</h4>
               <ul class="svc-detail-block__list">
+                <li>Pressure equalization for better insulation</li>
                 <li>Maximum natural daylight penetration</li>
-                <li>Structural silicone glazing for seamless appearance</li>
-                <li>Pressure-equalised rain screen design</li>
-                <li>Thermal break technology for energy efficiency</li>
-                <li>Fire-rated options available</li>
+                <li>Structural glazing for a seamless appearance</li>
+                <li>Various sizes executed per order</li>
+                <li>Fire resistant panel options</li>
               </ul>
             </div>
             <div>
@@ -223,7 +268,7 @@
               </ul>
             </div>
           </div>
-          <a href="../contact.html" class="btn btn--primary mt-6">Request a Consultation</a>
+          <a href="contact.html" class="btn btn--primary mt-6">Request a Consultation</a>
         </div>
       </div>
     </div>
@@ -236,7 +281,7 @@
     <div class="container">
       <div class="svc-detail-block">
         <div class="svc-detail-block__image">
-          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&h=500&fit=crop" alt="Aluminium partition systems in a modern open-plan office" loading="lazy">
+          <img src="assets/pdf/web/p23_02.jpg" alt="Aluminium partition systems in a modern open-plan office" loading="lazy">
         </div>
         <div class="svc-detail-block__content">
           <span class="svc-detail-block__tag">03</span>
@@ -248,11 +293,11 @@
             <div>
               <h4>Benefits</h4>
               <ul class="svc-detail-block__list">
-                <li>Acoustic performance up to 50dB Rw</li>
+                <li>Acoustic separation options</li>
                 <li>Demountable and reconfigurable systems</li>
-                <li>Integrated blinds and lighting options</li>
-                <li>Fire-rated partition solutions</li>
-                <li>Full-height and modular options</li>
+                <li>Various heights and modular options</li>
+                <li>Fire resistant panel solutions</li>
+                <li>Finished to approved specifications</li>
               </ul>
             </div>
             <div>
@@ -266,7 +311,7 @@
               </ul>
             </div>
           </div>
-          <a href="../contact.html" class="btn btn--primary mt-6">Request a Consultation</a>
+          <a href="contact.html" class="btn btn--primary mt-6">Request a Consultation</a>
         </div>
       </div>
     </div>
@@ -279,7 +324,7 @@
     <div class="container">
       <div class="svc-detail-block svc-detail-block--right">
         <div class="svc-detail-block__image">
-          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&h=500&fit=crop" alt="Architectural aluminium facade system on a landmark building" loading="lazy">
+          <img src="assets/pdf/web/p25_02.jpg" alt="Architectural aluminium facade system on a landmark building" loading="lazy">
         </div>
         <div class="svc-detail-block__content">
           <span class="svc-detail-block__tag">04</span>
@@ -293,9 +338,9 @@
               <ul class="svc-detail-block__list">
                 <li>Custom architectural designs realised</li>
                 <li>Integrated shading and solar control</li>
-                <li>Thermal performance to Passivhaus standards</li>
-                <li>Corrosion-resistant marine-grade finishes</li>
-                <li>Low-maintenance powder coated surfaces</li>
+                <li>Thermal performance to approved specifications</li>
+                <li>Corrosion-resistant finishes</li>
+                <li>Low-maintenance finished surfaces</li>
               </ul>
             </div>
             <div>
@@ -309,7 +354,7 @@
               </ul>
             </div>
           </div>
-          <a href="../contact.html" class="btn btn--primary mt-6">Request a Consultation</a>
+          <a href="contact.html" class="btn btn--primary mt-6">Request a Consultation</a>
         </div>
       </div>
     </div>
@@ -322,9 +367,9 @@
     <div class="container">
       <div class="section-header section-header--center">
         <span class="section-header__label">Quality</span>
-        <h2 class="section-header__title">Quality Standards & Certifications</h2>
+        <h2 class="section-header__title">Quality &amp; Control</h2>
         <p class="section-header__desc">
-          Every aluminium system we supply and install meets or exceeds international quality, performance, and safety standards.
+          Every aluminium system we supply and install is delivered according to approved standards and specifications.
         </p>
       </div>
       <div class="svc-qual-grid">
@@ -332,81 +377,84 @@
           <div class="svc-qual-card__icon">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
-          <h3 class="svc-qual-card__title">ISO 9001:2015</h3>
-          <p class="svc-qual-card__text">Quality management system certification for consistent fabrication and installation quality.</p>
+          <h3 class="svc-qual-card__title">Approved Specifications</h3>
+          <p class="svc-qual-card__text">Aluminium systems manufactured and installed according to approved standards and specifications.</p>
         </div>
         <div class="svc-qual-card reveal">
           <div class="svc-qual-card__icon">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
           </div>
-          <h3 class="svc-qual-card__title">BS EN Standards</h3>
-          <p class="svc-qual-card__text">Compliance with BS EN 14351 (doors/windows), BS EN 13830 (curtain walls), and BS EN 1627 (security).</p>
+          <h3 class="svc-qual-card__title">Quality Control</h3>
+          <p class="svc-qual-card__text">Supervision and quality control applied to aluminium works in government and private sector projects.</p>
         </div>
         <div class="svc-qual-card reveal">
           <div class="svc-qual-card__icon">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           </div>
-          <h3 class="svc-qual-card__title">Gulf Standards</h3>
-          <p class="svc-qual-card__text">Adherence to UAE, Saudi, and Gulf construction standards including Estidama and LEED requirements.</p>
+          <h3 class="svc-qual-card__title">Expert Engineers</h3>
+          <p class="svc-qual-card__text">Execution carried out by expert engineers and skilled, trained technicians.</p>
         </div>
         <div class="svc-qual-card reveal">
           <div class="svc-qual-card__icon">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
           </div>
-          <h3 class="svc-qual-card__title">Test Reports</h3>
-          <p class="svc-qual-card__text">Independent test certificates for air permeability, water tightness, wind resistance, and thermal performance.</p>
+          <h3 class="svc-qual-card__title">Latest Equipment</h3>
+          <p class="svc-qual-card__text">Manufacturing executed using the latest equipment and machinery, in various sizes according to order.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ============================================================
-       MATERIALS
+       CAPABILITIES
        ============================================================ -->
   <section class="section section--lg">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-header__label">Materials</span>
-        <h2 class="section-header__title">Premium Aluminium Profiles & Systems</h2>
+        <span class="section-header__label">Capabilities</span>
+        <h2 class="section-header__title">Aluminium Systems &amp; Execution</h2>
         <p class="section-header__desc">
-          We partner with world-leading aluminium profile manufacturers to deliver systems of exceptional quality and performance.
+          We design aluminium sections for different purposes and execute them in various sizes according to order, to approved standards and specifications.
         </p>
       </div>
       <div class="svc-materials-grid">
         <div class="svc-material-card reveal">
           <div class="svc-material-card__header">
-            <h3 class="svc-material-card__title">Schüco</h3>
-            <span class="svc-material-card__badge">German Engineering</span>
+            <h3 class="svc-material-card__title">Approved Systems</h3>
+            <span class="svc-material-card__badge">Various Sizes</span>
           </div>
-          <p class="svc-material-card__text">Premium aluminium and steel systems for doors, windows, facades, and solar solutions. Industry-leading thermal performance and design flexibility.</p>
+          <p class="svc-material-card__text">Window systems, doors, glass facades, and cladding executed in various sizes according to order, with approved specifications.</p>
           <ul class="svc-material-card__list">
-            <li>AL 75 SI Plus (Thermal break)</li>
-            <li>ASS 77 PD (Sliding systems)</li>
-            <li>FWS 50+ (Facade systems)</li>
+            <li>Window systems</li>
+            <li>Door systems</li>
+            <li>Glass facades</li>
+            <li>ACP &amp; decorative cladding</li>
           </ul>
         </div>
         <div class="svc-material-card reveal">
           <div class="svc-material-card__header">
-            <h3 class="svc-material-card__title">Reynaers</h3>
-            <span class="svc-material-card__badge">Belgian Quality</span>
+            <h3 class="svc-material-card__title">Global Accessories</h3>
+            <span class="svc-material-card__badge">Best Companies</span>
           </div>
-          <p class="svc-material-card__text">Innovative aluminium solutions for windows, doors, sliding systems, facades, and solar shading. Focus on sustainability and energy efficiency.</p>
+          <p class="svc-material-card__text">A diverse range of accessories compatible with available systems, supplied from the best global companies according to approved specifications.</p>
           <ul class="svc-material-card__list">
-            <li>CP 50 (Parallel opening)</li>
-            <li>Hi-Finity (Ultra-slim sliding)</li>
-            <li>CW 50 (Curtain walling)</li>
+            <li>Compatible ranges</li>
+            <li>Approved specifications</li>
+            <li>Best global companies</li>
+            <li>Quality checked</li>
           </ul>
         </div>
         <div class="svc-material-card reveal">
           <div class="svc-material-card__header">
-            <h3 class="svc-material-card__title">Hydro</h3>
-            <span class="svc-material-card__badge">Norwegian Innovation</span>
+            <h3 class="svc-material-card__title">Expert Execution</h3>
+            <span class="svc-material-card__badge">Skilled Teams</span>
           </div>
-          <p class="svc-material-card__text">Sustainable aluminium solutions with one of the world's lowest carbon footprints. Complete range of profiles for windows, doors, and facades.</p>
+          <p class="svc-material-card__text">Execution by expert engineers and skilled, trained technicians using the latest equipment and machinery, with supervision and quality control on every project.</p>
           <ul class="svc-material-card__list">
-            <li>AluPower (Thermal break)</li>
-            <li>HCP 50 (Curtain wall)</li>
-            <li>Slide Master (Sliding doors)</li>
+            <li>Expert engineers</li>
+            <li>Trained technicians</li>
+            <li>Latest equipment</li>
+            <li>Site supervision</li>
           </ul>
         </div>
       </div>
@@ -434,17 +482,17 @@
         <div class="svc-detail-process__step reveal">
           <div class="svc-detail-process__num">02</div>
           <h3 class="svc-detail-process__title">Design & Engineering</h3>
-          <p class="svc-detail-process__text">Detailed shop drawings and 3D models are produced using BIM software, with structural calculations reviewed by certified engineers.</p>
+          <p class="svc-detail-process__text">Detailed shop drawings and design calculations are prepared and reviewed by expert engineers.</p>
         </div>
         <div class="svc-detail-process__step reveal">
           <div class="svc-detail-process__num">03</div>
           <h3 class="svc-detail-process__title">Fabrication</h3>
-          <p class="svc-detail-process__text">Components are precision-cut, machined, and assembled in our factory using CNC equipment and quality-controlled processes.</p>
+          <p class="svc-detail-process__text">Components are precision-cut, machined, and assembled in our facility using the latest equipment and quality-controlled processes.</p>
         </div>
         <div class="svc-detail-process__step reveal">
           <div class="svc-detail-process__num">04</div>
           <h3 class="svc-detail-process__title">Surface Treatment</h3>
-          <p class="svc-detail-process__text">Aluminium is anodised or powder coated to your specified RAL colour, with marine-grade options available for coastal environments.</p>
+          <p class="svc-detail-process__text">Aluminium is finished to the specified requirements, with corrosion-resistant options available for coastal environments.</p>
         </div>
         <div class="svc-detail-process__step reveal">
           <div class="svc-detail-process__num">05</div>
@@ -454,7 +502,7 @@
         <div class="svc-detail-process__step reveal">
           <div class="svc-detail-process__num">06</div>
           <h3 class="svc-detail-process__title">Testing & Handover</h3>
-          <p class="svc-detail-process__text">Comprehensive on-site testing for air, water, and wind performance. Full documentation and O&M manuals provided.</p>
+          <p class="svc-detail-process__text">Comprehensive final inspection and documentation for a complete, clean handover.</p>
         </div>
       </div>
     </div>
@@ -471,8 +519,8 @@
           <p class="cta-section__text">Let's discuss how JCC can deliver precision aluminium solutions for your next project.</p>
         </div>
         <div class="flex gap-4">
-          <a href="../contact.html" class="btn btn--primary btn--lg">Request a Consultation</a>
-          <a href="../contact.html" class="btn btn--secondary btn--lg">Contact Us</a>
+          <a href="contact.html" class="btn btn--primary btn--lg">Request a Consultation</a>
+          <a href="contact.html" class="btn btn--secondary btn--lg">Contact Us</a>
         </div>
       </div>
     </div>
@@ -514,7 +562,7 @@
     </div>
   </section>
 
-  <!-- Footer Component -->
+  ﻿<!-- Footer Component -->
 <footer class="footer" role="contentinfo">
   <div class="container">
     <div class="footer__main">
@@ -525,66 +573,76 @@
             <span>Jameel Construction</span>
             <span>Company</span>
           </div>
+          <span style="align-self: center; font-family: 'Segoe UI', 'Cairo', system-ui, sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.02em;">شركة تعمير الجميل</span>
         </a>
         <p class="footer__desc">
-          Building excellence since 1987. JCC is a leading international construction company delivering iconic projects across the Middle East and beyond.
+          Jameel Construction Company (JCC) specialises in the manufacturing, supply and installation of aluminium, glass and wood works in various sizes according to order, using approved standards and specifications, with offices in Riyadh and Al Khobar, Saudi Arabia.
         </p>
-        <div class="footer__social">
-          <a href="https://linkedin.com/company/jcc" class="footer__social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </a>
-          <a href="https://twitter.com/jcc_builds" class="footer__social-link" aria-label="Twitter" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          </a>
-          <a href="https://facebook.com/jccbuilds" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-          </a>
-          <a href="https://instagram.com/jccbuilds" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-          </a>
+        <a href="https://www.jcc-ksa.com" class="footer__link footer__link--web" target="_blank" rel="noopener">www.jcc-ksa.com</a>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Company</h3>
+        <div class="footer__links">
+          <a href="about.html" class="footer__link">About Us</a>
+          <a href="about.html#overview" class="footer__link">Company Overview</a>
+          <a href="about.html#expertise" class="footer__link">Our Expertise</a>
+          <a href="about.html#capabilities" class="footer__link">Our Capabilities</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Services</h3>
+        <div class="footer__links">
+          <a href="aluminium-works.html" class="footer__link">Aluminium Works</a>
+          <a href="glass-works.html" class="footer__link">Glass Works</a>
+          <a href="products/aluminium-systems.html" class="footer__link">Windows &amp; Doors</a>
+          <a href="glass-works.html#structural-glazing" class="footer__link">Structural Glazing</a>
+          <a href="aluminium-works.html#curtain-walls" class="footer__link">Curtain Walls</a>
+          <a href="cladding-solutions.html" class="footer__link">ACP / Cladding</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Projects</h3>
+        <div class="footer__links">
+          <a href="projects.html" class="footer__link">Projects</a>
+          <a href="projects.html#filter-completed" class="footer__link">Completed Projects</a>
+          <a href="projects.html#filter-ongoing" class="footer__link">Ongoing Projects</a>
+          <a href="projects.html#filter-upcoming" class="footer__link">Upcoming Projects</a>
+          <a href="gallery.html" class="footer__link">Gallery</a>
+          <a href="case-studies.html" class="footer__link">Case Studies</a>
         </div>
       </div>
 
       <div class="footer__col">
         <h3 class="footer__heading">Quick Links</h3>
         <div class="footer__links">
-          <a href="about.html" class="footer__link">About Us</a>
-          <a href="services.html" class="footer__link">Our Services</a>
-          <a href="projects.html" class="footer__link">Project Portfolio</a>
-          <a href="products.html" class="footer__link">Products</a>
-          <a href="process.html" class="footer__link">Our Process</a>
           <a href="careers.html" class="footer__link">Careers</a>
-          <a href="office-locations.html" class="footer__link">Office Locations</a>
-        </div>
-      </div>
-
-      <div class="footer__col">
-        <h3 class="footer__heading">Resources</h3>
-        <div class="footer__links">
-          <a href="news.html" class="footer__link">News & Media</a>
-          <a href="faqs.html" class="footer__link">FAQs</a>
-          <a href="downloads.html" class="footer__link">Downloads</a>
+          <a href="contact.html" class="footer__link">Contact</a>
           <a href="sitemap.html" class="footer__link">Sitemap</a>
-          <a href="search.html" class="footer__link">Search</a>
+          <a href="privacy-policy.html" class="footer__link">Privacy Policy</a>
         </div>
       </div>
 
       <div class="footer__col">
         <h3 class="footer__heading">Contact</h3>
         <div class="footer__links">
-          <a href="contact.html" class="footer__link">Contact Us</a>
-          <a href="get-in-touch.html" class="footer__link">Get In Touch</a>
-          <a href="tel:+97141234567" class="footer__link">
+          <a href="tel:+966542060413" class="footer__link">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            +971 4 123 4567
+            +966 54 2060 413
           </a>
-          <a href="mailto:info@jcc.ae" class="footer__link">
+          <a href="mailto:jamilsonsjiccc@gmail.com" class="footer__link">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            info@jcc.ae
+            jamilsonsjiccc@gmail.com
+          </a>
+          <a href="https://www.jcc-ksa.com" class="footer__link" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            www.jcc-ksa.com
           </a>
           <span class="footer__link" style="cursor: default;">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Dubai, United Arab Emirates
+            Riyadh &amp; Al Khobar, Saudi Arabia
           </span>
         </div>
       </div>
@@ -593,8 +651,8 @@
     <div class="footer__bottom">
       <p>&copy; 2026 Jameel Construction Company. All rights reserved.</p>
       <div class="footer__bottom-links">
-        <a href="privacy.html" class="footer__bottom-link">Privacy Policy</a>
-        <a href="terms.html" class="footer__bottom-link">Terms & Conditions</a>
+        <a href="privacy-policy.html" class="footer__bottom-link">Privacy Policy</a>
+        <a href="terms.html" class="footer__bottom-link">Terms &amp; Conditions</a>
         <a href="cookies.html" class="footer__bottom-link">Cookie Policy</a>
       </div>
     </div>
@@ -606,6 +664,6 @@
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
 </button>
 
-  <script src="../js/main.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

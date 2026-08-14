@@ -4,46 +4,61 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Custom Solutions - Jameel Construction Company</title>
-  <meta name="description" content="JCC custom construction solutions from design to delivery. Bespoke fabrication, turnkey projects, and specialized architectural requirements.">
+  <meta name="description" content="JCC custom construction solutions from design to delivery. Bespoke fabrication and specialized architectural requirements.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/design-system.css">
-  <link rel="stylesheet" href="../css/components.css">
-  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 </head>
 <body>
-  <!-- Header Component -->
+  ﻿<!-- Header Component -->
 <header class="header" role="banner">
   <div class="header__inner">
-    <a href="index.html" class="header__logo" aria-label="JCC Home">
-      <div class="header__logo-icon" aria-hidden="true">JCC</div>
-      <div class="header__logo-text">
-        <span>Jameel Construction</span>
-        <span>Company</span>
-      </div>
+    <a href="index.html" class="header__logo" aria-label="Jameel Construction Company — Home">
+      <img src="assets/logo.png" alt="Jameel Construction Company" class="header__logo-img" width="284" height="379">
     </a>
 
     <nav class="nav" role="navigation" aria-label="Main navigation">
-      <a href="index.html" class="nav__link {{nav-home}}">Home</a>
-      <a href="about.html" class="nav__link {{nav-about}}">About Us</a>
-      <a href="services.html" class="nav__link {{nav-services}}">Services</a>
-      <a href="projects.html" class="nav__link {{nav-projects}}">Projects</a>
-      <a href="products.html" class="nav__link {{nav-products}}">Products</a>
-      <a href="gallery.html" class="nav__link {{nav-gallery}}">Gallery</a>
-      <a href="case-studies.html" class="nav__link {{nav-case-studies}}">Case Studies</a>
-      <a href="process.html" class="nav__link {{nav-process}}">Our Process</a>
-      <a href="news.html" class="nav__link {{nav-news}}">News & Media</a>
-      <a href="careers.html" class="nav__link {{nav-careers}}">Careers</a>
+      <a href="index.html" class="nav__link">Home</a>
+
+      <div class="nav__item">
+        <button type="button" class="nav__trigger" aria-expanded="false" aria-controls="dropdown-about" aria-haspopup="true">
+          About Us
+          <svg class="nav__chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav__dropdown" id="dropdown-about">
+          <a href="about.html#overview" class="nav__dropdown-link">Company Overview</a>
+          <a href="services.html" class="nav__dropdown-link">Services</a>
+          <a href="products.html" class="nav__dropdown-link">Products</a>
+          <a href="about.html#expertise" class="nav__dropdown-link">Our Expertise</a>
+          <a href="about.html#capabilities" class="nav__dropdown-link">Our Capabilities</a>
+          <a href="process.html" class="nav__dropdown-link">Our Process</a>
+        </div>
+      </div>
+
+      <div class="nav__item">
+        <button type="button" class="nav__trigger" aria-expanded="false" aria-controls="dropdown-projects" aria-haspopup="true">
+          Projects
+          <svg class="nav__chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav__dropdown" id="dropdown-projects">
+          <a href="projects.html" class="nav__dropdown-link">Projects</a>
+          <a href="gallery.html" class="nav__dropdown-link">Gallery</a>
+          <a href="case-studies.html" class="nav__dropdown-link">Case Studies</a>
+          <a href="projects.html#all-projects" class="nav__dropdown-link">Project Details</a>
+        </div>
+      </div>
+
+      <a href="careers.html" class="nav__link">Careers</a>
+      <a href="contact.html" class="nav__link">Contact</a>
     </nav>
 
     <div class="header__actions">
-      <a href="contact.html" class="header__cta {{nav-contact-cta}}">Contact Us</a>
-      <a href="search.html" class="header__search" aria-label="Search">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-      </a>
-      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <a href="contact.html" class="header__cta">Get a Quote</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
         <span class="menu-toggle__bar"></span>
         <span class="menu-toggle__bar"></span>
         <span class="menu-toggle__bar"></span>
@@ -53,42 +68,72 @@
 </header>
 
 <!-- Mobile Navigation -->
-<nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
-  <a href="index.html" class="mobile-nav__link {{mobile-nav-home}}">Home</a>
-  <a href="about.html" class="mobile-nav__link {{mobile-nav-about}}">About Us</a>
-  <a href="services.html" class="mobile-nav__link {{mobile-nav-services}}">Services</a>
-  <a href="projects.html" class="mobile-nav__link {{mobile-nav-projects}}">Projects</a>
-  <a href="products.html" class="mobile-nav__link {{mobile-nav-products}}">Products</a>
-  <a href="gallery.html" class="mobile-nav__link {{mobile-nav-gallery}}">Gallery</a>
-  <a href="case-studies.html" class="mobile-nav__link {{mobile-nav-case-studies}}">Case Studies</a>
-  <a href="process.html" class="mobile-nav__link {{mobile-nav-process}}">Our Process</a>
-  <a href="news.html" class="mobile-nav__link {{mobile-nav-news}}">News & Media</a>
-  <a href="careers.html" class="mobile-nav__link {{mobile-nav-careers}}">Careers</a>
-  <a href="contact.html" class="mobile-nav__link {{mobile-nav-contact}}">Contact Us</a>
+<div class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+  <div class="mobile-nav__panel">
+    <div class="mobile-nav__head">
+      <span class="mobile-nav__title">Menu</span>
+      <button class="mobile-nav__close" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav__links" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-nav__link">Home</a>
 
-  <div class="mobile-nav__footer">
-    <p class="mobile-nav__contact">Get in touch</p>
-    <a href="tel:+97141234567">+971 4 123 4567</a>
-    <a href="mailto:info@jcc.ae">info@jcc.ae</a>
-    <div style="margin-top: var(--space-6);">
-      <a href="contact.html" class="btn btn--primary btn--lg" style="width: 100%;">Contact Us</a>
+      <div class="mobile-nav__group">
+        <button type="button" class="mobile-nav__trigger" aria-expanded="false" aria-controls="mobile-sub-about">
+          About Us
+          <svg class="mobile-nav__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="mobile-nav__sub" id="mobile-sub-about">
+          <a href="about.html#overview" class="mobile-nav__sub-link">Company Overview</a>
+          <a href="services.html" class="mobile-nav__sub-link">Services</a>
+          <a href="products.html" class="mobile-nav__sub-link">Products</a>
+          <a href="about.html#expertise" class="mobile-nav__sub-link">Our Expertise</a>
+          <a href="about.html#capabilities" class="mobile-nav__sub-link">Our Capabilities</a>
+          <a href="process.html" class="mobile-nav__sub-link">Our Process</a>
+        </div>
+      </div>
+
+      <div class="mobile-nav__group">
+        <button type="button" class="mobile-nav__trigger" aria-expanded="false" aria-controls="mobile-sub-projects">
+          Projects
+          <svg class="mobile-nav__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="mobile-nav__sub" id="mobile-sub-projects">
+          <a href="projects.html" class="mobile-nav__sub-link">Projects</a>
+          <a href="gallery.html" class="mobile-nav__sub-link">Gallery</a>
+          <a href="case-studies.html" class="mobile-nav__sub-link">Case Studies</a>
+          <a href="projects.html#all-projects" class="mobile-nav__sub-link">Project Details</a>
+        </div>
+      </div>
+
+      <a href="careers.html" class="mobile-nav__link">Careers</a>
+      <a href="contact.html" class="mobile-nav__link">Contact</a>
+    </nav>
+    <div class="mobile-nav__footer">
+      <p class="mobile-nav__contact">Get in touch</p>
+      <a href="tel:+966542060413">+966 54 2060 413</a>
+      <a href="mailto:jamilsonsjiccc@gmail.com">jamilsonsjiccc@gmail.com</a>
+      <div style="margin-top: var(--space-6);">
+        <a href="contact.html" class="btn btn--primary btn--lg" style="width: 100%;">Get a Quote</a>
+      </div>
     </div>
   </div>
-</nav>
+</div>
 
   <!-- ============================================================
        HERO
        ============================================================ -->
   <section class="svc-detail-hero">
     <div class="svc-detail-hero__bg" aria-hidden="true">
-      <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&h=800&fit=crop" alt="" aria-hidden="true" loading="eager">
+      <img src="assets/pdf/web/p33_02.jpg" alt="" aria-hidden="true" loading="eager">
       <div class="svc-detail-hero__overlay"></div>
     </div>
     <div class="container svc-detail-hero__content">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="../index.html">Home</a>
+        <a href="index.html">Home</a>
         <span class="breadcrumb__separator" aria-hidden="true">/</span>
-        <a href="../services.html">Services</a>
+        <a href="services.html">Services</a>
         <span class="breadcrumb__separator" aria-hidden="true">/</span>
         <span class="breadcrumb__current">Custom Solutions</span>
       </nav>
@@ -98,8 +143,8 @@
         Bespoke construction solutions tailored to your unique vision. From concept to completion, we handle specialized architectural requirements with precision and expertise.
       </p>
       <div class="svc-detail-hero__actions">
-        <a href="../contact.html" class="btn btn--primary btn--lg">Start Your Project</a>
-        <a href="../projects.html" class="btn btn--secondary btn--lg">View Our Projects</a>
+        <a href="contact.html" class="btn btn--primary btn--lg">Start Your Project</a>
+        <a href="projects.html" class="btn btn--secondary btn--lg">View Our Projects</a>
       </div>
     </div>
   </section>
@@ -116,27 +161,27 @@
             Your Vision, Our Expertise
           </h2>
           <p class="svc-detail-overview__lead">
-            Every building has unique requirements that standard solutions cannot always meet. JCC's Custom Solutions division specializes in turning complex architectural visions into reality through bespoke design, precision fabrication, and expert installation.
+            Every building has unique requirements that standard solutions cannot always meet. JCC's Custom Solutions division specializes in turning complex architectural requirements into reality through design, precision manufacturing, and expert installation.
           </p>
           <p>
-            Whether you need a one-of-a-kind facade system, custom structural elements, specialized interior features, or complete turnkey project delivery, our team of architects, engineers, and craftsmen work collaboratively to bring your ideas to life.
+            Whether you need a one-of-a-kind facade system, custom structural elements, or specialized interior features, our team of expert engineers and skilled, trained technicians work together to bring your ideas to life.
           </p>
           <p>
-            We manage every aspect of the process — from initial consultation and conceptual design through fabrication, installation, and final handover — ensuring your custom project is delivered on time, on budget, and to the highest quality standards.
+            We manage every aspect of the process — from initial consultation and design through manufacturing, supply, installation, and final handover — ensuring your project is delivered to approved standards and specifications.
           </p>
         </div>
         <div class="svc-detail-overview__stats">
           <div class="svc-stat-card">
-            <div class="svc-stat-card__number">150+</div>
-            <div class="svc-stat-card__label">Custom Projects</div>
+            <div class="svc-stat-card__number">In-House</div>
+            <div class="svc-stat-card__label">Design &amp; Manufacturing</div>
           </div>
           <div class="svc-stat-card">
-            <div class="svc-stat-card__number">100%</div>
-            <div class="svc-stat-card__label">Client Satisfaction</div>
+            <div class="svc-stat-card__number">Approved</div>
+            <div class="svc-stat-card__label">Specifications</div>
           </div>
           <div class="svc-stat-card">
-            <div class="svc-stat-card__number">30+</div>
-            <div class="svc-stat-card__label">Design Awards</div>
+            <div class="svc-stat-card__number">Various</div>
+            <div class="svc-stat-card__label">Sizes Per Order</div>
           </div>
         </div>
       </div>
@@ -150,23 +195,23 @@
     <div class="container">
       <div class="svc-detail-block">
         <div class="svc-detail-block__image">
-          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=700&h=500&fit=crop" alt="Architectural design and fabrication workshop with precision CNC machinery" loading="lazy">
+          <img src="assets/pdf/web/p33_03.jpg" alt="Architectural design and fabrication workshop with precision machinery" loading="lazy">
         </div>
         <div class="svc-detail-block__content">
           <span class="svc-detail-block__tag">01</span>
           <h2 class="svc-detail-block__title">Design & Fabrication</h2>
           <p class="svc-detail-block__text">
-            Our in-house design studio and fabrication facility work in perfect harmony to transform your concepts into tangible architectural elements. From 3D modelling and structural analysis to precision CNC machining and hand-finishing, we control every stage of the process.
+            Our in-house design and manufacturing teams work together to transform your concepts into tangible architectural elements. From the design of aluminium sections for different purposes to precision machining and finishing, we control every stage of the process.
           </p>
           <div class="svc-detail-block__cols">
             <div>
               <h4>Capabilities</h4>
               <ul class="svc-detail-block__list">
-                <li>3D parametric modelling and BIM</li>
-                <li>Structural engineering analysis</li>
-                <li>Parametric facade design</li>
-                <li>CNC precision machining</li>
-                <li>Hand-finishing and artisan craftsmanship</li>
+                <li>Design of sections for different purposes</li>
+                <li>Execution in various sizes per order</li>
+                <li>Facade and system design</li>
+                <li>Precision machining with the latest equipment</li>
+                <li>Skilled, trained technicians</li>
               </ul>
             </div>
             <div>
@@ -174,13 +219,13 @@
               <ul class="svc-detail-block__list">
                 <li>Bespoke facade systems</li>
                 <li>Custom structural elements</li>
-                <li>Feature lighting installations</li>
+                <li>Architectural features</li>
                 <li>Artistic metalwork and screens</li>
-                <li>Prototype development</li>
+                <li>Specialised components</li>
               </ul>
             </div>
           </div>
-          <a href="../contact.html" class="btn btn--primary mt-6">Discuss Your Vision</a>
+          <a href="contact.html" class="btn btn--primary mt-6">Discuss Your Vision</a>
         </div>
       </div>
     </div>
@@ -193,13 +238,13 @@
     <div class="container">
       <div class="svc-detail-block svc-detail-block--right">
         <div class="svc-detail-block__image">
-          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=700&h=500&fit=crop" alt="Expert installation team working on a complex architectural structure" loading="lazy">
+          <img src="assets/pdf/web/p34_02.jpg" alt="Expert installation team working on a complex architectural structure" loading="lazy">
         </div>
         <div class="svc-detail-block__content">
           <span class="svc-detail-block__tag">02</span>
           <h2 class="svc-detail-block__title">Installation</h2>
           <p class="svc-detail-block__text">
-            Custom elements require custom installation approaches. Our experienced site teams are trained in specialized installation techniques, ensuring even the most complex architectural features are fitted with precision and care.
+            Custom elements require custom installation approaches. Our skilled, trained technicians use specialized installation techniques, ensuring even the most complex architectural features are fitted with precision and care.
           </p>
           <div class="svc-detail-block__cols">
             <div>
@@ -223,7 +268,7 @@
               </ul>
             </div>
           </div>
-          <a href="../contact.html" class="btn btn--primary mt-6">Discuss Your Vision</a>
+          <a href="contact.html" class="btn btn--primary mt-6">Discuss Your Vision</a>
         </div>
       </div>
     </div>
@@ -236,37 +281,37 @@
     <div class="container">
       <div class="svc-detail-block">
         <div class="svc-detail-block__image">
-          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700&h=500&fit=crop" alt="Complete turnkey project delivery from concept to completion" loading="lazy">
+          <img src="assets/pdf/web/p35_02.jpg" alt="Complete project delivery from concept to completion" loading="lazy">
         </div>
         <div class="svc-detail-block__content">
           <span class="svc-detail-block__tag">03</span>
-          <h2 class="svc-detail-block__title">Turnkey Projects</h2>
+          <h2 class="svc-detail-block__title">End-to-End Delivery</h2>
           <p class="svc-detail-block__text">
-            For clients who want a single point of responsibility, our turnkey service delivers the entire project from initial concept through to final handover. We manage design coordination, procurement, fabrication, installation, and commissioning — so you can focus on your core business.
+            For clients who want a single point of responsibility, we manage the entire process from design and manufacturing through supply and installation to final handover — including turnkey aluminium and glass structural glazing services, glass glazing, front elevation works and complete facade systems, with design coordination, procurement, and quality control throughout.
           </p>
           <div class="svc-detail-block__cols">
             <div>
-              <h4>Turnkey Benefits</h4>
+              <h4>Benefits</h4>
               <ul class="svc-detail-block__list">
                 <li>Single point of responsibility</li>
                 <li>Streamlined communication</li>
                 <li>Integrated project management</li>
-                <li>Cost certainty and budget control</li>
-                <li>Guaranteed timeline adherence</li>
+                <li>Approved specifications throughout</li>
+                <li>Supervision and quality control</li>
               </ul>
             </div>
             <div>
               <h4>Project Types</h4>
               <ul class="svc-detail-block__list">
                 <li>Complete building facades</li>
-                <li>Interior fit-out packages</li>
-                <li>Commercial office build-outs</li>
-                <li>Hospitality and leisure facilities</li>
+                <li>Aluminium and glass systems</li>
+                <li>Commercial and office projects</li>
+                <li>Residential developments</li>
                 <li>Retail environments</li>
               </ul>
             </div>
           </div>
-          <a href="../contact.html" class="btn btn--primary mt-6">Discuss Your Vision</a>
+          <a href="contact.html" class="btn btn--primary mt-6">Discuss Your Vision</a>
         </div>
       </div>
     </div>
@@ -324,7 +369,7 @@
           </div>
           <div class="custom-timeline__content">
             <h3>Fabrication</h3>
-            <p>Using state-of-the-art CNC machinery and precision tools, we fabricate every component to exact specifications. Quality control checks ensure dimensional accuracy and material integrity.</p>
+            <p>Using the latest equipment and precision tools, we fabricate every component to the specified requirements. Quality control checks ensure dimensional accuracy and material integrity.</p>
           </div>
         </div>
 
@@ -350,7 +395,7 @@
           </div>
           <div class="custom-timeline__content">
             <h3>Final Delivery</h3>
-            <p>Comprehensive testing, quality inspection, and client walkthrough before formal handover. Complete documentation, warranties, and maintenance guidelines are provided for your peace of mind.</p>
+            <p>Comprehensive testing, quality inspection, and client walkthrough before formal handover. Complete documentation is provided for a smooth handover.</p>
           </div>
         </div>
       </div>
@@ -368,8 +413,8 @@
           <p class="cta-section__text">Let's discuss how JCC can bring your unique architectural vision to life.</p>
         </div>
         <div class="flex gap-4">
-          <a href="../contact.html" class="btn btn--primary btn--lg">Contact Us</a>
-          <a href="../projects.html" class="btn btn--secondary btn--lg">View Our Projects</a>
+          <a href="contact.html" class="btn btn--primary btn--lg">Contact Us</a>
+          <a href="projects.html" class="btn btn--secondary btn--lg">View Our Projects</a>
         </div>
       </div>
     </div>
@@ -411,7 +456,7 @@
     </div>
   </section>
 
-  <!-- Footer Component -->
+  ﻿<!-- Footer Component -->
 <footer class="footer" role="contentinfo">
   <div class="container">
     <div class="footer__main">
@@ -422,66 +467,76 @@
             <span>Jameel Construction</span>
             <span>Company</span>
           </div>
+          <span style="align-self: center; font-family: 'Segoe UI', 'Cairo', system-ui, sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.02em;">شركة تعمير الجميل</span>
         </a>
         <p class="footer__desc">
-          Building excellence since 1987. JCC is a leading international construction company delivering iconic projects across the Middle East and beyond.
+          Jameel Construction Company (JCC) specialises in the manufacturing, supply and installation of aluminium, glass and wood works in various sizes according to order, using approved standards and specifications, with offices in Riyadh and Al Khobar, Saudi Arabia.
         </p>
-        <div class="footer__social">
-          <a href="https://linkedin.com/company/jcc" class="footer__social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </a>
-          <a href="https://twitter.com/jcc_builds" class="footer__social-link" aria-label="Twitter" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          </a>
-          <a href="https://facebook.com/jccbuilds" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-          </a>
-          <a href="https://instagram.com/jccbuilds" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-          </a>
+        <a href="https://www.jcc-ksa.com" class="footer__link footer__link--web" target="_blank" rel="noopener">www.jcc-ksa.com</a>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Company</h3>
+        <div class="footer__links">
+          <a href="about.html" class="footer__link">About Us</a>
+          <a href="about.html#overview" class="footer__link">Company Overview</a>
+          <a href="about.html#expertise" class="footer__link">Our Expertise</a>
+          <a href="about.html#capabilities" class="footer__link">Our Capabilities</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Services</h3>
+        <div class="footer__links">
+          <a href="aluminium-works.html" class="footer__link">Aluminium Works</a>
+          <a href="glass-works.html" class="footer__link">Glass Works</a>
+          <a href="products/aluminium-systems.html" class="footer__link">Windows &amp; Doors</a>
+          <a href="glass-works.html#structural-glazing" class="footer__link">Structural Glazing</a>
+          <a href="aluminium-works.html#curtain-walls" class="footer__link">Curtain Walls</a>
+          <a href="cladding-solutions.html" class="footer__link">ACP / Cladding</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Projects</h3>
+        <div class="footer__links">
+          <a href="projects.html" class="footer__link">Projects</a>
+          <a href="projects.html#filter-completed" class="footer__link">Completed Projects</a>
+          <a href="projects.html#filter-ongoing" class="footer__link">Ongoing Projects</a>
+          <a href="projects.html#filter-upcoming" class="footer__link">Upcoming Projects</a>
+          <a href="gallery.html" class="footer__link">Gallery</a>
+          <a href="case-studies.html" class="footer__link">Case Studies</a>
         </div>
       </div>
 
       <div class="footer__col">
         <h3 class="footer__heading">Quick Links</h3>
         <div class="footer__links">
-          <a href="about.html" class="footer__link">About Us</a>
-          <a href="services.html" class="footer__link">Our Services</a>
-          <a href="projects.html" class="footer__link">Project Portfolio</a>
-          <a href="products.html" class="footer__link">Products</a>
-          <a href="process.html" class="footer__link">Our Process</a>
           <a href="careers.html" class="footer__link">Careers</a>
-          <a href="office-locations.html" class="footer__link">Office Locations</a>
-        </div>
-      </div>
-
-      <div class="footer__col">
-        <h3 class="footer__heading">Resources</h3>
-        <div class="footer__links">
-          <a href="news.html" class="footer__link">News & Media</a>
-          <a href="faqs.html" class="footer__link">FAQs</a>
-          <a href="downloads.html" class="footer__link">Downloads</a>
+          <a href="contact.html" class="footer__link">Contact</a>
           <a href="sitemap.html" class="footer__link">Sitemap</a>
-          <a href="search.html" class="footer__link">Search</a>
+          <a href="privacy-policy.html" class="footer__link">Privacy Policy</a>
         </div>
       </div>
 
       <div class="footer__col">
         <h3 class="footer__heading">Contact</h3>
         <div class="footer__links">
-          <a href="contact.html" class="footer__link">Contact Us</a>
-          <a href="get-in-touch.html" class="footer__link">Get In Touch</a>
-          <a href="tel:+97141234567" class="footer__link">
+          <a href="tel:+966542060413" class="footer__link">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            +971 4 123 4567
+            +966 54 2060 413
           </a>
-          <a href="mailto:info@jcc.ae" class="footer__link">
+          <a href="mailto:jamilsonsjiccc@gmail.com" class="footer__link">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            info@jcc.ae
+            jamilsonsjiccc@gmail.com
+          </a>
+          <a href="https://www.jcc-ksa.com" class="footer__link" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            www.jcc-ksa.com
           </a>
           <span class="footer__link" style="cursor: default;">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Dubai, United Arab Emirates
+            Riyadh &amp; Al Khobar, Saudi Arabia
           </span>
         </div>
       </div>
@@ -490,8 +545,8 @@
     <div class="footer__bottom">
       <p>&copy; 2026 Jameel Construction Company. All rights reserved.</p>
       <div class="footer__bottom-links">
-        <a href="privacy.html" class="footer__bottom-link">Privacy Policy</a>
-        <a href="terms.html" class="footer__bottom-link">Terms & Conditions</a>
+        <a href="privacy-policy.html" class="footer__bottom-link">Privacy Policy</a>
+        <a href="terms.html" class="footer__bottom-link">Terms &amp; Conditions</a>
         <a href="cookies.html" class="footer__bottom-link">Cookie Policy</a>
       </div>
     </div>
@@ -503,6 +558,6 @@
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
 </button>
 
-  <script src="../js/main.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

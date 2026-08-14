@@ -15,7 +15,7 @@
   position: absolute;
   inset: 0;
   background:
-    url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&h=1080&fit=crop') center/cover no-repeat;
+    url('../assets/pdf/web/p01_02.jpg') center/cover no-repeat;
 }
 
 .home-hero__overlay {
@@ -402,7 +402,7 @@
   position: absolute;
   inset: 0;
   background:
-    url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&h=1080&fit=crop') center/cover no-repeat;
+    url('../assets/pdf/web/p13_02.jpg') center/cover no-repeat;
 }
 
 .about-hero__overlay {
@@ -471,21 +471,31 @@
 }
 
 /* --- Industries Grid --- */
+.about-industries {
+  max-width: var(--container-xl);
+  margin: 0 auto;
+}
+
 .about-industries__title {
   font-size: var(--text-2xl);
   text-align: center;
-  margin-bottom: var(--space-10);
+  margin-bottom: var(--space-8);
 }
 
 .about-industries__grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: var(--space-6);
 }
 
 .about-industry {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  padding: var(--space-6);
+  min-height: 240px;
+  padding: var(--space-8) var(--space-6);
   background: var(--color-gray-50);
   border-radius: var(--radius-xl);
   border: 1px solid var(--color-border);
@@ -499,8 +509,8 @@
 }
 
 .about-industry__icon {
-  width: 56px;
-  height: 56px;
+  width: 48px;
+  height: 48px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -508,6 +518,7 @@
   color: var(--color-accent);
   border-radius: var(--radius-lg);
   margin: 0 auto var(--space-4);
+  flex-shrink: 0;
 }
 
 .about-industry h4 {
@@ -520,30 +531,48 @@
   font-size: var(--text-xs);
   color: var(--color-gray-500);
   margin-bottom: 0;
+  line-height: var(--leading-relaxed);
+  max-width: 220px;
 }
 
 @media (max-width: 1024px) {
   .about-industries__grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 640px) {
   .about-industries__grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+
+  .about-industry {
+    min-height: 200px;
+    padding: var(--space-6) var(--space-4);
+  }
+}
+
+@media (max-width: 480px) {
+  .about-industries__grid {
+    grid-template-columns: 1fr;
   }
 }
 
 /* --- About Highlights --- */
 .about-highlights {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: var(--space-8);
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
 }
 
 .about-highlight {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
   text-align: center;
-  padding: var(--space-10) var(--space-6);
+  padding: var(--space-8) var(--space-6);
   background: var(--color-white);
   border-radius: var(--radius-xl);
   border: 1px solid var(--color-border);
@@ -553,18 +582,20 @@
 .about-highlight:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-sm);
+  border-color: var(--color-accent);
 }
 
 .about-highlight__icon {
-  width: 64px;
-  height: 64px;
+  width: 56px;
+  height: 56px;
   display: flex;
   align-items: center;
   justify-content: center;
   background: var(--color-gold-100);
   color: var(--color-accent);
   border-radius: var(--radius-full);
-  margin: 0 auto var(--space-6);
+  margin: 0 auto var(--space-5);
+  flex-shrink: 0;
 }
 
 .about-highlight__number {
@@ -589,6 +620,7 @@
   color: var(--color-gray-500);
   line-height: var(--leading-relaxed);
   margin-bottom: 0;
+  max-width: 260px;
 }
 
 @media (max-width: 1024px) {
@@ -600,6 +632,7 @@
 @media (max-width: 640px) {
   .about-highlights {
     grid-template-columns: 1fr;
+    gap: var(--space-4);
   }
 }
 
@@ -985,7 +1018,7 @@
   position: absolute;
   inset: 0;
   background:
-    url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1920&h=1080&fit=crop') center/cover no-repeat;
+    url('../assets/pdf/web/p11_02.jpg') center/cover no-repeat;
 }
 
 .services-hero__overlay {
@@ -8520,5 +8553,308 @@
 
   .git-contact-card {
     position: static;
+  }
+}
+
+/* ============================================================
+   JCC NAVIGATION & RESPONSIVENESS REFINEMENTS
+   (appended - overrides safe, site-wide behavior)
+   ============================================================ */
+
+/* --- Anchored sections clear the fixed header --- */
+#overview, #capabilities, #expertise, #opportunities,
+#structural-glazing, #curtain-walls, #map, #contact-form,
+#all-projects, #filter-all, #filter-completed, #filter-ongoing,
+#filter-upcoming, #filter-future {
+  scroll-margin-top: calc(var(--header-height) + var(--space-6));
+}
+
+/* --- About: Explore JCC cards --- */
+.about-explore-section {
+  padding: var(--space-20) 0;
+}
+
+.about-explore {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.about-explore__card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-8);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  text-decoration: none;
+  transition: all var(--transition-slow);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-explore__card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--color-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--transition-slow);
+}
+
+.about-explore__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-gray-300);
+}
+
+.about-explore__card:hover::after {
+  transform: scaleX(1);
+}
+
+.about-explore__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: var(--space-5);
+  background: var(--color-gold-100);
+  color: var(--color-accent);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-base);
+}
+
+.about-explore__card:hover .about-explore__icon {
+  background: var(--color-accent);
+  color: var(--color-white);
+}
+
+.about-explore__card h3 {
+  font-size: var(--text-xl);
+  color: var(--color-primary-dark);
+  margin-bottom: var(--space-2);
+}
+
+.about-explore__card p {
+  font-size: var(--text-sm);
+  color: var(--color-gray-600);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-5);
+}
+
+.about-explore__link {
+  margin-top: auto;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  color: var(--color-accent);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+@media (max-width: 1024px) {
+  .about-explore {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .about-explore {
+    grid-template-columns: 1fr;
+  }
+
+  .about-explore__card {
+    padding: var(--space-6);
+  }
+}
+
+/* --- Projects: card category + status badge --- */
+.projects-card__category {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-2);
+}
+
+.projects-card__badge--status {
+  background: var(--color-navy-800);
+  color: var(--color-white);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.projects-filter__btn:focus-visible,
+.projects-card:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* --- Sitemap nested children --- */
+.sitemap-list__child {
+  margin-left: var(--space-6);
+}
+
+.sitemap-list__child a::before {
+  content: '+';
+  margin-right: var(--space-2);
+  color: var(--color-gray-400);
+}
+
+/* --- Sitemap grid responsive --- */
+@media (max-width: 1024px) {
+  .sitemap-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .sitemap-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- Header: keep one line at tablet widths --- */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .header__logo-img {
+    height: 40px;
+  }
+
+  .nav__link {
+    padding: 6px 10px;
+    font-size: 0.8125rem;
+  }
+
+  .header__cta {
+    padding: 8px 16px;
+    font-size: 0.8125rem;
+  }
+}
+
+/* --- Global mobile safety --- */
+@media (max-width: 640px) {
+  /* Logo scales down with the viewport */
+  .header__logo-img {
+    height: 34px;
+  }
+
+  /* Fluid hero titles */
+  .home-hero__title {
+    font-size: clamp(2rem, 10vw, 3rem);
+  }
+
+  .about-hero__title,
+  .projects-hero__title,
+  .cs-hero__title {
+    font-size: clamp(1.9rem, 8.5vw, 2.6rem);
+  }
+
+  /* Full-width buttons never exceed the viewport */
+  .btn {
+    max-width: 100%;
+  }
+
+  .home-hero__actions .btn {
+    font-size: var(--text-sm);
+    padding: 12px 20px;
+  }
+
+  /* Section padding and gaps breathe on small screens */
+  .section--lg {
+    padding: var(--space-20) 0;
+  }
+
+  .projects-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .projects-card__image {
+    height: 180px;
+  }
+
+  .footer__links {
+    gap: var(--space-2);
+  }
+
+  .svc-detail-block__cols {
+    grid-template-columns: 1fr;
+  }
+
+  .svc-detail-process {
+    grid-template-columns: 1fr;
+  }
+
+/* Ensure grids stack cleanly */
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pj-scope {
+    grid-template-columns: 1fr;
+  }
+
+  .page-hero__subtitle {
+    font-size: var(--text-base);
+  }
+}
+
+/* --- Very small phones (320px) --- */
+@media (max-width: 360px) {
+  .header__inner {
+    padding: 0 var(--space-3);
+  }
+
+  .header__logo-img {
+    height: 28px;
+  }
+
+  .container {
+    padding: 0 var(--space-4);
+  }
+
+  .home-hero__desc {
+    font-size: var(--text-base);
+  }
+
+  .projects-filter__btn {
+    padding: var(--space-2) var(--space-4);
+    font-size: 0.8125rem;
+  }
+
+  .breadcrumb {
+    font-size: 0.8125rem;
+  }
+}
+
+/* --- Careers grid (3 roles) --- */
+.careers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+@media (max-width: 1024px) {
+  .careers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .careers-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- About intro stacks on mobile --- */
+@media (max-width: 768px) {
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
   }
 }

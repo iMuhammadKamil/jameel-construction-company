@@ -5,7 +5,11 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   initHeader();
+  initActiveNav();
   initMobileNav();
+  initDropdowns();
+  initMobileAccordion();
+  initProjectFilters();
   initBackToTop();
   initAccordions();
   initTabs();
@@ -13,7 +17,48 @@ document.addEventListener('DOMContentLoaded', () => {
   initFormValidation();
   initScrollReveal();
   initSearch();
+  initNewsletter();
 });
+
+/* --- Active Navigation State --- */
+function initActiveNav() {
+  const current = window.location.pathname.split('/').pop() || 'index.html';
+  const clean = current.toLowerCase().replace(/\.html$/, '') || 'index';
+
+  document.querySelectorAll('.nav__link, .mobile-nav__link').forEach(link => {
+    const href = (link.getAttribute('href') || '').split('?')[0].replace(/^\.\.\//, '').replace(/\.html$/, '');
+
+    let isActive = false;
+    if (href === clean || href === current) {
+      isActive = true;
+    } else if (clean.startsWith('projects/') || clean === 'project-detail' || (current.includes('/projects/') && href === 'projects')) {
+      isActive = href === 'projects';
+    }
+
+    if (isActive) {
+      link.classList.add('nav__link--active');
+      link.setAttribute('aria-current', 'page');
+      const mobileLink = document.querySelector('.mobile-nav__link[href$="' + href + '.html"], .mobile-nav__link[href$="/' + href + '.html"]');
+      if (mobileLink) mobileLink.classList.add('mobile-nav__link--active');
+    }
+  });
+
+  // Mark section triggers (About Us / Projects) active on their sub-pages
+  const relatedPages = {
+    'dropdown-about': ['about', 'services', 'products', 'process'],
+    'dropdown-projects': ['projects', 'gallery', 'case-studies', 'project-detail']
+  };
+
+  Object.keys(relatedPages).forEach(id => {
+    const trigger = document.querySelector('.nav__trigger[aria-controls="' + id + '"]');
+    if (!trigger) return;
+    const isRelated = relatedPages[id].includes(clean);
+    const inProjectsDir = current.includes('/projects/') && id === 'dropdown-projects';
+    if (isRelated || inProjectsDir) {
+      trigger.classList.add('nav__link--active');
+    }
+  });
+}
 
 /* --- Header Scroll Effect --- */
 function initHeader() {
@@ -40,30 +85,184 @@ function initMobileNav() {
   const mobileNav = document.querySelector('.mobile-nav');
   if (!toggle || !mobileNav) return;
 
+  function setOpen(isOpen) {
+    toggle.classList.toggle('menu-toggle--active', isOpen);
+    mobileNav.classList.toggle('mobile-nav--open', isOpen);
+    mobileNav.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    toggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  }
+
+  function openMenu() {
+    setOpen(true);
+    const closeBtn = mobileNav.querySelector('.mobile-nav__close');
+    if (closeBtn && window.innerWidth < 1024) closeBtn.focus();
+  }
+
   toggle.addEventListener('click', () => {
     const isOpen = mobileNav.classList.contains('mobile-nav--open');
-    toggle.classList.toggle('menu-toggle--active');
-    mobileNav.classList.toggle('mobile-nav--open');
-    document.body.style.overflow = isOpen ? '' : 'hidden';
+    if (isOpen) {
+      setOpen(false);
+      toggle.focus();
+    } else {
+      openMenu();
+    }
   });
 
+  const closeBtn = mobileNav.querySelector('.mobile-nav__close');
+  if (closeBtn) {
+    closeBtn.addEventListener('click', () => {
+      setOpen(false);
+      toggle.focus();
+    });
+  }
+
   // Close on link click
-  mobileNav.querySelectorAll('.mobile-nav__link').forEach(link => {
+  mobileNav.querySelectorAll('.mobile-nav__link, .mobile-nav__sub-link').forEach(link => {
     link.addEventListener('click', () => {
-      toggle.classList.remove('menu-toggle--active');
-      mobileNav.classList.remove('mobile-nav--open');
-      document.body.style.overflow = '';
+      setOpen(false);
     });
   });
 
   // Close on escape
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && mobileNav.classList.contains('mobile-nav--open')) {
-      toggle.classList.remove('menu-toggle--active');
-      mobileNav.classList.remove('mobile-nav--open');
-      document.body.style.overflow = '';
+      setOpen(false);
+      toggle.focus();
     }
   });
+}
+
+/* --- Desktop Dropdown Navigation --- */
+function initDropdowns() {
+  document.querySelectorAll('.nav__item').forEach(item => {
+    const trigger = item.querySelector('.nav__trigger');
+    const dropdown = item.querySelector('.nav__dropdown');
+    if (!trigger || !dropdown) return;
+
+    function open() {
+      closeAllDropdowns();
+      item.classList.add('is-open');
+      trigger.setAttribute('aria-expanded', 'true');
+    }
+
+    function close() {
+      item.classList.remove('is-open');
+      trigger.setAttribute('aria-expanded', 'false');
+    }
+
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (item.classList.contains('is-open')) {
+        close();
+      } else {
+        open();
+      }
+    });
+
+    // Close on click outside
+    document.addEventListener('click', (e) => {
+      if (!item.contains(e.target)) close();
+    });
+
+    // Close when focus moves outside the item
+    item.addEventListener('focusout', (e) => {
+      if (!item.contains(e.relatedTarget)) close();
+    });
+
+    // Escape closes and returns focus to the trigger
+    trigger.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        close();
+        trigger.focus();
+      }
+    });
+  });
+
+  function closeAllDropdowns() {
+    document.querySelectorAll('.nav__item.is-open').forEach(item => {
+      item.classList.remove('is-open');
+      const t = item.querySelector('.nav__trigger');
+      if (t) t.setAttribute('aria-expanded', 'false');
+    });
+  }
+}
+
+/* --- Mobile Nav Accordion --- */
+function initMobileAccordion() {
+  document.querySelectorAll('.mobile-nav__group').forEach(group => {
+    const trigger = group.querySelector('.mobile-nav__trigger');
+    if (!trigger) return;
+
+    trigger.addEventListener('click', () => {
+      const isOpen = group.classList.contains('is-open');
+
+      // Close sibling groups
+      const nav = group.closest('.mobile-nav__links');
+      if (nav) {
+        nav.querySelectorAll('.mobile-nav__group.is-open').forEach(sibling => {
+          if (sibling === group) return;
+          sibling.classList.remove('is-open');
+          const siblingTrigger = sibling.querySelector('.mobile-nav__trigger');
+          if (siblingTrigger) siblingTrigger.setAttribute('aria-expanded', 'false');
+        });
+      }
+
+      group.classList.toggle('is-open', !isOpen);
+      trigger.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+    });
+  });
+}
+
+/* --- Project Status Filters (projects.html) --- */
+function initProjectFilters() {
+  const filterBtns = document.querySelectorAll('.projects-filter__btn');
+  if (filterBtns.length === 0) return;
+
+  const cards = document.querySelectorAll('.projects-card');
+  const noResults = document.getElementById('no-results');
+
+  function applyFilter(filter, btn) {
+    filterBtns.forEach(b => {
+      const active = b === btn;
+      b.classList.toggle('projects-filter__btn--active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+
+    let visibleCount = 0;
+    cards.forEach(card => {
+      const match = filter === 'all' || card.dataset.status === filter;
+      card.style.display = match ? '' : 'none';
+      if (match) visibleCount++;
+    });
+
+    if (noResults) noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => applyFilter(btn.dataset.filter, btn));
+  });
+
+  // Support hash deep links (e.g. projects.html#filter-completed)
+  function handleHash() {
+    const hash = window.location.hash;
+    if (!hash) return;
+    const target = document.getElementById(hash.slice(1));
+    if (target && target.classList.contains('projects-filter__btn')) {
+      target.click();
+    }
+  }
+
+  window.addEventListener('hashchange', handleHash);
+  handleHash();
+
+  if (noResults) {
+    const resetBtn = noResults.querySelector('button');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => applyFilter('all', filterBtns[0]));
+    }
+  }
 }
 
 /* --- Back to Top --- */
@@ -189,6 +388,33 @@ function initFormValidation() {
 
       if (!isValid) {
         e.preventDefault();
+        return;
+      }
+
+      // --- Handle valid submission ---
+      e.preventDefault();
+
+      // File size validation (max 5 MB)
+      const fileInput = form.querySelector('input[type="file"]');
+      if (fileInput && fileInput.files.length > 0) {
+        const maxSize = 5242880; // 5 MB
+        for (const file of fileInput.files) {
+          if (file.size > maxSize) {
+            alert('File "' + file.name + '" exceeds the 5 MB size limit. Please choose a smaller file.');
+            return;
+          }
+        }
+      }
+
+      // Find a nearby success element
+      const successEl =
+        form.parentElement.querySelector('.form-success') ||
+        form.parentElement.querySelector('.contact-success') ||
+        form.parentElement.querySelector('[id$="Success"]');
+
+      if (successEl) {
+        form.style.display = 'none';
+        successEl.style.display = 'block';
       }
     });
   });
@@ -240,73 +466,48 @@ function initScrollReveal() {
    Titles, excerpts, and type are candidates for matching. */
 const SEARCH_INDEX = [
   /* Projects */
-  { title: 'Royal Tower Residences', type: 'Project', url: 'projects/royal-tower-residences.html', excerpt: '32-storey luxury residential tower with panoramic city views and sustainable design, Dubai.' },
-  { title: 'Marina Walk Commercial Hub', type: 'Project', url: 'projects/marina-walk-commercial.html', excerpt: 'Premium waterfront commercial complex with retail, offices, and dining overlooking the marina.' },
-  { title: 'Jeddah Airport Expansion', type: 'Project', url: 'projects/jeddah-airport-expansion.html', excerpt: 'Major international terminal expansion adding gates, lounges, and passenger facilities in Saudi Arabia.' },
-  { title: 'Palm Vista Estates', type: 'Project', url: 'projects/palm-vista-estates.html', excerpt: 'Exclusive community of 120 luxury villas with private beach access, Doha, Qatar.' },
-  { title: 'Gulf Business Center', type: 'Project', url: 'projects/gulf-business-center.html', excerpt: 'Grade A office tower with LEED Gold certification and smart building technology, Bahrain.' },
-  { title: 'Kuwait Industrial Complex', type: 'Project', url: 'projects/kuwait-industrial-complex.html', excerpt: 'State-of-the-art manufacturing facility with automated production lines and warehouse space.' },
-  { title: 'Dubai Metro Extension', type: 'Project', url: 'projects/dubai-metro-extension.html', excerpt: '12km metro line extension connecting key commercial and residential districts across Dubai.' },
-  { title: 'Oman Beach Resort', type: 'Project', url: 'projects/oman-beach-resort.html', excerpt: 'Luxury beachfront resort with 200 rooms, spa, and conference facilities, Muscat.' },
-  { title: 'Riyadh Tech Park', type: 'Project', url: 'projects/riyadh-tech-park.html', excerpt: 'Cutting-edge technology campus with smart building features and a sustainability focus.' },
-  { title: 'Sheikh Zayed Mosque Extension', type: 'Project', url: 'projects/sheikh-zayed-mosque-extension.html', excerpt: "Expansion and renovation of the iconic mosque's visitor facilities and courtyard areas." },
-  { title: 'Al Noor Hospital', type: 'Project', url: 'projects/al-noor-hospital.html', excerpt: 'Modern 200-bed hospital with advanced medical facilities and patient-centred design.' },
-  { title: 'King Saud University', type: 'Project', url: 'projects/king-saud-university.html', excerpt: 'Campus expansion including new faculty buildings, research labs, and student facilities.' },
-  { title: 'Doha Festival City', type: 'Project', url: 'projects/doha-festival-city.html', excerpt: 'Massive mixed-use development featuring retail, entertainment, and residential components.' },
-  { title: 'NEOM Bay Hospital', type: 'Project', url: 'projects/neom-bay-hospital.html', excerpt: 'Futuristic healthcare facility within NEOM featuring smart hospital technology.' },
-  { title: 'American University of Dubai', type: 'Project', url: 'projects/american-university-dubai.html', excerpt: 'Campus modernization including new academic buildings, library, and student centre.' },
-  { title: 'Abu Dhabi Government Complex', type: 'Project', url: 'projects/abu-dhabi-government-complex.html', excerpt: 'Prestigious administrative headquarters with sustainable design and smart building systems.' },
-  { title: 'Saudi Aramco Facility', type: 'Project', url: 'projects/saudi-aramco-facility.html', excerpt: 'Industrial processing facility with specialized cladding and facade systems for extreme conditions.' },
-  { title: 'King Abdulaziz Center', type: 'Project', url: 'projects/king-abdulaziz-center.html', excerpt: 'Cultural centre featuring complex geometric facade systems and innovative architecture.' },
+  { title: 'Al Thawan District', type: 'Project', url: 'projects/al-thawan-district-al-khobar.html', excerpt: 'Aluminium and glass works executed in various sizes to order in Al Khobar, Saudi Arabia.' },
+  { title: 'Murooj District', type: 'Project', url: 'projects/murooj-district-riyadh.html', excerpt: 'Windows, doors and facade systems manufactured and installed in Riyadh, Saudi Arabia.' },
+  { title: 'Al Malqa District', type: 'Project', url: 'projects/al-malqa-district-riyadh.html', excerpt: 'Aluminium and glass systems manufactured, supplied and installed in Riyadh, Saudi Arabia.' },
+  { title: 'Al Arqa District', type: 'Project', url: 'projects/al-arqa-district-riyadh.html', excerpt: 'Windows, doors, glass facades and cladding systems in Riyadh, Saudi Arabia.' },
 
   /* Services */
-  { title: 'Aluminium Works', type: 'Service', url: 'aluminium-works.html', excerpt: 'Curtain walls, windows, partitions, and facades with precision fabrication and expert installation.' },
-  { title: 'Glass Works', type: 'Service', url: 'glass-works.html', excerpt: 'Structural glazing, spider glazing, glass partitions, and doors for modern architecture.' },
-  { title: 'Cladding Solutions', type: 'Service', url: 'cladding-solutions.html', excerpt: 'ACP, stone, and HPL exterior envelope systems for modern architecture.' },
-  { title: 'Custom Solutions', type: 'Service', url: 'custom-solutions.html', excerpt: 'Bespoke fabrication and turnkey projects for specialized architectural requirements.' },
-  { title: 'Accessories & Hardware', type: 'Service', url: 'accessories-hardware.html', excerpt: 'Premium architectural fittings and components for aluminium, glass, and cladding systems.' },
+  { title: 'Aluminium Works', type: 'Service', url: 'aluminium-works.html', excerpt: 'Aluminium window systems, doors, partitions and facade works executed to approved specifications.' },
+  { title: 'Glass Works', type: 'Service', url: 'glass-works.html', excerpt: 'Structural glazing, glass glazing, curtain wall glazing and glass facade works.' },
+  { title: 'Cladding Solutions', type: 'Service', url: 'cladding-solutions.html', excerpt: 'ACP cladding, front elevation works and decorative cladding alternatives.' },
+  { title: 'Custom Solutions', type: 'Service', url: 'custom-solutions.html', excerpt: 'Design and execution of aluminium sections for different purposes, in various sizes according to order.' },
+  { title: 'Accessories & Hardware', type: 'Service', url: 'accessories-hardware.html', excerpt: 'A diverse range of accessories compatible with approved systems from the best global companies.' },
 
   /* Products */
-  { title: 'Aluminium Systems', type: 'Product', url: 'products/aluminium-systems.html', excerpt: 'Schüco, Reynaers, and Hydro window, door, and curtain wall systems for facades.' },
-  { title: 'Glass Types', type: 'Product', url: 'products/glass-types.html', excerpt: 'Tempered, laminated, insulated, and Low-E glass from Guardian, Pilkington, and AGC.' },
-  { title: 'Cladding Panels', type: 'Product', url: 'products/cladding-panels.html', excerpt: 'ACP, HPL, stone, and fire-resistant panels for rainscreen and ventilated facades.' },
-  { title: 'Hardware & Accessories', type: 'Product', url: 'products/hardware-accessories.html', excerpt: 'Door hardware, seals, gaskets, and glazing accessories from certified manufacturers.' },
-
-  /* News */
-  { title: 'Sustainable Construction Practices', type: 'News', url: 'news/sustainable-construction-practices.html', excerpt: 'How JCC leads with innovative materials, green building techniques, and energy-efficient methods.' },
-  { title: 'JCC Awarded Best Contractor 2026', type: 'News', url: 'news/jcc-awarded-best-contractor.html', excerpt: 'Recognized for outstanding project delivery, safety standards, and client satisfaction.' },
-
-  /* Careers */
-  { title: 'Senior Project Manager', type: 'Career', url: 'careers/senior-project-manager.html', excerpt: 'Lead major construction and facade projects across the region; 8+ years experience, Dubai.' },
-  { title: 'Site Engineer', type: 'Career', url: 'careers/site-engineer.html', excerpt: 'Engineering role supporting project delivery on site; 3-5 years experience, Abu Dhabi.' },
-  { title: 'Safety Manager', type: 'Career', url: 'careers/safety-manager.html', excerpt: 'Drive JCC\'s zero-incident safety culture across project sites, Doha.' },
-  { title: 'Quantity Surveyor', type: 'Career', url: 'careers/quantity-surveyor.html', excerpt: 'Manage commercial and cost functions for construction projects, Riyadh.' },
-  { title: 'BIM Specialist', type: 'Career', url: 'careers/bim-specialist.html', excerpt: 'Develop and coordinate building information models for complex facade systems, Dubai.' },
+  { title: 'Aluminium Systems', type: 'Product', url: 'products/aluminium-systems.html', excerpt: 'Aluminium window systems, doors, glass facades and structural systems in approved sizes.' },
+  { title: 'Glass Types', type: 'Product', url: 'products/glass-types.html', excerpt: 'Glass glazing solutions including structural glazing and glass facades.' },
+  { title: 'Cladding Panels', type: 'Product', url: 'products/cladding-panels.html', excerpt: 'ACP cladding, decorative cladding and fire resistant panels.' },
+  { title: 'Hardware & Accessories', type: 'Product', url: 'products/hardware-accessories.html', excerpt: 'Accessories compatible with approved aluminium and glass systems.' },
 
   /* Pages */
-  { title: 'Home', type: 'Page', url: 'index.html', excerpt: 'Jameel Construction Company delivering iconic projects across the Middle East since 1987.' },
-  { title: 'About Us', type: 'Page', url: 'about.html', excerpt: '35+ years of building excellence, leadership, certifications, and quality commitment.' },
-  { title: 'Services', type: 'Page', url: 'services.html', excerpt: 'Specialist construction solutions including aluminium, glass, cladding, and custom fabrications.' },
-  { title: 'Projects', type: 'Page', url: 'projects.html', excerpt: 'Portfolio of landmark residential towers, commercial complexes, and infrastructure developments.' },
-  { title: 'Products', type: 'Page', url: 'products.html', excerpt: 'Premium construction products — aluminium systems, glass types, cladding panels, and hardware.' },
-  { title: 'Our Process', type: 'Page', url: 'process.html', excerpt: 'From consultation and planning to design, fabrication, installation, and project handover.' },
-  { title: 'News & Media', type: 'Page', url: 'news.html', excerpt: 'Press releases, company updates, industry insights, and project announcements from JCC.' },
-  { title: 'Careers', type: 'Page', url: 'careers.html', excerpt: 'Explore current openings in project management, engineering, and construction roles.' },
-  { title: 'Contact Us', type: 'Page', url: 'contact.html', excerpt: 'Reach our teams in Dubai, Abu Dhabi, and across the Middle East for construction enquiries.' },
-  { title: 'FAQs', type: 'Page', url: 'faqs.html', excerpt: 'Answers to common questions about JCC services, projects, products, and careers.' },
+  { title: 'Home', type: 'Page', url: 'index.html', excerpt: 'Jameel Construction Company — manufacturing, supply and installation of aluminium, glass and wood works.' },
+  { title: 'About Us', type: 'Page', url: 'about.html', excerpt: 'Who we are — manufacturing, supply and installation in-house, with operations in Riyadh and Al Khobar.' },
+  { title: 'Services', type: 'Page', url: 'services.html', excerpt: 'Specialist aluminium and glass solutions — aluminium works, glass works, cladding and accessories.' },
+  { title: 'Projects', type: 'Page', url: 'projects.html', excerpt: 'Delivered aluminium and glass works across Riyadh and Al Khobar, Saudi Arabia.' },
+  { title: 'Products', type: 'Page', url: 'products.html', excerpt: 'Aluminium systems, glass types, cladding panels, and hardware accessories.' },
+  { title: 'Our Process', type: 'Page', url: 'process.html', excerpt: 'From consultation and design to manufacturing, installation, and project handover.' },
+  { title: 'News & Media', type: 'Page', url: 'news.html', excerpt: 'Company updates and media coverage from JCC.' },
+  { title: 'Careers', type: 'Page', url: 'careers.html', excerpt: 'Join a team of expert engineers and skilled, trained technicians across the Kingdom.' },
+  { title: 'Contact Us', type: 'Page', url: 'contact.html', excerpt: 'Reach our teams in Riyadh and Al Khobar, Saudi Arabia, for aluminium and glass enquiries.' },
+  { title: 'FAQs', type: 'Page', url: 'faqs.html', excerpt: 'Answers to common questions about JCC services, projects, and products.' },
   { title: 'Downloads', type: 'Page', url: 'downloads.html', excerpt: 'Brochures, product catalogs, service documentation, and technical resources.' },
   { title: 'Sitemap', type: 'Page', url: 'sitemap.html', excerpt: 'Complete overview of every page on the JCC website.' },
-  { title: 'Privacy Policy', type: 'Page', url: 'privacy.html', excerpt: 'How JCC collects, uses, and protects your personal information.' },
+  { title: 'Privacy Policy', type: 'Page', url: 'privacy-policy.html', excerpt: 'How JCC collects, uses, and protects your personal information.' },
   { title: 'Terms & Conditions', type: 'Page', url: 'terms.html', excerpt: 'Terms of use governing the JCC website and services.' },
   { title: 'Cookie Policy', type: 'Page', url: 'cookies.html', excerpt: 'How JCC uses cookies to improve your experience on our website.' },
-  { title: 'Gallery', type: 'Page', url: 'gallery.html', excerpt: 'Construction photography, project completions, events, and team activities.' },
-  { title: 'Case Studies', type: 'Page', url: 'case-studies.html', excerpt: 'In-depth looks at JCC\'s most complex construction challenges and solutions.' },
-  { title: 'Office Locations', type: 'Page', url: 'office-locations.html', excerpt: 'Regional office details in Dubai, Abu Dhabi, Riyadh, and other key markets.' },
+  { title: 'Gallery', type: 'Page', url: 'gallery.html', excerpt: 'Photography of aluminium and glass works delivered across Riyadh and Al Khobar.' },
+  { title: 'Case Studies', type: 'Page', url: 'case-studies.html', excerpt: 'Aluminium and glass works delivered by JCC across the Kingdom.' },
+  { title: 'Office Locations', type: 'Page', url: 'office-locations.html', excerpt: 'Our locations in Riyadh and Al Khobar, Saudi Arabia.' },
   { title: 'Get In Touch', type: 'Page', url: 'get-in-touch.html', excerpt: 'Send your enquiry to the JCC team for quotes, partnerships, and support.' },
   { title: 'Job Application', type: 'Page', url: 'apply.html', excerpt: 'Submit your application directly through the JCC online recruitment form.' }
 ];
 
-const POPULAR_SEARCH_QUERIES = ['Glass', 'Aluminium', 'Hospital', 'Careers'];
+const POPULAR_SEARCH_QUERIES = ['Glass', 'Aluminium', 'Cladding', 'Projects'];
 
 function initSearch() {
   const searchInput = document.querySelector('.search-input');
