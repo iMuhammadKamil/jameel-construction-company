@@ -57,7 +57,7 @@
     </nav>
 
     <div class="header__actions">
-      <a href="contact.html" class="header__cta">Get a Quote</a>
+      <a href="contact.html" class="header__cta" data-cms-text="company.ctaLabel">Get a Quote</a>
       <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
         <span class="menu-toggle__bar"></span>
         <span class="menu-toggle__bar"></span>
@@ -112,8 +112,8 @@
     </nav>
     <div class="mobile-nav__footer">
       <p class="mobile-nav__contact">Get in touch</p>
-      <a href="tel:+966542060413">+966 54 2060 413</a>
-      <a href="mailto:jamilsonsjiccc@gmail.com">jamilsonsjiccc@gmail.com</a>
+      <a href="tel:+966542060413" data-cms-text="company.phone" data-cms-attr="company.phoneTel" data-cms-attr-name="href">+966 54 2060 413</a>
+      <a href="mailto:jamilsonsjiccc@gmail.com" data-cms-text="company.email" data-cms-attr="company.emailMailto" data-cms-attr-name="href">jamilsonsjiccc@gmail.com</a>
       <div style="margin-top: var(--space-6);">
         <a href="contact.html" class="btn btn--primary btn--lg" style="width: 100%;">Get a Quote</a>
       </div>
@@ -134,8 +134,9 @@
         <span class="breadcrumb__separator" aria-hidden="true">/</span>
         <span class="breadcrumb__current">About Us</span>
       </nav>
-      <h1 class="about-hero__title">About Jameel<br>Construction Company</h1>
-      <p class="about-hero__subtitle">A specialist in the manufacturing, supply and installation of aluminium, glass and wood works — serving clients in Riyadh and Al Khobar, Saudi Arabia.</p>
+      <h1 class="about-hero__title" data-cms-html="about.heroTitle">About Jameel<br>Construction Company
+        <!--/CMSHTML:about.heroTitle--></h1>
+      <p class="about-hero__subtitle" data-cms-text="about.heroSubtitle">A specialist in the manufacturing, supply and installation of aluminium, glass and wood works — serving clients in Riyadh and Al Khobar, Saudi Arabia.</p>
     </div>
   </section>
 
@@ -145,9 +146,9 @@
   <section class="section section--alt about-explore-section">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-header__label">Explore JCC</span>
-        <h2 class="section-header__title">Everything You Need to Know</h2>
-        <p class="section-header__desc">
+        <span class="section-header__label" data-cms-text="about.exploreLabel">Explore JCC</span>
+        <h2 class="section-header__title" data-cms-text="about.exploreTitle">Everything You Need to Know</h2>
+        <p class="section-header__desc" data-cms-text="about.exploreDesc">
           Browse the company overview, our services and products, our expertise and capabilities, and how we work.
         </p>
       </div>
@@ -211,17 +212,18 @@
     <div class="container">
       <div class="about-profile">
         <div class="about-profile__content">
-          <span class="section-header__label">شركة تعمير الجميل · Who We Are</span>
-          <h2 class="section-header__title" style="margin-top: var(--space-4);">
+          <span class="section-header__label" data-cms-text="about.profileLabel">شركة تعمير الجميل · Who We Are</span>
+          <h2 class="section-header__title" style="margin-top: var(--space-4);" data-cms-html="about.profileTitle">
             Manufacturing, Supply &amp; Installation In-House
-          </h2>
-          <p class="about-profile__lead">
+          
+        <!--/CMSHTML:about.profileTitle--></h2>
+          <p class="about-profile__lead" data-cms-text="about.profileLead">
             Jameel Construction Company (JCC) works in the field of manufacturing, supply and installation for the aluminium, glass and wood sectors, using various systems with approved sizes and specifications.
           </p>
-          <p>
+          <p data-cms-text="about.profileP2">
             We provide window systems, doors, glass facades, ACP cladding and decorative cladding alternatives in various sizes according to order. The works are executed by expert engineers and skilled, trained technicians using the latest equipment and machinery, with high efficiency.
           </p>
-          <p>
+          <p data-cms-text="about.profileP3">
             In every project we take care of the safety and precision of execution, present the highest quality standards for the works entrusted to us, and strive for the satisfaction and trust of our clients in different sectors.
           </p>
         </div>
@@ -232,8 +234,8 @@
 
       <!-- Capabilities -->
       <div class="about-industries mt-16" id="capabilities">
-        <h3 class="about-industries__title">What We Do</h3>
-        <div class="about-industries__grid">
+        <h3 class="about-industries__title" data-cms-text="about.capabilitiesTitle">What We Do</h3>
+        <div class="about-industries__grid" data-cms-list="about.capabilities">
           <div class="about-industry">
             <div class="about-industry__icon">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
@@ -262,7 +264,8 @@
             <h4>Supervision &amp; Quality Control</h4>
             <p>Supervision and quality control of aluminium works in government and private sector projects</p>
           </div>
-        </div>
+        
+        <!--/CMSLIST:about.capabilities--></div>
       </div>
     </div>
   </section>
@@ -273,13 +276,13 @@
   <section class="section section--alt section--lg">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-header__label">Where We Work</span>
-        <h2 class="section-header__title">Operations Across the Kingdom</h2>
-        <p class="section-header__desc">
+        <span class="section-header__label" data-cms-text="about.whereLabel">Where We Work</span>
+        <h2 class="section-header__title" data-cms-text="about.whereTitle">Operations Across the Kingdom</h2>
+        <p class="section-header__desc" data-cms-text="about.whereDesc">
           From our bases in Riyadh and Al Khobar, JCC serves clients across Saudi Arabia with manufactured, supplied and installed aluminium and glass works.
         </p>
       </div>
-      <div class="about-highlights">
+      <div class="about-highlights" data-cms-list="about.highlights">
         <div class="about-highlight reveal">
           <div class="about-highlight__icon">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -301,7 +304,8 @@
           <div class="about-highlight__label" style="text-align: center;">Sectors Served</div>
           <p class="about-highlight__desc">Government and private sector projects, residential and commercial works.</p>
         </div>
-      </div>
+      
+        <!--/CMSLIST:about.highlights--></div>
     </div>
   </section>
 
@@ -312,14 +316,14 @@
     <div class="container">
       <div class="about-vision-mission about-vision-mission--vision">
         <div class="about-vision-mission__content">
-          <span class="section-header__label">Our Vision</span>
-          <h2 class="about-vision-mission__title">
+          <span class="section-header__label" data-cms-text="about.visionLabel">Our Vision</span>
+          <h2 class="about-vision-mission__title" data-cms-text="about.visionTitle">
             To Be a Trusted Partner for Aluminium &amp; Glass Works in the Kingdom
           </h2>
-          <p class="about-vision-mission__text">
+          <p class="about-vision-mission__text" data-cms-text="about.visionP1">
             We seek to be the first choice for clients seeking a single, dependable partner for the manufacturing, supply and installation of aluminium, glass and wood works — delivering every project with safety, precision and the highest quality standards.
           </p>
-          <p class="about-vision-mission__text">
+          <p class="about-vision-mission__text" data-cms-text="about.visionP2">
             Our vision is built on the satisfaction and trust of our clients in different sectors, and on the skill of our engineers and technicians who execute our works using the latest equipment and machinery.
           </p>
         </div>
@@ -336,13 +340,13 @@
   <section class="section section--lg">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-header__label">Our Values</span>
-        <h2 class="section-header__title">The Principles That Guide Us</h2>
-        <p class="section-header__desc">
+        <span class="section-header__label" data-cms-text="about.valuesLabel">Our Values</span>
+        <h2 class="section-header__title" data-cms-text="about.valuesTitle">The Principles That Guide Us</h2>
+        <p class="section-header__desc" data-cms-text="about.valuesDesc">
           Our approach is defined by care for safety and precision of execution, and by presenting the highest quality standards for the works entrusted to us.
         </p>
       </div>
-      <div class="about-values-grid">
+      <div class="about-values-grid" data-cms-list="about.values">
         <div class="about-value-item reveal">
           <div class="about-value-item__number">01</div>
           <h3 class="about-value-item__title">Safety</h3>
@@ -391,7 +395,8 @@
           </p>
           <span class="about-value-item__arabic">الالتزام</span>
         </div>
-      </div>
+      
+        <!--/CMSLIST:about.values--></div>
     </div>
   </section>
 
@@ -401,9 +406,9 @@
   <section class="section section--alt section--lg" id="expertise">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-header__label">Our Commitment</span>
-        <h2 class="section-header__title">Quality &amp; Safety Standards</h2>
-        <p class="section-header__desc">
+        <span class="section-header__label" data-cms-text="about.qsLabel">Our Commitment</span>
+        <h2 class="section-header__title" data-cms-text="about.qsTitle">Quality &amp; Safety Standards</h2>
+        <p class="section-header__desc" data-cms-text="about.qsDesc">
           At JCC, quality and safety are at the heart of every aluminium and glass project we deliver.
         </p>
       </div>
@@ -412,33 +417,35 @@
           <div class="about-qs-block__icon">
             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
           </div>
-          <h3 class="about-qs-block__title">Quality Assurance</h3>
-          <p class="about-qs-block__text">
+          <h3 class="about-qs-block__title" data-cms-text="about.qualityTitle">Quality Assurance</h3>
+          <p class="about-qs-block__text" data-cms-text="about.qualityText">
             All our works are executed with various systems in approved sizes and according to approved standards and specifications, including:
           </p>
-          <ul class="about-qs-block__list">
+          <ul class="about-qs-block__list" data-cms-list="about.qualityList">
             <li>Systems manufactured, supplied and installed in-house</li>
             <li>Window systems, doors and glass facades of various sizes</li>
             <li>Structural glazing and curtain wall glazing works</li>
             <li>ACP cladding and decorative cladding alternatives</li>
             <li>Fire resistant panels and front elevation works</li>
-          </ul>
+          
+        <!--/CMSLIST:about.qualityList--></ul>
         </div>
         <div class="about-qs-block about-qs-block--safety reveal">
           <div class="about-qs-block__icon">
             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
-          <h3 class="about-qs-block__title">Safe &amp; Precise Execution</h3>
-          <p class="about-qs-block__text">
+          <h3 class="about-qs-block__title" data-cms-text="about.safetyTitle">Safe &amp; Precise Execution</h3>
+          <p class="about-qs-block__text" data-cms-text="about.safetyText">
             We take care of the safety and precision of execution in our projects through:
           </p>
-          <ul class="about-qs-block__list">
+          <ul class="about-qs-block__list" data-cms-list="about.safetyList">
             <li>Execution by expert engineers and skilled, trained technicians</li>
             <li>Use of the latest equipment and machinery with high efficiency</li>
             <li>Supervision and quality control of works on site</li>
             <li>Works executed in various sizes precisely according to order</li>
             <li>Attention to detail from design through installation</li>
-          </ul>
+          
+        <!--/CMSLIST:about.safetyList--></ul>
         </div>
       </div>
     </div>
@@ -473,7 +480,7 @@
           </div>
           <span style="align-self: center; font-family: 'Segoe UI', 'Cairo', system-ui, sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.02em;">شركة تعمير الجميل</span>
         </a>
-        <p class="footer__desc">
+        <p class="footer__desc" data-cms-text="company.footerDesc">
           Jameel Construction Company (JCC) specialises in the manufacturing, supply and installation of aluminium, glass and wood works in various sizes according to order, using approved standards and specifications, with offices in Riyadh and Al Khobar, Saudi Arabia.
         </p>
         <a href="https://www.jcc-ksa.com" class="footer__link footer__link--web" target="_blank" rel="noopener">www.jcc-ksa.com</a>
@@ -526,19 +533,19 @@
       <div class="footer__col">
         <h3 class="footer__heading">Contact</h3>
         <div class="footer__links">
-          <a href="tel:+966542060413" class="footer__link">
+          <a href="tel:+966542060413" class="footer__link" data-cms-text="company.phone" data-cms-attr="company.phoneTel" data-cms-attr-name="href">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             +966 54 2060 413
           </a>
-          <a href="mailto:jamilsonsjiccc@gmail.com" class="footer__link">
+          <a href="mailto:jamilsonsjiccc@gmail.com" class="footer__link" data-cms-text="company.email" data-cms-attr="company.emailMailto" data-cms-attr-name="href">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             jamilsonsjiccc@gmail.com
           </a>
-          <a href="https://www.jcc-ksa.com" class="footer__link" target="_blank" rel="noopener">
+          <a href="https://www.jcc-ksa.com" class="footer__link" target="_blank" rel="noopener" data-cms-text="company.website" data-cms-attr="company.websiteHref" data-cms-attr-name="href">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
             www.jcc-ksa.com
           </a>
-          <span class="footer__link" style="cursor: default;">
+          <span class="footer__link" style="cursor: default;" data-cms-text="company.address">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             Riyadh &amp; Al Khobar, Saudi Arabia
           </span>
@@ -547,7 +554,7 @@
     </div>
 
     <div class="footer__bottom">
-      <p>&copy; 2026 Jameel Construction Company. All rights reserved.</p>
+      <p data-cms-text="company.copyright">&copy; 2026 Jameel Construction Company. All rights reserved.</p>
       <div class="footer__bottom-links">
         <a href="privacy-policy.html" class="footer__bottom-link">Privacy Policy</a>
         <a href="terms.html" class="footer__bottom-link">Terms &amp; Conditions</a>

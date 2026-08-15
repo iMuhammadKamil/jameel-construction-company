@@ -24,9 +24,9 @@
       <div class="cs-hero__overlay"></div>
     </div>
     <div class="container cs-hero__content">
-      <span class="cs-hero__label">Insights</span>
-      <h1 class="cs-hero__title">Case Studies</h1>
-      <p class="cs-hero__subtitle">
+      <span class="cs-hero__label" data-cms-text="caseStudies.heroLabel">Insights</span>
+      <h1 class="cs-hero__title" data-cms-text="caseStudies.heroTitle">Case Studies</h1>
+      <p class="cs-hero__subtitle" data-cms-text="caseStudies.heroSubtitle">
         Aluminium and glass works delivered by JCC in Riyadh and Al Khobar — manufactured, supplied and installed in-house to approved standards and specifications.
       </p>
     </div>
@@ -38,33 +38,33 @@
   <section class="section section--lg">
     <div class="container">
       <div class="section-header">
-        <span class="section-header__label">Featured</span>
-        <h2 class="section-header__title">Featured Project</h2>
+        <span class="section-header__label" data-cms-text="caseStudies.featuredLabel">Featured</span>
+        <h2 class="section-header__title" data-cms-text="caseStudies.featuredTitle">Featured Project</h2>
       </div>
 
-      <a href="projects/al-arqa-district-riyadh.html" class="cs-featured reveal">
+      <a href="projects/al-arqa-district-riyadh.html" class="cs-featured reveal" data-cms-attr="caseStudies.featHref" data-cms-attr-name="href">
         <div class="cs-featured__image">
-          <img src="assets/pdf/web/p20_02.jpg" alt="Al Arqa District - aluminium and glass works in Riyadh" loading="lazy">
-          <div class="cs-featured__badge">Aluminium &amp; Glass Works</div>
+          <img src="assets/pdf/web/p20_02.jpg" alt="Al Arqa District - aluminium and glass works in Riyadh" loading="lazy" data-cms-attr="caseStudies.featImg" data-cms-attr-name="src">
+          <div class="cs-featured__badge" data-cms-text="caseStudies.featBadge">Aluminium &amp; Glass Works</div>
         </div>
         <div class="cs-featured__content">
           <div class="cs-featured__meta">
-            <span>Riyadh, Saudi Arabia</span>
-            <span>Completed</span>
+            <span data-cms-text="caseStudies.featLoc">Riyadh, Saudi Arabia</span>
+            <span data-cms-text="caseStudies.featStatus">Completed</span>
           </div>
-          <h3 class="cs-featured__title">Al Arqa District, Riyadh</h3>
+          <h3 class="cs-featured__title" data-cms-text="caseStudies.featTitle">Al Arqa District, Riyadh</h3>
           <div class="cs-featured__summary">
             <div class="cs-featured__item">
               <h4>Scope</h4>
-              <p>Windows, doors, glass facades and cladding systems manufactured, supplied and installed in various sizes according to order.</p>
+              <p data-cms-text="caseStudies.featScope">Windows, doors, glass facades and cladding systems manufactured, supplied and installed in various sizes according to order.</p>
             </div>
             <div class="cs-featured__item">
               <h4>Execution</h4>
-              <p>Works executed by expert engineers and skilled, trained technicians using the latest equipment and machinery, with supervision and quality control on site.</p>
+              <p data-cms-text="caseStudies.featExecution">Works executed by expert engineers and skilled, trained technicians using the latest equipment and machinery, with supervision and quality control on site.</p>
             </div>
             <div class="cs-featured__item">
               <h4>Standards</h4>
-              <p>All works executed according to approved standards and specifications, with a diverse range of accessories compatible with approved systems.</p>
+              <p data-cms-text="caseStudies.featStandards">All works executed according to approved standards and specifications, with a diverse range of accessories compatible with approved systems.</p>
             </div>
           </div>
           <span class="cs-featured__link">View Project →</span>
@@ -79,14 +79,14 @@
   <section class="section section--alt section--lg">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-header__label">Portfolio</span>
-        <h2 class="section-header__title">Delivered Works</h2>
-        <p class="section-header__desc">
+        <span class="section-header__label" data-cms-text="caseStudies.gridLabel">Portfolio</span>
+        <h2 class="section-header__title" data-cms-text="caseStudies.gridTitle">Delivered Works</h2>
+        <p class="section-header__desc" data-cms-text="caseStudies.gridDesc">
           A selection of aluminium and glass works delivered across the Kingdom.
         </p>
       </div>
 
-      <div class="cs-grid" id="cs-grid">
+      <div class="cs-grid" id="cs-grid" data-cms-list="caseStudies.cards">
 
         <a href="projects/al-thawan-district-al-khobar.html" class="cs-card reveal">
           <div class="cs-card__image">
@@ -166,7 +166,8 @@
           </div>
         </a>
 
-      </div>
+      
+        <!--/CMSLIST:caseStudies.cards--></div>
     </div>
   </section>
 

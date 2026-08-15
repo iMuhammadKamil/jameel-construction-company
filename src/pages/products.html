@@ -24,9 +24,9 @@
       <div class="products-hero__overlay"></div>
     </div>
     <div class="container products-hero__content">
-      <span class="products-hero__label">Catalogue</span>
-      <h1 class="products-hero__title">Our Products</h1>
-      <p class="products-hero__subtitle">
+      <span class="products-hero__label" data-cms-text="products.heroLabel">Catalogue</span>
+      <h1 class="products-hero__title" data-cms-text="products.heroTitle">Our Products</h1>
+      <p class="products-hero__subtitle" data-cms-text="products.heroSubtitle">
         Manufacturing, supply and installation for the aluminium, glass and wood sectors, using various systems with approved sizes and specifications.
       </p>
     </div>
@@ -38,14 +38,14 @@
   <section class="section section--lg">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-header__label">Categories</span>
-        <h2 class="section-header__title">Product Categories</h2>
-        <p class="section-header__desc">
+        <span class="section-header__label" data-cms-text="products.gridLabel">Categories</span>
+        <h2 class="section-header__title" data-cms-text="products.gridTitle">Product Categories</h2>
+        <p class="section-header__desc" data-cms-text="products.gridDesc">
           Browse our complete range of construction products organised by category.
         </p>
       </div>
 
-      <div class="prod-categories">
+      <div class="prod-categories" data-cms-list="products.categories">
 
         <!-- 1. Aluminium Systems -->
         <a href="products/aluminium-systems.html" class="prod-cat reveal">
@@ -167,7 +167,8 @@
           </div>
         </a>
 
-      </div>
+      
+        <!--/CMSLIST:products.categories--></div>
     </div>
   </section>
 
@@ -177,14 +178,14 @@
   <section class="section section--alt section--lg">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-header__label">Quality</span>
-        <h2 class="section-header__title">Quality & Standards</h2>
-        <p class="section-header__desc">
+        <span class="section-header__label" data-cms-text="products.qualityLabel">Quality</span>
+        <h2 class="section-header__title" data-cms-text="products.qualityTitle">Quality & Standards</h2>
+        <p class="section-header__desc" data-cms-text="products.qualityDesc">
           We manufacture, supply and install aluminium and glass works using various systems with approved sizes and specifications.
         </p>
       </div>
 
-      <div class="prod-brands-grid">
+      <div class="prod-brands-grid" data-cms-list="products.quality">
         <div class="prod-brand-card reveal">
           <div class="prod-brand-card__icon">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
@@ -216,7 +217,8 @@
           <h3 class="prod-brand-card__title">Expert Execution</h3>
           <p class="prod-brand-card__text">Executed by expert engineers and skilled, trained technicians using the latest equipment and machinery.</p>
         </div>
-      </div>
+      
+        <!--/CMSLIST:products.quality--></div>
     </div>
   </section>
 
@@ -226,14 +228,14 @@
   <section class="section section--lg">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-header__label">Resources</span>
-        <h2 class="section-header__title">Downloads & Catalogues</h2>
-        <p class="section-header__desc">
+        <span class="section-header__label" data-cms-text="products.downloadsLabel">Resources</span>
+        <h2 class="section-header__title" data-cms-text="products.downloadsTitle">Downloads & Catalogues</h2>
+        <p class="section-header__desc" data-cms-text="products.downloadsDesc">
           Access product brochures, technical catalogues, and specification documents.
         </p>
       </div>
 
-      <div class="prod-downloads-grid">
+      <div class="prod-downloads-grid" data-cms-list="products.downloads">
         <a href="downloads.html" class="prod-download-card reveal">
           <div class="prod-download-card__icon">
             <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
@@ -269,7 +271,8 @@
           <p class="prod-download-card__text">Complete cladding panel specifications and installation guides.</p>
           <span class="prod-download-card__format">PDF • 9.4 MB</span>
         </a>
-      </div>
+      
+        <!--/CMSLIST:products.downloads--></div>
     </div>
   </section>
 
@@ -280,12 +283,12 @@
     <div class="container">
       <div class="cta-section__inner">
         <div>
-          <h2 class="cta-section__title">Need Product Information?</h2>
-          <p class="cta-section__text">Our technical team can help you select the right products for your project requirements.</p>
+          <h2 class="cta-section__title" data-cms-text="products.ctaTitle">Need Product Information?</h2>
+          <p class="cta-section__text" data-cms-text="products.ctaText">Our technical team can help you select the right products for your project requirements.</p>
         </div>
         <div class="flex gap-4">
-          <a href="contact.html" class="btn btn--primary btn--lg">Request Information</a>
-          <a href="downloads.html" class="btn btn--secondary btn--lg">View Downloads</a>
+          <a href="contact.html" class="btn btn--primary btn--lg" data-cms-text="products.cta1Text">Request Information</a>
+          <a href="downloads.html" class="btn btn--secondary btn--lg" data-cms-text="products.cta2Text">View Downloads</a>
         </div>
       </div>
     </div>

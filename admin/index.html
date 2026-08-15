@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JCC Content Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <!-- LOGIN VIEW -->
+  <div id="view-login" class="view hidden">
+    <div class="login-card">
+      <img src="../assets/logo.png" alt="JCC" class="login-logo">
+      <h1>JCC Content Editor</h1>
+      <p class="login-sub">Sign in to edit the website from your phone or computer.</p>
+      <form id="login-form">
+        <label class="field-label" for="password">Password</label>
+        <input type="password" id="password" class="field-input" autocomplete="current-password" required>
+        <button type="submit" class="btn btn-primary" id="login-btn">Sign In</button>
+        <p id="login-error" class="login-error hidden">Incorrect password. Try again.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- APP VIEW -->
+  <div id="view-app" class="view hidden">
+    <header class="app-header">
+      <div class="app-header__inner">
+        <div class="app-brand">
+          <img src="../assets/logo.png" alt="" class="app-brand__logo">
+          <div>
+            <strong>JCC Content Editor</strong>
+            <span class="app-brand__sub">Live edits — no rebuild needed</span>
+          </div>
+        </div>
+        <div class="app-header__actions">
+          <a href="../index.html" class="btn btn-ghost" target="_blank" rel="noopener">View Site</a>
+          <button class="btn btn-ghost" id="logout-btn">Log Out</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="section-sidebar" id="section-sidebar">
+        <h2 class="sidebar-title">Sections</h2>
+        <nav id="section-nav" class="section-nav"></nav>
+      </aside>
+
+      <main class="editor-main">
+        <div class="editor-toolbar">
+          <div>
+            <h1 id="editor-title" class="editor-title">Select a section</h1>
+            <p id="editor-sub" class="editor-sub">Choose a section from the list to start editing.</p>
+          </div>
+          <button class="btn btn-primary" id="save-btn" disabled>Save Changes</button>
+        </div>
+
+        <div id="editor-form" class="editor-form">
+          <div class="empty-state">
+            <p>Pick a section to edit its content.<br>Changes appear on the live site instantly after saving.</p>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

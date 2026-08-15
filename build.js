@@ -230,6 +230,9 @@ function build() {
   copyFile('src/assets/favicon.svg', 'assets/favicon.svg');
   copyFile('src/assets/logo.png', 'assets/logo.png');
 
+  // Copy CMS admin app
+  copyDir('admin', 'admin');
+
   // Copy PDF-extracted project images
   copyDir('src/assets/pdf/web', 'assets/pdf/web');
 

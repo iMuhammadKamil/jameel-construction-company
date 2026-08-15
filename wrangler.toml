@@ -1,0 +1,12 @@
+name = "jcc-website"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-08-14"
+
+[[d1_databases]]
+binding = "jcc_cms"
+database_name = "jcc-cms"
+database_id = "81052c37-fb5d-42f6-89e7-6b7c71ae12ce"
+
+[[r2_buckets]]
+binding = "jcc_cms_images"
+bucket_name = "jcc-cms-images"

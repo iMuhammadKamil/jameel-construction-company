@@ -24,9 +24,9 @@
       <div class="projects-hero__overlay"></div>
     </div>
     <div class="container projects-hero__content">
-      <span class="projects-hero__label">Portfolio</span>
-      <h1 class="projects-hero__title">Our Projects</h1>
-      <p class="projects-hero__subtitle">
+      <span class="projects-hero__label" data-cms-text="projects.heroLabel">Portfolio</span>
+      <h1 class="projects-hero__title" data-cms-text="projects.heroTitle">Our Projects</h1>
+      <p class="projects-hero__subtitle" data-cms-text="projects.heroSubtitle">
         A selection of JCC's works in manufacturing, supply and installation for the aluminium, glass and wood sectors — window systems, doors, glass facades, ACP cladding and decorative cladding alternatives, executed by expert engineers and skilled, trained technicians.
       </p>
     </div>
@@ -37,7 +37,7 @@
        ============================================================ -->
   <section class="section section--lg">
     <div class="container">
-      <div class="projects-stats">
+      <div class="projects-stats" data-cms-list="projects.stats">
         <div class="projects-stats__item reveal">
           <div class="projects-stats__number">In-House</div>
           <div class="projects-stats__label">Manufacturing, Supply &amp; Installation</div>
@@ -54,7 +54,8 @@
           <div class="projects-stats__number">Gov &amp; Private</div>
           <div class="projects-stats__label">Government &amp; Private Sector Projects</div>
         </div>
-      </div>
+      
+        <!--/CMSLIST:projects.stats--></div>
     </div>
   </section>
 
@@ -64,9 +65,9 @@
   <section class="section section--alt section--lg" id="all-projects">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-header__label">Portfolio</span>
-        <h2 class="section-header__title">Our Projects</h2>
-        <p class="section-header__desc">
+        <span class="section-header__label" data-cms-text="projects.gridLabel">Portfolio</span>
+        <h2 class="section-header__title" data-cms-text="projects.gridTitle">Our Projects</h2>
+        <p class="section-header__desc" data-cms-text="projects.gridDesc">
           Browse our delivered works in Riyadh and Al Khobar, Saudi Arabia.
         </p>
       </div>
@@ -83,7 +84,7 @@
       </div>
 
       <!-- Projects Grid -->
-      <div class="projects-grid" id="projects-grid">
+      <div class="projects-grid" id="projects-grid" data-cms-list="projects.items">
 
         <!-- Al Thawan District -->
         <a href="projects/al-thawan-district-al-khobar.html" class="projects-card reveal" data-status="completed">
@@ -141,7 +142,8 @@
           </div>
         </a>
 
-      </div>
+      
+        <!--/CMSLIST:projects.items--></div>
 
       <!-- No Results Message -->
       <div class="projects-no-results" id="no-results" style="display: none;">
@@ -160,12 +162,12 @@
     <div class="container">
       <div class="cta-section__inner">
         <div>
-          <h2 class="cta-section__title">Have a Project in Mind?</h2>
-          <p class="cta-section__text">Let's discuss how JCC can bring your construction vision to life with our expertise and dedication.</p>
+          <h2 class="cta-section__title" data-cms-text="projects.ctaTitle">Have a Project in Mind?</h2>
+          <p class="cta-section__text" data-cms-text="projects.ctaText">Let's discuss how JCC can bring your construction vision to life with our expertise and dedication.</p>
         </div>
         <div class="flex gap-4">
-          <a href="contact.html" class="btn btn--primary btn--lg">Contact Us</a>
-          <a href="services.html" class="btn btn--secondary btn--lg">Our Services</a>
+          <a href="contact.html" class="btn btn--primary btn--lg" data-cms-text="projects.cta1Text">Contact Us</a>
+          <a href="services.html" class="btn btn--secondary btn--lg" data-cms-text="projects.cta2Text">Our Services</a>
         </div>
       </div>
     </div>
